@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weather Feed</title>
+</head>
+<body>
+  <h1>Weather Feed</h1>
+  <p id="status">Loading latest_updates.json...</p>
+  <div id="grid"></div>
+  <script>
+    fetch("latest_updates.json")
+      .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(data => {
+        const items = data.items || [];
+        document.getElementById("status").textContent = `Items: ${items.length} (generated ${data.generated_at || "n/a"})`;
+        const grid = document.getElementById("grid");
+        items.slice(0, 60).forEach(it => {
+          const card = document.createElement("div");
+          card.style.margin = "12px 0";
+          card.innerHTML = `<h3>${it.title || it.id}</h3>` + (it.image ? `<img src="${it.image}" style="max-width:100%;height:auto;" loading="lazy" />` : "");
+          grid.appendChild(card);
+        });
+      })
+      .catch(err => {
+        document.getElementById("status").textContent = "Waiting for first mirror from Screenshot Bot (" + err + ").";
+      });
+  </script>
+</body>
+</html>
