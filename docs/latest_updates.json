@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:41:21Z",
+  "updated_at": "2026-12-23T22:41:23Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal Probability Precipitation Forecast for USAPI - p4",
+      "category": "map",
+      "image": "images/20261223_224123_cpc-nmme-seasonal-probability-precipitation-forecast-for-usa_491d5a89.jpg",
+      "md5": "491d5a89c16e284bb57d398d1e360764",
+      "updated_at": "2026-12-23T22:41:23Z"
+    },
     {
       "title": "CPC NMME Seasonal Probability Precipitation Forecast for USAPI - p3",
       "category": "map",
