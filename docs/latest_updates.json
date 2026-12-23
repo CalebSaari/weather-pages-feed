@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:14:22Z",
+  "updated_at": "2026-12-23T23:14:25Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Sub-Seasonal 2 m Temperature Weekly Anomalies",
+      "category": "map",
+      "image": "images/20261223_231425_ecmwf-charts-sub-seasonal-2-m-temperature-weekly-anomalies_2c9d3cd2.jpg",
+      "md5": "2c9d3cd209d6abd7d9ebe22ce3b959d1",
+      "updated_at": "2026-12-23T23:14:25Z"
+    },
     {
       "title": "ECMWF Charts - AIFS Ensemble: Probability of Precipitation",
       "category": "map",
