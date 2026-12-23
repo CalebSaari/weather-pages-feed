@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:47:59Z",
+  "updated_at": "2026-12-23T22:48:03Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal SST - Pacific (SkillMaps)",
+      "category": "map",
+      "image": "images/20261223_224803_cpc-nmme-seasonal-sst-pacific-skillmaps_c911eb4f.jpg",
+      "md5": "c911eb4fa291725fa530dcab6970e1d3",
+      "updated_at": "2026-12-23T22:48:03Z"
+    },
     {
       "title": "CPC NMME Seasonal SST - Pacific (Masked StdAnom)",
       "category": "map",
