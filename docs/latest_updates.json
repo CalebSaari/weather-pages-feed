@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:46:19Z",
+  "updated_at": "2026-12-23T22:46:21Z",
   "items": [
+    {
+      "title": "C3S Seasonal - Met Office sea ice concentration 1-month",
+      "category": "graph",
+      "image": "images/20261223_224621_c3s-seasonal-met-office-sea-ice-concentration-1-month_428558a8.jpg",
+      "md5": "428558a8299865a9b611806b219b043f",
+      "updated_at": "2026-12-23T22:46:21Z"
+    },
     {
       "title": "C3S Seasonal - Met Office precipitation 3-month",
       "category": "map",
