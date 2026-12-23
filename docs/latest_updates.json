@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:35:36Z",
+  "updated_at": "2026-12-23T21:35:39Z",
   "items": [
+    {
+      "title": "Hawaii Extended Forecast Discussion",
+      "category": "discussion",
+      "image": "images/20261223_213539_hawaii-extended-forecast-discussion_c2ffbaa9.jpg",
+      "md5": "c2ffbaa96db4cd9a8e21f14d4d979fc7",
+      "updated_at": "2026-12-23T21:35:39Z"
+    },
     {
       "title": "WPC Alaska Extended Forecast Discussion",
       "category": "discussion",
