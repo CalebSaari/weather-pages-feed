@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:51:50Z",
+  "updated_at": "2026-12-23T22:51:52Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal 2m Temp - USRCC (StdAnom)",
+      "category": "map",
+      "image": "images/20261223_225152_cpc-nmme-seasonal-2m-temp-usrcc-stdanom_9e4f8921.jpg",
+      "md5": "9e4f8921e353cfdc081b0cb52b75f63b",
+      "updated_at": "2026-12-23T22:51:52Z"
+    },
     {
       "title": "CPC NMME Seasonal 2m Temp - USRCC (Anomalies)",
       "category": "map",
