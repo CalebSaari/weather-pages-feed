@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:21:35Z",
+  "updated_at": "2026-12-23T23:21:37Z",
   "items": [
+    {
+      "title": "CPC JAWF Mexico - 1-Day Precipitation Total",
+      "category": "map",
+      "image": "images/20261223_232137_cpc-jawf-mexico-1-day-precipitation-total_df77989a.jpg",
+      "md5": "df77989a8c5cb602a2c9a201686eb36e",
+      "updated_at": "2026-12-23T23:21:37Z"
+    },
     {
       "title": "CPC Caribbean & CA CMORPH - Jan2026 % Normal",
       "category": "map",
