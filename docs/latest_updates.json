@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:13:05Z",
+  "updated_at": "2026-12-23T22:13:08Z",
   "items": [
+    {
+      "title": "CPC Stratosphere GFS 0h Ozone - 10 hPa O3mr (ppm) (SH)",
+      "category": "map",
+      "image": "images/20261223_221308_cpc-stratosphere-gfs-0h-ozone-10-hpa-o3mr-ppm-sh_6ab92ff2.jpg",
+      "md5": "6ab92ff254b15fab205d641542352cf0",
+      "updated_at": "2026-12-23T22:13:08Z"
+    },
     {
       "title": "CPC Stratosphere GFS 0h Ozone - 10 hPa O3mr (ppm) (NH)",
       "category": "map",
