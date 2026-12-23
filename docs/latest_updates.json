@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:10:20Z",
+  "updated_at": "2026-12-23T23:10:23Z",
   "items": [
+    {
+      "title": "ECCC Sea Surface Temperature Analysis",
+      "category": "map",
+      "image": "images/20261223_231023_eccc-sea-surface-temperature-analysis_f6560908.jpg",
+      "md5": "f6560908218456c6986a403dd2acadde",
+      "updated_at": "2026-12-23T23:10:23Z"
+    },
     {
       "title": "ECCC Snow Depth Analysis",
       "category": "map",
