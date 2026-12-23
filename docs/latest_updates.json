@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:41:51Z",
+  "updated_at": "2026-12-23T22:41:54Z",
   "items": [
+    {
+      "title": "WMO GSCU - June-July-August 2026 (Precipitation Forecast Map)",
+      "category": "map",
+      "image": "images/20261223_224154_wmo-gscu-june-july-august-2026-precipitation-forecast-map_fd349931.jpg",
+      "md5": "fd349931a9d7830d2b44c0e017d3323f",
+      "updated_at": "2026-12-23T22:41:54Z"
+    },
     {
       "title": "WMO GSCU - July-August-September 2026 (Temperature Forecast Map)",
       "category": "map",
