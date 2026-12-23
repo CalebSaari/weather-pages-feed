@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:46:00Z",
+  "updated_at": "2026-12-23T22:46:02Z",
   "items": [
+    {
+      "title": "C3S Seasonal - Met Office T2m 1-month",
+      "category": "map",
+      "image": "images/20261223_224602_c3s-seasonal-met-office-t2m-1-month_c9a37a30.jpg",
+      "md5": "c9a37a30a61f320668257f722aeaf4af",
+      "updated_at": "2026-12-23T22:46:02Z"
+    },
     {
       "title": "C3S Seasonal - Met Office SST indices",
       "category": "map",
