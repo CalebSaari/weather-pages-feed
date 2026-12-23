@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:11:21Z",
+  "updated_at": "2026-12-23T23:11:23Z",
   "items": [
+    {
+      "title": "JMA Designated River Flood Forecast Map",
+      "category": "map",
+      "image": "images/20261223_231123_jma-designated-river-flood-forecast-map_9bba1287.jpg",
+      "md5": "9bba128779dc2540eb1a6ab55efda982",
+      "updated_at": "2026-12-23T23:11:23Z"
+    },
     {
       "title": "JMA Weather Warnings / Advisories Map",
       "category": "map",
