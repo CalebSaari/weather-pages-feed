@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:38:01Z",
+  "updated_at": "2026-12-23T22:38:03Z",
   "items": [
+    {
+      "title": "CPC Official NOAA RONI Outlook",
+      "category": "graph",
+      "image": "images/20261223_223803_cpc-official-noaa-roni-outlook_9315088f.jpg",
+      "md5": "9315088ffc5f37bb84296542019fa383",
+      "updated_at": "2026-12-23T22:38:03Z"
+    },
     {
       "title": "CPC Global ENSO Temperature Linear Regression (DJF)",
       "category": "map",
