@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:16:03Z",
+  "updated_at": "2026-12-23T23:16:06Z",
   "items": [
+    {
+      "title": "SWFDP CMA-GEPS - Precip >= 50 mm/6H Prob (Shaded)",
+      "category": "map",
+      "image": "images/20261223_231606_swfdp-cma-geps-precip-50-mm-6h-prob-shaded_57f24963.jpg",
+      "md5": "57f24963e396fb0cf8f9fa48226cbd4c",
+      "updated_at": "2026-12-23T23:16:06Z"
+    },
     {
       "title": "SWFDP CMA-GFS - 2m Temp + MSLP",
       "category": "map",
