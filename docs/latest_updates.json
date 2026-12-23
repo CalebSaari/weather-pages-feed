@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:42:26Z",
+  "updated_at": "2026-12-23T22:42:28Z",
   "items": [
+    {
+      "title": "C3S Seasonal - BOM geopotential height 500hPa 3-month",
+      "category": "map",
+      "image": "images/20261223_224228_c3s-seasonal-bom-geopotential-height-500hpa-3-month_3df26da4.jpg",
+      "md5": "3df26da46ee8abc74650f284b224f416",
+      "updated_at": "2026-12-23T22:42:28Z"
+    },
     {
       "title": "C3S Seasonal - BOM geopotential height 500hPa 1-month",
       "category": "map",
