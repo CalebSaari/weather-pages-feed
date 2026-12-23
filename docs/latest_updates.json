@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:02:36Z",
+  "updated_at": "2026-12-23T22:02:39Z",
   "items": [
+    {
+      "title": "C3S multi-system 10m wind speed 3-month",
+      "category": "map",
+      "image": "images/20261223_220239_c3s-multi-system-10m-wind-speed-3-month_382664b8.jpg",
+      "md5": "382664b84c8a9c16a10c65ac139deb96",
+      "updated_at": "2026-12-23T22:02:39Z"
+    },
     {
       "title": "C3S multi-system 10m wind speed 1-month",
       "category": "map",
