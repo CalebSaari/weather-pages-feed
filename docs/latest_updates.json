@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:58:28Z",
+  "updated_at": "2026-12-23T21:58:30Z",
   "items": [
+    {
+      "title": "GLERL CoastWatch Ice Concentration (2026 vs Past Years) - Lake Superior",
+      "category": "discussion",
+      "image": "images/20261223_215830_glerl-coastwatch-ice-concentration-2026-vs-past-years-lake-s_87fc1e09.jpg",
+      "md5": "87fc1e0937326d886fe4e4b2ace20207",
+      "updated_at": "2026-12-23T21:58:30Z"
+    },
     {
       "title": "GLERL Latest Daily Great Lakes Ice Cover Map (2026-05-16)",
       "category": "map",
