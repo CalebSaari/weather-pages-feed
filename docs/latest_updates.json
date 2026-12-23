@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:41:26Z",
+  "updated_at": "2026-12-23T22:41:28Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Seasonal 2 m Temperature Anomaly",
+      "category": "map",
+      "image": "images/20261223_224128_ecmwf-charts-seasonal-2-m-temperature-anomaly_7f857688.jpg",
+      "md5": "7f8576884ba2966e3969b57fd65bf55d",
+      "updated_at": "2026-12-23T22:41:28Z"
+    },
     {
       "title": "CPC NMME Seasonal Probability Precipitation Forecast for USAPI - p5",
       "category": "map",
