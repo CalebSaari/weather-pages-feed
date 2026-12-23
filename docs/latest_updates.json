@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:14:04Z",
+  "updated_at": "2026-12-23T23:14:07Z",
   "items": [
+    {
+      "title": "ECMWF Charts - AIFS Single: Wind and Geopotential Heights",
+      "category": "map",
+      "image": "images/20261223_231407_ecmwf-charts-aifs-single-wind-and-geopotential-heights_17612f86.jpg",
+      "md5": "17612f86423e4c3cca249c47803301cf",
+      "updated_at": "2026-12-23T23:14:07Z"
+    },
     {
       "title": "ECMWF Charts - AIFS Single: 500 hPa Height and 850 hPa Temp",
       "category": "map",
