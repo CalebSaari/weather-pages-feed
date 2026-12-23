@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:47:40Z",
+  "updated_at": "2026-12-23T22:47:43Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal SST - Global (StdAnom)",
+      "category": "map",
+      "image": "images/20261223_224743_cpc-nmme-seasonal-sst-global-stdanom_bb9b9ffc.jpg",
+      "md5": "bb9b9ffce7af768747a43b1f36ed1525",
+      "updated_at": "2026-12-23T22:47:43Z"
+    },
     {
       "title": "CPC NMME Seasonal SST - Global (Anomalies)",
       "category": "map",
