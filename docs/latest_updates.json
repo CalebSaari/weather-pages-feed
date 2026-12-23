@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:51:55Z",
+  "updated_at": "2026-12-23T22:51:58Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal 2m Temp - USRCC (SkillMaps)",
+      "category": "map",
+      "image": "images/20261223_225158_cpc-nmme-seasonal-2m-temp-usrcc-skillmaps_b2d93893.jpg",
+      "md5": "b2d93893db31ad39022df989be8c31ea",
+      "updated_at": "2026-12-23T22:51:58Z"
+    },
     {
       "title": "CPC NMME Seasonal 2m Temp - USRCC (Masked StdAnom)",
       "category": "map",
