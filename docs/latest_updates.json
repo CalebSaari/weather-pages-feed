@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:12:51Z",
+  "updated_at": "2026-12-23T23:12:54Z",
   "items": [
+    {
+      "title": "JMA Warm/Cold Season Forecast - Precipitation (Season)",
+      "category": "map",
+      "image": "images/20261223_231254_jma-warm-cold-season-forecast-precipitation-season_72ba354c.jpg",
+      "md5": "72ba354c4c11e04098ed05eacbcc277f",
+      "updated_at": "2026-12-23T23:12:54Z"
+    },
     {
       "title": "JMA Warm/Cold Season Forecast - Temperature (Season)",
       "category": "map",
