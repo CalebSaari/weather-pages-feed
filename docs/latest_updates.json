@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:50:42Z",
+  "updated_at": "2026-12-23T21:50:45Z",
   "items": [
+    {
+      "title": "NDFD AFG Map - QPF 48-Hour",
+      "category": "map",
+      "image": "images/20261223_215045_ndfd-afg-map-qpf-48-hour_1d651bc2.jpg",
+      "md5": "1d651bc2e2b02cf04264068c919e50bc",
+      "updated_at": "2026-12-23T21:50:45Z"
+    },
     {
       "title": "NDFD AFG Map - QPF 24-Hour",
       "category": "map",
