@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:40:58Z",
+  "updated_at": "2026-12-23T22:41:00Z",
   "items": [
+    {
+      "title": "CPC NMME Monthly Probability Precipitation Forecast for USAPI - p1",
+      "category": "map",
+      "image": "images/20261223_224100_cpc-nmme-monthly-probability-precipitation-forecast-for-usap_8fd9236f.jpg",
+      "md5": "8fd9236fd3817081bf13ad2840fc556f",
+      "updated_at": "2026-12-23T22:41:00Z"
+    },
     {
       "title": "CPC NMME Monthly Probability Precipitation Forecast for USAPI - p0",
       "category": "map",
