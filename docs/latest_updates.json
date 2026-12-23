@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:37:54Z",
+  "updated_at": "2026-12-23T21:37:57Z",
   "items": [
+    {
+      "title": "SPC Hail Prob",
+      "category": "map",
+      "image": "images/20261223_213757_spc-hail-prob_90ba292d.jpg",
+      "md5": "90ba292ded774ce0427382e8acecc2ca",
+      "updated_at": "2026-12-23T21:37:57Z"
+    },
     {
       "title": "SPC Wind Prob",
       "category": "map",
