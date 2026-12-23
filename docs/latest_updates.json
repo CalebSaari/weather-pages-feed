@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:47:37Z",
+  "updated_at": "2026-12-23T22:47:40Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal SST - Global (Anomalies)",
+      "category": "map",
+      "image": "images/20261223_224740_cpc-nmme-seasonal-sst-global-anomalies_b63d4f0b.jpg",
+      "md5": "b63d4f0bbbdd2ef46652c9e39ad979d2",
+      "updated_at": "2026-12-23T22:47:40Z"
+    },
     {
       "title": "BCC CMACPSv3 - Global SLP Monthly (202611 -> 202612)",
       "category": "map",
