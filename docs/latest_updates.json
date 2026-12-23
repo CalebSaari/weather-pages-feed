@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:34:19Z",
+  "updated_at": "2026-12-23T22:34:22Z",
   "items": [
+    {
+      "title": "CPC ENSO - Most Recent Pentad of Anomalous Equatorial Temperatures",
+      "category": "map",
+      "image": "images/20261223_223422_cpc-enso-most-recent-pentad-of-anomalous-equatorial-temperat_8593abd7.jpg",
+      "md5": "8593abd7946cd72b5f6c86f0b86a181b",
+      "updated_at": "2026-12-23T22:34:22Z"
+    },
     {
       "title": "CPC ENSO - Equatorial Upper-Ocean Temperature Anomalies",
       "category": "map",
