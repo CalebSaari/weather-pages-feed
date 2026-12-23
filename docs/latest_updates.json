@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:33:22Z",
+  "updated_at": "2026-12-23T22:33:25Z",
   "items": [
+    {
+      "title": "CPC ENSO - OLR Anomalies (Last 30 Days)",
+      "category": "map",
+      "image": "images/20261223_223325_cpc-enso-olr-anomalies-last-30-days_83808a16.jpg",
+      "md5": "83808a16b1ad9f5301e0abcd56f3107a",
+      "updated_at": "2026-12-23T22:33:25Z"
+    },
     {
       "title": "CPC ENSO - Equatorial Pacific T-Depth Anomalies Animation",
       "category": "map",
