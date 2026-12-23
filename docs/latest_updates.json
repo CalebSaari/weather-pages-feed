@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:36:21Z",
+  "updated_at": "2026-12-23T21:36:24Z",
   "items": [
+    {
+      "title": "CPC ENSO Composites - Information on Data, Methods, and Interpretation",
+      "category": "discussion",
+      "image": "images/20261223_213624_cpc-enso-composites-information-on-data-methods-and-interpre_c06e570e.jpg",
+      "md5": "c06e570e425b6c13bc0c88bb736ce664",
+      "updated_at": "2026-12-23T21:36:24Z"
+    },
     {
       "title": "U.S. Drought Monitor Summary XML",
       "category": "discussion",
