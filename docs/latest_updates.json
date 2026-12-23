@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:04:55Z",
+  "updated_at": "2026-12-23T22:04:58Z",
   "items": [
+    {
+      "title": "OSPO SST Contour - Washington/Oregon Coast (Filled Contour)",
+      "category": "map",
+      "image": "images/20261223_220458_ospo-sst-contour-washington-oregon-coast-filled-contour_82ec1d8d.jpg",
+      "md5": "82ec1d8d145b7a0b8c3703d4020b6702",
+      "updated_at": "2026-12-23T22:04:58Z"
+    },
     {
       "title": "NIFC Current Wildland Fire Potential Outlook (Month 1)",
       "category": "map",
