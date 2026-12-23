@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:21:37Z",
+  "updated_at": "2026-12-23T23:21:40Z",
   "items": [
+    {
+      "title": "CPC JAWF Mexico - GFS Precipitation Forecasts",
+      "category": "map",
+      "image": "images/20261223_232140_cpc-jawf-mexico-gfs-precipitation-forecasts_da0536d3.jpg",
+      "md5": "da0536d309044e47dee3f9e19a3e0c19",
+      "updated_at": "2026-12-23T23:21:40Z"
+    },
     {
       "title": "CPC JAWF Mexico - 1-Day Precipitation Total",
       "category": "map",
