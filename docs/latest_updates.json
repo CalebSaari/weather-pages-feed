@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:22:42Z",
+  "updated_at": "2026-12-23T23:22:44Z",
   "items": [
+    {
+      "title": "NHC Marine Mexico Pacific - High Seas - Polygons",
+      "category": "discussion",
+      "image": "images/20261223_232244_nhc-marine-mexico-pacific-high-seas-polygons_11920f0f.jpg",
+      "md5": "11920f0f2d32ed8a8d8c81eb26eabda0",
+      "updated_at": "2026-12-23T23:22:44Z"
+    },
     {
       "title": "NHC Marine Mexico Pacific - Hazards - Image",
       "category": "map",
