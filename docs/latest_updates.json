@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:46:32Z",
+  "updated_at": "2026-12-23T21:46:36Z",
   "items": [
+    {
+      "title": "NMC CMA Forecast - Typhoon / Ocean (1)",
+      "category": "map",
+      "image": "images/20261223_214636_nmc-cma-forecast-typhoon-ocean-1_69b0464f.jpg",
+      "md5": "69b0464fd289e6fb81a239475ce562ab",
+      "updated_at": "2026-12-23T21:46:36Z"
+    },
     {
       "title": "ECMWF Charts - Tropical Cyclone Strike Probability & Tracks",
       "category": "map",
