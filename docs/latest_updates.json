@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:45:43Z",
+  "updated_at": "2026-12-23T22:45:46Z",
   "items": [
+    {
+      "title": "C3S Seasonal - Met Office 10m wind speed 3-month",
+      "category": "map",
+      "image": "images/20261223_224546_c3s-seasonal-met-office-10m-wind-speed-3-month_0a11365e.jpg",
+      "md5": "0a11365e0b309611cba911ba1fe8bd52",
+      "updated_at": "2026-12-23T22:45:46Z"
+    },
     {
       "title": "C3S Seasonal - Met Office 10m wind speed 1-month",
       "category": "map",
