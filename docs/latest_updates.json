@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:46:49Z",
+  "updated_at": "2026-12-23T22:46:52Z",
   "items": [
+    {
+      "title": "C3S Seasonal - Meteo-France precipitation 1-month",
+      "category": "map",
+      "image": "images/20261223_224652_c3s-seasonal-meteo-france-precipitation-1-month_2387ed99.jpg",
+      "md5": "2387ed9929585024190e2f00fc916ee0",
+      "updated_at": "2026-12-23T22:46:52Z"
+    },
     {
       "title": "C3S Seasonal - Meteo-France geopotential height 500hPa 1-month",
       "category": "map",
