@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:06:56Z",
+  "updated_at": "2026-12-23T22:07:01Z",
   "items": [
+    {
+      "title": "AWC SigWx Charts",
+      "category": "map",
+      "image": "images/20261223_220701_awc-sigwx-charts_9692d40b.jpg",
+      "md5": "9692d40b5107c41e67e3533569914673",
+      "updated_at": "2026-12-23T22:07:01Z"
+    },
     {
       "title": "AWC TCF/eTCF/ECFP Convective Forecasts",
       "category": "map",
