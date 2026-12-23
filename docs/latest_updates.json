@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:11:44Z",
+  "updated_at": "2026-12-23T23:11:46Z",
   "items": [
+    {
+      "title": "JMA UV Index Forecast Map",
+      "category": "map",
+      "image": "images/20261223_231146_jma-uv-index-forecast-map_a5f6778d.jpg",
+      "md5": "a5f6778d459602eb7df66a32cb37537f",
+      "updated_at": "2026-12-23T23:11:46Z"
+    },
     {
       "title": "JMA Surface Weather Map (Analysis & Forecast)",
       "category": "map",
