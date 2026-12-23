@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:39:13Z",
+  "updated_at": "2026-12-23T21:39:16Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Surface) - MSL Pressure/Theta-E/Wind",
+      "category": "map",
+      "image": "images/20261223_213916_spc-mesoanalysis-0h-surface-msl-pressure-theta-e-wind_3bbf8b3e.jpg",
+      "md5": "3bbf8b3e68509570b81d2811110a124c",
+      "updated_at": "2026-12-23T21:39:16Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Surface) - Temp/Wind/Dwpt",
       "category": "map",
