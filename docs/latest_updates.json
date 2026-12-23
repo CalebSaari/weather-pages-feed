@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:35:26Z",
+  "updated_at": "2026-12-23T22:35:29Z",
   "items": [
+    {
+      "title": "CPC ENSO Composite - El Nino Snow (JFM)",
+      "category": "map",
+      "image": "images/20261223_223529_cpc-enso-composite-el-nino-snow-jfm_60cf63ae.jpg",
+      "md5": "60cf63ae244f8d1a2218d4cf99d294d9",
+      "updated_at": "2026-12-23T22:35:29Z"
+    },
     {
       "title": "CPC ENSO Composite - El Nino Precipitation (DJF)",
       "category": "map",
