@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:35:54Z",
+  "updated_at": "2026-12-23T22:35:57Z",
   "items": [
+    {
+      "title": "CPC ENSO Composite - La Nina Temperature (JFM)",
+      "category": "map",
+      "image": "images/20261223_223557_cpc-enso-composite-la-nina-temperature-jfm_bb056363.jpg",
+      "md5": "bb0563633eec973de0be8b2a154da1bb",
+      "updated_at": "2026-12-23T22:35:57Z"
+    },
     {
       "title": "CPC ENSO Composite - El Nino Snow (DJF)",
       "category": "map",
