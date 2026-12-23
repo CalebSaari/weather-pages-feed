@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:50:34Z",
+  "updated_at": "2026-12-23T22:50:38Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal 2m Temp - Africa (StdAnom)",
+      "category": "map",
+      "image": "images/20261223_225038_cpc-nmme-seasonal-2m-temp-africa-stdanom_5e1e7c6f.jpg",
+      "md5": "5e1e7c6f4b095fa9751fa39929641c1e",
+      "updated_at": "2026-12-23T22:50:38Z"
+    },
     {
       "title": "CPC NMME Seasonal 2m Temp - Africa (Anomalies)",
       "category": "map",
