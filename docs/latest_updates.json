@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:57:22Z",
+  "updated_at": "2026-12-23T21:57:24Z",
   "items": [
+    {
+      "title": "NWS ASIP Zoomable Map - Ice Concentration (CT)",
+      "category": "graph",
+      "image": "images/20261223_215724_nws-asip-zoomable-map-ice-concentration-ct_2959f9ba.jpg",
+      "md5": "2959f9babe8f2db44199a96054a80507",
+      "updated_at": "2026-12-23T21:57:24Z"
+    },
     {
       "title": "NDFD AJK Map - Snow",
       "category": "map",
