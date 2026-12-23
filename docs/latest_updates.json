@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:18:22Z",
+  "updated_at": "2026-12-23T23:18:24Z",
   "items": [
+    {
+      "title": "CPC Central America GTS - Daily Precip Reported",
+      "category": "map",
+      "image": "images/20261223_231824_cpc-central-america-gts-daily-precip-reported_c675ffe9.jpg",
+      "md5": "c675ffe9219f38871a46bf5cdfe38dbc",
+      "updated_at": "2026-12-23T23:18:24Z"
+    },
     {
       "title": "CPC Caribbean & CA GEFS - Week 1 200mb Divg Anom",
       "category": "map",
