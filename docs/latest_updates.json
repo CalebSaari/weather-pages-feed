@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:49:02Z",
+  "updated_at": "2026-12-23T22:49:05Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal Precip - CAM&Caribbean (StdAnom)",
+      "category": "map",
+      "image": "images/20261223_224905_cpc-nmme-seasonal-precip-cam-caribbean-stdanom_c0ee5f2c.jpg",
+      "md5": "c0ee5f2c1523b4bb4404c744721bc130",
+      "updated_at": "2026-12-23T22:49:05Z"
+    },
     {
       "title": "CPC NMME Seasonal Precip - CAM&Caribbean (Anomalies)",
       "category": "map",
