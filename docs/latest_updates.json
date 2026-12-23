@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:42:42Z",
+  "updated_at": "2026-12-23T22:42:44Z",
   "items": [
+    {
+      "title": "C3S Seasonal - CMCC MSLP 3-month",
+      "category": "map",
+      "image": "images/20261223_224244_c3s-seasonal-cmcc-mslp-3-month_e3c782ac.jpg",
+      "md5": "e3c782acb39872bb83cfcb958983a068",
+      "updated_at": "2026-12-23T22:42:44Z"
+    },
     {
       "title": "C3S Seasonal - CMCC MSLP 1-month",
       "category": "map",
