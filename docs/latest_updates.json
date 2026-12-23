@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:44:11Z",
+  "updated_at": "2026-12-23T22:44:14Z",
   "items": [
+    {
+      "title": "C3S Seasonal - ECCC geopotential height 500hPa 1-month",
+      "category": "map",
+      "image": "images/20261223_224414_c3s-seasonal-eccc-geopotential-height-500hpa-1-month_cfe26308.jpg",
+      "md5": "cfe263084e718bbcd49bdd770889bcae",
+      "updated_at": "2026-12-23T22:44:14Z"
+    },
     {
       "title": "C3S Seasonal - ECCC T850 3-month",
       "category": "map",
