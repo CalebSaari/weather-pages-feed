@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:14:15Z",
+  "updated_at": "2026-12-23T23:14:18Z",
   "items": [
+    {
+      "title": "ECMWF Charts - AIFS Ensemble: Mean and Spread (2 m Temperature)",
+      "category": "map",
+      "image": "images/20261223_231418_ecmwf-charts-aifs-ensemble-mean-and-spread-2-m-temperature_282affd2.jpg",
+      "md5": "282affd24101080517b03061f05c1292",
+      "updated_at": "2026-12-23T23:14:18Z"
+    },
     {
       "title": "ECMWF Charts - AIFS ENS Control: Temperature and Geopotential",
       "category": "map",
