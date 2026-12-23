@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:49:16Z",
+  "updated_at": "2026-12-23T22:49:18Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal Precip - Maritime-CONT (Masked StdAnom)",
+      "category": "map",
+      "image": "images/20261223_224918_cpc-nmme-seasonal-precip-maritime-cont-masked-stdanom_f48bbab7.jpg",
+      "md5": "f48bbab72831ec931c9a7a3f5f3e1d56",
+      "updated_at": "2026-12-23T22:49:18Z"
+    },
     {
       "title": "CPC NMME Seasonal Precip - Maritime-CONT (StdAnom)",
       "category": "map",
