@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:55:29Z",
+  "updated_at": "2026-12-23T21:55:31Z",
   "items": [
+    {
+      "title": "NOHRSC 24-Hr Snow Precip - Yesterday (Dec 22)",
+      "category": "map",
+      "image": "images/20261223_215531_nohrsc-24-hr-snow-precip-yesterday-dec-22_48b55801.jpg",
+      "md5": "48b55801d6f57a43e30b5aa7746b7e32",
+      "updated_at": "2026-12-23T21:55:31Z"
+    },
     {
       "title": "NOHRSC 24-Hr SWE Change - Yesterday (Dec 22)",
       "category": "map",
