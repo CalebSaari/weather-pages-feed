@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:57:11Z",
+  "updated_at": "2026-12-23T21:57:13Z",
   "items": [
+    {
+      "title": "NDFD AK Map - Snow",
+      "category": "map",
+      "image": "images/20261223_215713_ndfd-ak-map-snow_0de1e652.jpg",
+      "md5": "0de1e652a6ffd166760b1975ae6a64e7",
+      "updated_at": "2026-12-23T21:57:13Z"
+    },
     {
       "title": "Hawaii Snow Amount Forecast",
       "category": "map",
