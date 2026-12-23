@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:43:47Z",
+  "updated_at": "2026-12-23T22:43:50Z",
   "items": [
+    {
+      "title": "C3S Seasonal - DWD precipitation 3-month",
+      "category": "map",
+      "image": "images/20261223_224350_c3s-seasonal-dwd-precipitation-3-month_7de88224.jpg",
+      "md5": "7de882246c60d5f0c7d0776e511cc287",
+      "updated_at": "2026-12-23T22:43:50Z"
+    },
     {
       "title": "C3S Seasonal - DWD precipitation 1-month",
       "category": "map",
