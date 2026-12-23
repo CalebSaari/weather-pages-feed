@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:14:35Z",
+  "updated_at": "2026-12-23T23:14:38Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Sub-Seasonal Weather Regimes",
+      "category": "map",
+      "image": "images/20261223_231438_ecmwf-charts-sub-seasonal-weather-regimes_5e73a296.jpg",
+      "md5": "5e73a2960608a014186a8fddff51767f",
+      "updated_at": "2026-12-23T23:14:38Z"
+    },
     {
       "title": "ECMWF Charts - Sub-Seasonal EFI of 2 m Temperature",
       "category": "map",
