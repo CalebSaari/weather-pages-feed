@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:04:29Z",
+  "updated_at": "2026-12-23T22:04:32Z",
   "items": [
+    {
+      "title": "CPC Monthly Drought Outlook",
+      "category": "map",
+      "image": "images/20261223_220432_cpc-monthly-drought-outlook_5f2e20db.jpg",
+      "md5": "5f2e20dbc40a0955db8eaf45904e0f12",
+      "updated_at": "2026-12-23T22:04:32Z"
+    },
     {
       "title": "U.S. Drought Monitor (Page 2)",
       "category": "map",
