@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:10:00Z",
+  "updated_at": "2026-12-23T22:10:02Z",
   "items": [
+    {
+      "title": "OSPO SST Contour - Hawaii (Contoured Field)",
+      "category": "map",
+      "image": "images/20261223_221002_ospo-sst-contour-hawaii-contoured-field_01ca568e.jpg",
+      "md5": "01ca568e8e5922cb623edc4d6feea8b2",
+      "updated_at": "2026-12-23T22:10:02Z"
+    },
     {
       "title": "OSPO SST Contour - Hawaii (Colored Field)",
       "category": "map",
