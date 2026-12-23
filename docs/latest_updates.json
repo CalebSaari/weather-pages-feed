@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:09:07Z",
+  "updated_at": "2026-12-23T22:09:10Z",
   "items": [
+    {
+      "title": "OSPO SST Contour - Bering Strait (Colored Field)",
+      "category": "map",
+      "image": "images/20261223_220910_ospo-sst-contour-bering-strait-colored-field_59c21c68.jpg",
+      "md5": "59c21c680fd37654a5ee34e4bbdd34bf",
+      "updated_at": "2026-12-23T22:09:10Z"
+    },
     {
       "title": "OSPO SST Contour - Alaska/Hawaii (Filled Contour)",
       "category": "map",
