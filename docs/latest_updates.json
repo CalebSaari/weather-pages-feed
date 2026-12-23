@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:54:55Z",
+  "updated_at": "2026-12-23T21:54:58Z",
   "items": [
+    {
+      "title": "NOHRSC Snow Water Equivalent (SWE) - Today (Dec 23)",
+      "category": "map",
+      "image": "images/20261223_215458_nohrsc-snow-water-equivalent-swe-today-dec-23_308c3cbe.jpg",
+      "md5": "308c3cbe1a3fcc0f3a5001ba150c02ce",
+      "updated_at": "2026-12-23T21:54:58Z"
+    },
     {
       "title": "Lower 48 (CONUS) Observed 24-Hour Snowfall (NOAA NOHRSC)",
       "category": "map",
