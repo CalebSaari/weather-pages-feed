@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:21:49Z",
+  "updated_at": "2026-12-23T23:21:51Z",
   "items": [
+    {
+      "title": "CPC Regional Mexico - Weekly Maximum Temperature",
+      "category": "map",
+      "image": "images/20261223_232151_cpc-regional-mexico-weekly-maximum-temperature_2b5ff4c5.jpg",
+      "md5": "2b5ff4c50572f03953a94b350e4debb9",
+      "updated_at": "2026-12-23T23:21:51Z"
+    },
     {
       "title": "CPC Regional Mexico - Weekly Total Precipitation",
       "category": "map",
