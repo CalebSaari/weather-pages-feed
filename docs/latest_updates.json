@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:50:12Z",
+  "updated_at": "2026-12-23T21:50:14Z",
   "items": [
+    {
+      "title": "Hawaii 12-Hour Probability of Precipitation Forecast",
+      "category": "map",
+      "image": "images/20261223_215014_hawaii-12-hour-probability-of-precipitation-forecast_7bf40189.jpg",
+      "md5": "7bf40189396345a23a57818532d3c9d2",
+      "updated_at": "2026-12-23T21:50:14Z"
+    },
     {
       "title": "Alaska Trimmed Total Quantitative Precipitation Forecast",
       "category": "map",
