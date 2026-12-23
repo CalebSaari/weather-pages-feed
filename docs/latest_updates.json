@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:36:18Z",
+  "updated_at": "2026-12-23T22:36:21Z",
   "items": [
+    {
+      "title": "CPC ENSO Composite - La Nina Temperature (OND)",
+      "category": "map",
+      "image": "images/20261223_223621_cpc-enso-composite-la-nina-temperature-ond_7264a9d8.jpg",
+      "md5": "7264a9d82edf1baf8dc46698030e9575",
+      "updated_at": "2026-12-23T22:36:21Z"
+    },
     {
       "title": "CPC ENSO Composite - La Nina Temperature (SON)",
       "category": "map",
