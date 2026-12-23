@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:33:56Z",
+  "updated_at": "2026-12-23T22:33:59Z",
   "items": [
+    {
+      "title": "CPC ENSO - Mean and Anomalous Equatorial Temperatures",
+      "category": "map",
+      "image": "images/20261223_223359_cpc-enso-mean-and-anomalous-equatorial-temperatures_69c5ae7b.jpg",
+      "md5": "69c5ae7bd7d02214f341c04970ff66cf",
+      "updated_at": "2026-12-23T22:33:59Z"
+    },
     {
       "title": "CPC ENSO - Monthly SST Anomalies Time Series (4 Nino Regions)",
       "category": "graph",
