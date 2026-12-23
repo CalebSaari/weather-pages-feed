@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:43:39Z",
+  "updated_at": "2026-12-23T22:43:42Z",
   "items": [
+    {
+      "title": "C3S Seasonal - DWD U10hPa",
+      "category": "map",
+      "image": "images/20261223_224342_c3s-seasonal-dwd-u10hpa_8027eb90.jpg",
+      "md5": "8027eb90b2751c940bb1b6a02638f9ba",
+      "updated_at": "2026-12-23T22:43:42Z"
+    },
     {
       "title": "C3S Seasonal - DWD T850 3-month",
       "category": "map",
