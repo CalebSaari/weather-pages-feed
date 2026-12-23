@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:34:25Z",
+  "updated_at": "2026-12-23T22:34:28Z",
   "items": [
+    {
+      "title": "CPC ENSO Composite - El Nino Temperature (FMA)",
+      "category": "map",
+      "image": "images/20261223_223428_cpc-enso-composite-el-nino-temperature-fma_df3896b6.jpg",
+      "md5": "df3896b64932e5da00e2e3ea45ef5c90",
+      "updated_at": "2026-12-23T22:34:28Z"
+    },
     {
       "title": "CPC ENSO Composite - El Nino Temperature (JFM)",
       "category": "map",
