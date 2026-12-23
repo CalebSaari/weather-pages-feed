@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:37:53Z",
+  "updated_at": "2026-12-23T22:37:55Z",
   "items": [
+    {
+      "title": "CPC Global ENSO Temperature Linear Regression (OND)",
+      "category": "map",
+      "image": "images/20261223_223755_cpc-global-enso-temperature-linear-regression-ond_92f7c0c7.jpg",
+      "md5": "92f7c0c7311161d972a51c2117d48c91",
+      "updated_at": "2026-12-23T22:37:55Z"
+    },
     {
       "title": "CPC Global ENSO Temperature Linear Regression (SON)",
       "category": "map",
