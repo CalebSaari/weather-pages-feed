@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:48:31Z",
+  "updated_at": "2026-12-23T22:48:33Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal SST - Atlantic&Indian (SkillMaps)",
+      "category": "map",
+      "image": "images/20261223_224833_cpc-nmme-seasonal-sst-atlantic-indian-skillmaps_0f0bd846.jpg",
+      "md5": "0f0bd846e27b8e251134cf3146403b14",
+      "updated_at": "2026-12-23T22:48:33Z"
+    },
     {
       "title": "CPC NMME Seasonal SST - Atlantic&Indian (Masked StdAnom)",
       "category": "map",
