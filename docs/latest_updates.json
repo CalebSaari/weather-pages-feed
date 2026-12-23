@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:56:28Z",
+  "updated_at": "2026-12-23T22:56:30Z",
   "items": [
+    {
+      "title": "VolcanoTracker - Cotopaxi (Ecuador)",
+      "category": "map",
+      "image": "images/20261223_225630_volcanotracker-cotopaxi-ecuador_d59fb420.jpg",
+      "md5": "d59fb4202ea02e0dab0ec47a69db608d",
+      "updated_at": "2026-12-23T22:56:30Z"
+    },
     {
       "title": "VolcanoTracker - Taal Volcano (Philippines)",
       "category": "map",
