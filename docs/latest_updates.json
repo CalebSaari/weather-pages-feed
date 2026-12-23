@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:04:50Z",
+  "updated_at": "2026-12-23T22:04:52Z",
   "items": [
+    {
+      "title": "CPC Seasonal Soil Moisture Precip-Temp Outlook (Lead 1)",
+      "category": "map",
+      "image": "images/20261223_220452_cpc-seasonal-soil-moisture-precip-temp-outlook-lead-1_646b95b8.jpg",
+      "md5": "646b95b81318808c7b692e41f0bb995e",
+      "updated_at": "2026-12-23T22:04:52Z"
+    },
     {
       "title": "CPC Monthly Soil Moisture Precip-Temp Outlook (Lead 1)",
       "category": "map",
