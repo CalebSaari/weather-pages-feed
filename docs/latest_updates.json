@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:12:57Z",
+  "updated_at": "2026-12-23T23:12:59Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Rain and Mean Sea Level Pressure",
+      "category": "map",
+      "image": "images/20261223_231259_ecmwf-charts-rain-and-mean-sea-level-pressure_b0f902e1.jpg",
+      "md5": "b0f902e1fbfeeef86f0b9800a884ec79",
+      "updated_at": "2026-12-23T23:12:59Z"
+    },
     {
       "title": "JMA Warm/Cold Season Forecast - Snowfall (Season)",
       "category": "map",
