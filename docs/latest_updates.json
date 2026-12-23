@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:22:03Z",
+  "updated_at": "2026-12-23T23:22:05Z",
   "items": [
+    {
+      "title": "CPC Regional Mexico - Monthly Temperature Anomaly",
+      "category": "map",
+      "image": "images/20261223_232205_cpc-regional-mexico-monthly-temperature-anomaly_d68cfc1e.jpg",
+      "md5": "d68cfc1e914017cbc2f1f2ca7101c8d8",
+      "updated_at": "2026-12-23T23:22:05Z"
+    },
     {
       "title": "CPC Regional Mexico - Monthly Average Temperature",
       "category": "map",
