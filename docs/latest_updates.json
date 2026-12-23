@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:17:39Z",
+  "updated_at": "2026-12-23T23:17:42Z",
   "items": [
+    {
+      "title": "CPC South America GTS - Daily Temp Anom",
+      "category": "map",
+      "image": "images/20261223_231742_cpc-south-america-gts-daily-temp-anom_ec7a696e.jpg",
+      "md5": "ec7a696ea412644682a6f3af1ea59556",
+      "updated_at": "2026-12-23T23:17:42Z"
+    },
     {
       "title": "CPC South America GTS - Daily Normal Temp",
       "category": "map",
