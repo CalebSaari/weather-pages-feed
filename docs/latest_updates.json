@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:48:21Z",
+  "updated_at": "2026-12-23T21:48:23Z",
   "items": [
+    {
+      "title": "Alaska APRFC FOP Map",
+      "category": "map",
+      "image": "images/20261223_214823_alaska-aprfc-fop-map_2f85f3c7.jpg",
+      "md5": "2f85f3c7412546e0ec1b6432353a7c44",
+      "updated_at": "2026-12-23T21:48:23Z"
+    },
     {
       "title": "Final FOP No Bounds",
       "category": "map",
