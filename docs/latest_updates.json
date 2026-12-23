@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:46:57Z",
+  "updated_at": "2026-12-23T22:47:00Z",
   "items": [
+    {
+      "title": "C3S Seasonal - NCEP 10m wind speed 3-month",
+      "category": "map",
+      "image": "images/20261223_224700_c3s-seasonal-ncep-10m-wind-speed-3-month_4864ffd5.jpg",
+      "md5": "4864ffd5a1e290ce065b99f762eec895",
+      "updated_at": "2026-12-23T22:47:00Z"
+    },
     {
       "title": "C3S Seasonal - Meteo-France sea ice concentration 1-month",
       "category": "graph",
