@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:16:44Z",
+  "updated_at": "2026-12-23T23:16:48Z",
   "items": [
+    {
+      "title": "CPC South America GFS - Week 1 Min Temp Anom",
+      "category": "map",
+      "image": "images/20261223_231648_cpc-south-america-gfs-week-1-min-temp-anom_4d437fd9.jpg",
+      "md5": "4d437fd9bd491e365a5dfac5b8640721",
+      "updated_at": "2026-12-23T23:16:48Z"
+    },
     {
       "title": "CPC South America GFS - Week 1 Min Temp",
       "category": "map",
