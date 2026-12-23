@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:55:59Z",
+  "updated_at": "2026-12-23T22:56:01Z",
   "items": [
+    {
+      "title": "JMA Estimated Seismic Intensity Distribution Map",
+      "category": "map",
+      "image": "images/20261223_225601_jma-estimated-seismic-intensity-distribution-map_c3a2a638.jpg",
+      "md5": "c3a2a6387143d5619e758c5e4e7b0822",
+      "updated_at": "2026-12-23T22:56:01Z"
+    },
     {
       "title": "JMA Earthquake Information (Seismic Intensity Map)",
       "category": "map",
