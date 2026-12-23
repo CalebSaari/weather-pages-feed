@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:22:29Z",
+  "updated_at": "2026-12-23T23:22:31Z",
   "items": [
+    {
+      "title": "NHC Marine Mexico Pacific - Wave Height (ft) - Image",
+      "category": "map",
+      "image": "images/20261223_232231_nhc-marine-mexico-pacific-wave-height-ft-image_4f102686.jpg",
+      "md5": "4f102686d3011709614eab7a122c2a0c",
+      "updated_at": "2026-12-23T23:22:31Z"
+    },
     {
       "title": "NHC Marine Mexico Pacific - Max 10m Wind (kt) - Image",
       "category": "map",
