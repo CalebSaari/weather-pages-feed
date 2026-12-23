@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:54:47Z",
+  "updated_at": "2026-12-23T21:54:50Z",
   "items": [
+    {
+      "title": "Hawaii Snowfall Analysis & Forecast (NOAA NDFD)",
+      "category": "map",
+      "image": "images/20261223_215450_hawaii-snowfall-analysis-forecast-noaa-ndfd_1c56edb5.jpg",
+      "md5": "1c56edb5dfcc2f08532dbc366127fa43",
+      "updated_at": "2026-12-23T21:54:50Z"
+    },
     {
       "title": "NWS Ice Accumulation Analysis (CRH)",
       "category": "map",
