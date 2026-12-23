@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:58:04Z",
+  "updated_at": "2026-12-23T21:58:09Z",
   "items": [
+    {
+      "title": "GLERL Annual Maximum Ice Cover Plot - Lake Michigan",
+      "category": "graph",
+      "image": "images/20261223_215809_glerl-annual-maximum-ice-cover-plot-lake-michigan_6cb0e78f.jpg",
+      "md5": "6cb0e78fc6573c0376a99ca604bddcbc",
+      "updated_at": "2026-12-23T21:58:09Z"
+    },
     {
       "title": "GLERL Annual Maximum Ice Cover Plot - Lake Superior",
       "category": "graph",
