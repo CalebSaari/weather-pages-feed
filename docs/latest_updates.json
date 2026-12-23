@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:47:48Z",
+  "updated_at": "2026-12-23T22:47:50Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal SST - Global (3Category Prob)",
+      "category": "map",
+      "image": "images/20261223_224750_cpc-nmme-seasonal-sst-global-3category-prob_3812eb8f.jpg",
+      "md5": "3812eb8f4499b21c2cc5d9919a6c9ad6",
+      "updated_at": "2026-12-23T22:47:50Z"
+    },
     {
       "title": "CPC NMME Seasonal SST - Global (SkillMaps)",
       "category": "map",
