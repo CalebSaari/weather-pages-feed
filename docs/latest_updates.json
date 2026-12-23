@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:44:57Z",
+  "updated_at": "2026-12-23T22:44:59Z",
   "items": [
+    {
+      "title": "C3S Seasonal - JMA 10m wind speed 1-month",
+      "category": "map",
+      "image": "images/20261223_224459_c3s-seasonal-jma-10m-wind-speed-1-month_a716e5e1.jpg",
+      "md5": "a716e5e1335386e40cb27da7d2bbf7e0",
+      "updated_at": "2026-12-23T22:44:59Z"
+    },
     {
       "title": "C3S Seasonal - ECMWF sea ice concentration 1-month",
       "category": "graph",
