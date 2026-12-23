@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:36:10Z",
+  "updated_at": "2026-12-23T22:36:12Z",
   "items": [
+    {
+      "title": "CPC ENSO Composite - La Nina Temperature (JAS)",
+      "category": "map",
+      "image": "images/20261223_223612_cpc-enso-composite-la-nina-temperature-jas_74d0e645.jpg",
+      "md5": "74d0e645096c9f110d579dda76779a8f",
+      "updated_at": "2026-12-23T22:36:12Z"
+    },
     {
       "title": "CPC ENSO Composite - La Nina Temperature (JJA)",
       "category": "map",
