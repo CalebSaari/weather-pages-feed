@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:17:20Z",
+  "updated_at": "2026-12-23T23:17:23Z",
   "items": [
+    {
+      "title": "CPC South America GTS - Daily Precip Reported",
+      "category": "map",
+      "image": "images/20261223_231723_cpc-south-america-gts-daily-precip-reported_7fb801a9.jpg",
+      "md5": "7fb801a90d03e236f91c7f8533b8e2c5",
+      "updated_at": "2026-12-23T23:17:23Z"
+    },
     {
       "title": "CPC South America GFS - Week 1 200mb Divg Anom",
       "category": "map",
