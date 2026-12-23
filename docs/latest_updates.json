@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:36:38Z",
+  "updated_at": "2026-12-23T21:36:40Z",
   "items": [
+    {
+      "title": "OPC North Pacific High Seas Forecast (HSFEP1)",
+      "category": "discussion",
+      "image": "images/20261223_213640_opc-north-pacific-high-seas-forecast-hsfep1_b3a77e10.jpg",
+      "md5": "b3a77e10e032a4555e23d9a55e4d42fa",
+      "updated_at": "2026-12-23T21:36:40Z"
+    },
     {
       "title": "OPC North Atlantic High Seas Forecast (HSFAT1)",
       "category": "discussion",
