@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:57:41Z",
+  "updated_at": "2026-12-23T21:57:44Z",
   "items": [
+    {
+      "title": "NWS ASIP Sea Surface Temperature - Cook Inlet",
+      "category": "map",
+      "image": "images/20261223_215744_nws-asip-sea-surface-temperature-cook-inlet_43520335.jpg",
+      "md5": "435203357d5686457d2733c86df7c091",
+      "updated_at": "2026-12-23T21:57:44Z"
+    },
     {
       "title": "NWS ASIP Sea Surface Temperature - Regional Analysis",
       "category": "map",
