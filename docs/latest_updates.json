@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:22:14Z",
+  "updated_at": "2026-12-23T23:22:16Z",
   "items": [
+    {
+      "title": "NHC Marine Mexico Pacific - Wind 10m (kt) - Image",
+      "category": "map",
+      "image": "images/20261223_232216_nhc-marine-mexico-pacific-wind-10m-kt-image_d77e09a7.jpg",
+      "md5": "d77e09a7bb545a49406acd37f9f3fab6",
+      "updated_at": "2026-12-23T23:22:16Z"
+    },
     {
       "title": "CPC Regional Mexico - 3-Month Temperature Anomaly",
       "category": "map",
