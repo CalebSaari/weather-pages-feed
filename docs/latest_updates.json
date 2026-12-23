@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:21:55Z",
+  "updated_at": "2026-12-23T23:21:58Z",
   "items": [
+    {
+      "title": "CPC Regional Mexico - Monthly Total Precipitation",
+      "category": "map",
+      "image": "images/20261223_232158_cpc-regional-mexico-monthly-total-precipitation_735935fd.jpg",
+      "md5": "735935fd83ae726165608eba440bef4f",
+      "updated_at": "2026-12-23T23:21:58Z"
+    },
     {
       "title": "CPC Regional Mexico - Weekly Temperature Anomaly",
       "category": "map",
