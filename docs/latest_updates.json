@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:44:05Z",
+  "updated_at": "2026-12-23T22:44:08Z",
   "items": [
+    {
+      "title": "C3S Seasonal - ECCC T2m 3-month",
+      "category": "map",
+      "image": "images/20261223_224408_c3s-seasonal-eccc-t2m-3-month_fe259479.jpg",
+      "md5": "fe2594795db959de83d3f4ca5d07cf15",
+      "updated_at": "2026-12-23T22:44:08Z"
+    },
     {
       "title": "C3S Seasonal - ECCC T2m 1-month",
       "category": "map",
