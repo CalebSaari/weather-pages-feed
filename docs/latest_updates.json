@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:45:06Z",
+  "updated_at": "2026-12-23T22:45:09Z",
   "items": [
+    {
+      "title": "C3S Seasonal - JMA SST 1-month",
+      "category": "map",
+      "image": "images/20261223_224509_c3s-seasonal-jma-sst-1-month_6e53c0d6.jpg",
+      "md5": "6e53c0d68f6e7bf1c1f28155fc00c16c",
+      "updated_at": "2026-12-23T22:45:09Z"
+    },
     {
       "title": "C3S Seasonal - JMA MSLP 3-month",
       "category": "map",
