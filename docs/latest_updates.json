@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:34:34Z",
+  "updated_at": "2026-12-23T22:34:37Z",
   "items": [
+    {
+      "title": "CPC ENSO Composite - El Nino Temperature (MJJ)",
+      "category": "map",
+      "image": "images/20261223_223437_cpc-enso-composite-el-nino-temperature-mjj_5962e585.jpg",
+      "md5": "5962e585514dcc64d1e6769b88018606",
+      "updated_at": "2026-12-23T22:34:37Z"
+    },
     {
       "title": "CPC ENSO Composite - El Nino Temperature (AMJ)",
       "category": "map",
