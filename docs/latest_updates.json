@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:56:16Z",
+  "updated_at": "2026-12-23T22:56:18Z",
   "items": [
+    {
+      "title": "VolcanoTracker - Eyjafjallajokull (Iceland)",
+      "category": "map",
+      "image": "images/20261223_225618_volcanotracker-eyjafjallajokull-iceland_9da997d4.jpg",
+      "md5": "9da997d4e766998a463d47cd8feecf56",
+      "updated_at": "2026-12-23T22:56:18Z"
+    },
     {
       "title": "VolcanoTracker - Stromboli (Italy)",
       "category": "map",
