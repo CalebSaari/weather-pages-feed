@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:12:09Z",
+  "updated_at": "2026-12-23T23:12:12Z",
   "items": [
+    {
+      "title": "JMA 1-Month Forecast - Temperature (1-Month)",
+      "category": "map",
+      "image": "images/20261223_231212_jma-1-month-forecast-temperature-1-month_da279362.jpg",
+      "md5": "da279362ee47162a92a31e8d18202f04",
+      "updated_at": "2026-12-23T23:12:12Z"
+    },
     {
       "title": "JMA Volcanic Warnings Map",
       "category": "map",
