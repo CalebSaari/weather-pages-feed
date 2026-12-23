@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:33:19Z",
+  "updated_at": "2026-12-23T22:33:22Z",
   "items": [
+    {
+      "title": "CPC ENSO - Equatorial Pacific T-Depth Anomalies Animation",
+      "category": "map",
+      "image": "images/20261223_223322_cpc-enso-equatorial-pacific-t-depth-anomalies-animation_4ef8215d.gif",
+      "md5": "4ef8215dcdc5c3c741034416368b76c8",
+      "updated_at": "2026-12-23T22:33:22Z"
+    },
     {
       "title": "CPC ENSO - Global Tropical SST Animation",
       "category": "map",
