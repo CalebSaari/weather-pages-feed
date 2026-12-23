@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:08:03Z",
+  "updated_at": "2026-12-23T22:08:05Z",
   "items": [
+    {
+      "title": "OSPO SST Anomaly Charts",
+      "category": "map",
+      "image": "images/20261223_220805_ospo-sst-anomaly-charts_930ed2ed.jpg",
+      "md5": "930ed2ed0ee18f8ac61553c994a72044",
+      "updated_at": "2026-12-23T22:08:05Z"
+    },
     {
       "title": "OSPO Coral Bleaching HotSpots Charts",
       "category": "map",
