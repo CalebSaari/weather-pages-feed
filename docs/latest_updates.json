@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:18:46Z",
+  "updated_at": "2026-12-23T23:18:49Z",
   "items": [
+    {
+      "title": "CPC Caribbean & CA CMORPH - May-Aug Clim Precip",
+      "category": "map",
+      "image": "images/20261223_231849_cpc-caribbean-ca-cmorph-may-aug-clim-precip_34e5fede.jpg",
+      "md5": "34e5fedef3aefff6e8151a86ba9c60db",
+      "updated_at": "2026-12-23T23:18:49Z"
+    },
     {
       "title": "CPC Caribbean & CA CMORPH - May-Aug Total Precip",
       "category": "map",
