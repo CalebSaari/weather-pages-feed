@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:42:20Z",
+  "updated_at": "2026-12-23T23:42:22Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Observations) - Visible Satellite",
+      "category": "map",
+      "image": "images/20261223_234222_spc-mesoanalysis-0h-observations-visible-satellite_0bcefdd1.jpg",
+      "md5": "0bcefdd1df5fa1151a2663ebec8b24e8",
+      "updated_at": "2026-12-23T23:42:22Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Observations) - Surface Observations",
       "category": "map",
