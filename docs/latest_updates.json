@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:13:37Z",
+  "updated_at": "2026-12-23T23:13:40Z",
   "items": [
+    {
+      "title": "ECMWF Charts - EFI 2 m Temperature and Shift of Tails",
+      "category": "map",
+      "image": "images/20261223_231340_ecmwf-charts-efi-2-m-temperature-and-shift-of-tails_67b23b92.jpg",
+      "md5": "67b23b9236aaad0484e9ce3ea05c36f7",
+      "updated_at": "2026-12-23T23:13:40Z"
+    },
     {
       "title": "ECMWF Charts - Multi-Parameter EFI (Last 24 Hours)",
       "category": "map",
