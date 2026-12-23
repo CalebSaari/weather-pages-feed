@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:15:17Z",
+  "updated_at": "2026-12-23T22:33:07Z",
   "items": [
+    {
+      "title": "CPC Seasonal Temperature Outlook",
+      "category": "map",
+      "image": "images/20261223_223307_cpc-seasonal-temperature-outlook_a31b3c01.jpg",
+      "md5": "a31b3c014ac291d60a4c9c15895d2315",
+      "updated_at": "2026-12-23T22:33:07Z"
+    },
     {
       "title": "CPC CFSR Isentropic Analysis - 450K Temperature (SH)",
       "category": "map",
