@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:45:23Z",
+  "updated_at": "2026-12-23T22:45:25Z",
   "items": [
+    {
+      "title": "C3S Seasonal - JMA T850 3-month",
+      "category": "map",
+      "image": "images/20261223_224525_c3s-seasonal-jma-t850-3-month_11368157.jpg",
+      "md5": "1136815777ed5f2b6cca8110cdf9a198",
+      "updated_at": "2026-12-23T22:45:25Z"
+    },
     {
       "title": "C3S Seasonal - JMA T850 1-month",
       "category": "map",
