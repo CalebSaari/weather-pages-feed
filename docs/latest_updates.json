@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:48:15Z",
+  "updated_at": "2026-12-23T21:48:18Z",
   "items": [
+    {
+      "title": "NWS GIS Viewer - Alaska Observed RFC QPE",
+      "category": "map",
+      "image": "images/20261223_214818_nws-gis-viewer-alaska-observed-rfc-qpe_fafb548e.jpg",
+      "md5": "fafb548e84158b64954dcf3b8a313b38",
+      "updated_at": "2026-12-23T21:48:18Z"
+    },
     {
       "title": "WPC Excessive Rainfall 94E/WBG",
       "category": "map",
