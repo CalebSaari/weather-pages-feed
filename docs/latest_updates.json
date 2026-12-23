@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:38:03Z",
+  "updated_at": "2026-12-23T22:38:05Z",
   "items": [
+    {
+      "title": "CPC Official NOAA ENSO Probabilities",
+      "category": "graph",
+      "image": "images/20261223_223805_cpc-official-noaa-enso-probabilities_bb14c985.jpg",
+      "md5": "bb14c985d55e5843ce3d22152977516a",
+      "updated_at": "2026-12-23T22:38:05Z"
+    },
     {
       "title": "CPC Official NOAA RONI Outlook",
       "category": "graph",
