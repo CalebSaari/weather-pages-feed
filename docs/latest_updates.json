@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:08:18Z",
+  "updated_at": "2026-12-23T22:08:21Z",
   "items": [
+    {
+      "title": "C3S multi-system SST 1-month",
+      "category": "map",
+      "image": "images/20261223_220821_c3s-multi-system-sst-1-month_b1fdb6cf.jpg",
+      "md5": "b1fdb6cfeb94196a251f97d51398598d",
+      "updated_at": "2026-12-23T22:08:21Z"
+    },
     {
       "title": "GLERL Great Lakes Surface Water Temperature (GLSEA)",
       "category": "map",
