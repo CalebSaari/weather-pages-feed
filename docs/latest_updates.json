@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:57:26Z",
+  "updated_at": "2026-12-23T21:57:29Z",
   "items": [
+    {
+      "title": "NWS ASIP Zoomable Map - Ice Forecast (FCST)",
+      "category": "map",
+      "image": "images/20261223_215729_nws-asip-zoomable-map-ice-forecast-fcst_9c54aa90.jpg",
+      "md5": "9c54aa909e91b88d45b1285d86c955e1",
+      "updated_at": "2026-12-23T21:57:29Z"
+    },
     {
       "title": "NWS ASIP Zoomable Map - Ice Stage (SA)",
       "category": "map",
