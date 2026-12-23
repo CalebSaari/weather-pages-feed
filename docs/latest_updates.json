@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:33:12Z",
+  "updated_at": "2026-12-23T22:33:14Z",
   "items": [
+    {
+      "title": "CPC ENSO - Tropical Pacific SST Animation",
+      "category": "map",
+      "image": "images/20261223_223314_cpc-enso-tropical-pacific-sst-animation_8e229e00.gif",
+      "md5": "8e229e00b221d0e257494ca2be106720",
+      "updated_at": "2026-12-23T22:33:14Z"
+    },
     {
       "title": "CPC Seasonal Precipitation Outlook",
       "category": "map",
