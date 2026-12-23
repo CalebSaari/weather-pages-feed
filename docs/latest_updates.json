@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:56:33Z",
+  "updated_at": "2026-12-23T22:56:35Z",
   "items": [
+    {
+      "title": "VolcanoTracker - Mount Nyiragongo (DR Congo)",
+      "category": "map",
+      "image": "images/20261223_225635_volcanotracker-mount-nyiragongo-dr-congo_33cf9d26.jpg",
+      "md5": "33cf9d26459a4f486a949161030eb531",
+      "updated_at": "2026-12-23T22:56:35Z"
+    },
     {
       "title": "VolcanoTracker - Piton de la Fournaise (Reunion Island, France)",
       "category": "map",
