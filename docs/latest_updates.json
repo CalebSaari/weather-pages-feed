@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:33:16Z",
+  "updated_at": "2026-12-23T22:33:19Z",
   "items": [
+    {
+      "title": "CPC ENSO - Global Tropical SST Animation",
+      "category": "map",
+      "image": "images/20261223_223319_cpc-enso-global-tropical-sst-animation_d9dac84a.gif",
+      "md5": "d9dac84a820b1a8ed155f470ff6df908",
+      "updated_at": "2026-12-23T22:33:19Z"
+    },
     {
       "title": "CPC ENSO - Tropical Pacific SST Anomalies Animation",
       "category": "map",
