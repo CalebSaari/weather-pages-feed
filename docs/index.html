@@ -1,31 +1,146 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Weather Feed</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 1.5rem;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1rem;
+    }
+    h1 { margin: 0; font-size: 1.6rem; }
+    #status { color: var(--muted); font-size: 0.9rem; }
+    .filters { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .filters button {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 0.45rem 0.9rem;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .filters button.active {
+      background: var(--accent);
+      color: #0f172a;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      background: #020617;
+    }
+    .card-body { padding: 0.75rem 1rem; }
+    .card-title { margin: 0 0 0.35rem; font-size: 1rem; }
+    .card-meta { color: var(--muted); font-size: 0.8rem; }
+  </style>
 </head>
 <body>
-  <h1>Weather Feed</h1>
-  <p id="status">Loading latest_updates.json...</p>
-  <div id="grid"></div>
+  <header>
+    <div>
+      <h1>Weather Feed</h1>
+      <div id="status">Loading latest updates...</div>
+    </div>
+    <div class="filters">
+      <button class="active" data-filter="all">All</button>
+      <button data-filter="map">Maps</button>
+      <button data-filter="graph">Graphs</button>
+      <button data-filter="discussion">Discussions</button>
+    </div>
+  </header>
+
+  <main id="feed" class="grid"></main>
+
   <script>
-    fetch("latest_updates.json")
-      .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(data => {
-        const items = data.items || [];
-        document.getElementById("status").textContent = `Items: ${items.length} (generated ${data.generated_at || "n/a"})`;
-        const grid = document.getElementById("grid");
-        items.slice(0, 60).forEach(it => {
-          const card = document.createElement("div");
-          card.style.margin = "12px 0";
-          card.innerHTML = `<h3>${it.title || it.id}</h3>` + (it.image ? `<img src="${it.image}" style="max-width:100%;height:auto;" loading="lazy" />` : "");
-          grid.appendChild(card);
-        });
-      })
-      .catch(err => {
-        document.getElementById("status").textContent = "Waiting for first mirror from Screenshot Bot (" + err + ").";
+    let allItems = [];
+    let currentFilter = "all";
+
+    document.querySelectorAll(".filters button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filters button").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentFilter = btn.dataset.filter;
+        render();
       });
+    });
+
+    function render() {
+      const feed = document.getElementById("feed");
+      const filtered = currentFilter === "all"
+        ? allItems
+        : allItems.filter((item) => (item.category || "").toLowerCase() === currentFilter);
+
+      if (!filtered.length) {
+        feed.innerHTML = "<p style='color:#94a3b8'>No items in this category yet.</p>";
+        return;
+      }
+
+      feed.innerHTML = filtered.map((item) => `
+        <article class="card">
+          <a href="./${item.image}?t=${encodeURIComponent(item.updated_at || "")}" target="_blank" rel="noopener">
+            <img src="./${item.image}?t=${encodeURIComponent(item.updated_at || "")}" alt="${item.title || "Weather item"}" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <h2 class="card-title">${item.title || item.image}</h2>
+            <div class="card-meta">${(item.category || "update").toUpperCase()} • ${item.updated_at || ""}</div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    async function loadFeed() {
+      const status = document.getElementById("status");
+      try {
+        const res = await fetch(`./latest_updates.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error(res.status);
+        const data = await res.json();
+        allItems = Array.isArray(data) ? data : (data.items || []);
+        status.textContent = `${allItems.length} items • Last updated: ${data.updated_at || "just now"}`;
+        render();
+      } catch (err) {
+        status.textContent = `Waiting for first mirror from Screenshot Bot (Error: ${err.message}).`;
+      }
+    }
+
+    loadFeed();
+    setInterval(loadFeed, 20000);
   </script>
 </body>
 </html>
