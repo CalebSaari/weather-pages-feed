@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:12:25Z",
+  "updated_at": "2026-12-23T23:12:28Z",
   "items": [
+    {
+      "title": "JMA 1-Month Forecast - Sunshine Duration (Week 1)",
+      "category": "map",
+      "image": "images/20261223_231228_jma-1-month-forecast-sunshine-duration-week-1_ad39be29.jpg",
+      "md5": "ad39be2904c349cca66817a195362025",
+      "updated_at": "2026-12-23T23:12:28Z"
+    },
     {
       "title": "JMA 1-Month Forecast - Sunshine Duration (1-Month)",
       "category": "map",
