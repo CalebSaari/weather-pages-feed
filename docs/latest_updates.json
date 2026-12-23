@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:41:08Z",
+  "updated_at": "2026-12-23T23:41:56Z",
   "items": [
+    {
+      "title": "SPC Day 1 Outlook",
+      "category": "map",
+      "image": "images/20261223_234156_spc-day-1-outlook_a74b7054.jpg",
+      "md5": "a74b70543a9e85bc10200d6a96004f9d",
+      "updated_at": "2026-12-23T23:41:56Z"
+    },
     {
       "title": "SPC Day 1 Text Outlook",
       "category": "discussion",
