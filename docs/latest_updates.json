@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:40:37Z",
+  "updated_at": "2026-12-23T21:40:40Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Upper Air) - 700-400mb Diff. Vorticity Advection",
+      "category": "map",
+      "image": "images/20261223_214040_spc-mesoanalysis-0h-upper-air-700-400mb-diff-vorticity-advec_f6ce926b.jpg",
+      "md5": "f6ce926bf2a70b6910685327d3995386",
+      "updated_at": "2026-12-23T21:40:40Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Upper Air) - 700-500mb Frontogenesis",
       "category": "map",
