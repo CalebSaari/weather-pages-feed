@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:55:54Z",
+  "updated_at": "2026-12-23T22:55:56Z",
   "items": [
+    {
+      "title": "JMA Tsunami Warnings / Advisories Map",
+      "category": "map",
+      "image": "images/20261223_225556_jma-tsunami-warnings-advisories-map_1b09fbec.jpg",
+      "md5": "1b09fbec9d131af9575cc9e144cf7a3a",
+      "updated_at": "2026-12-23T22:55:56Z"
+    },
     {
       "title": "Tertremo Live Earthquake Map",
       "category": "map",
