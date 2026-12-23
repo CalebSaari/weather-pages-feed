@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:45:25Z",
+  "updated_at": "2026-12-23T22:45:27Z",
   "items": [
+    {
+      "title": "C3S Seasonal - JMA U10hPa",
+      "category": "map",
+      "image": "images/20261223_224527_c3s-seasonal-jma-u10hpa_fe78056c.jpg",
+      "md5": "fe78056cd0443b9eacedfa5e8bd4166e",
+      "updated_at": "2026-12-23T22:45:27Z"
+    },
     {
       "title": "C3S Seasonal - JMA T850 3-month",
       "category": "map",
