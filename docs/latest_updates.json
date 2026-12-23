@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:16:09Z",
+  "updated_at": "2026-12-23T23:16:12Z",
   "items": [
+    {
+      "title": "SWFDP CMA-GEPS - Precip >= 100 mm/24H Prob (Shaded)",
+      "category": "map",
+      "image": "images/20261223_231612_swfdp-cma-geps-precip-100-mm-24h-prob-shaded_f121608f.jpg",
+      "md5": "f121608f1de72338bf47c60897c5e042",
+      "updated_at": "2026-12-23T23:16:12Z"
+    },
     {
       "title": "SWFDP CMA-GEPS - Precip >= 100 mm/6H Prob (Shaded)",
       "category": "map",
