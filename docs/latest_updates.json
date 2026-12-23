@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:51:06Z",
+  "updated_at": "2026-12-23T21:51:08Z",
   "items": [
+    {
+      "title": "C3S multi-system precipitation 3-month",
+      "category": "map",
+      "image": "images/20261223_215108_c3s-multi-system-precipitation-3-month_15f03b2c.jpg",
+      "md5": "15f03b2cb50c302b60c756be22d33489",
+      "updated_at": "2026-12-23T21:51:08Z"
+    },
     {
       "title": "C3S multi-system precipitation 1-month",
       "category": "map",
