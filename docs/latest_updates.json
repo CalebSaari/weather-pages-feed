@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:47:50Z",
+  "updated_at": "2026-12-23T23:47:52Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Fire Weather) - Sfc RH / Temp / Wind",
+      "category": "map",
+      "image": "images/20261223_234752_spc-mesoanalysis-0h-fire-weather-sfc-rh-temp-wind_13c364a8.jpg",
+      "md5": "13c364a8780faa1a41c9c4150107dfd6",
+      "updated_at": "2026-12-23T23:47:52Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Winter Weather) - Max Wet Bulb Temperature",
       "category": "map",
