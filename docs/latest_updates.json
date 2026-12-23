@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:59:06Z",
+  "updated_at": "2026-12-23T21:59:09Z",
   "items": [
+    {
+      "title": "GLERL Short-Term Ice Forecast (GLCFS) - Lakes Michigan & Huron - Ice Thickness",
+      "category": "map",
+      "image": "images/20261223_215909_glerl-short-term-ice-forecast-glcfs-lakes-michigan-huron-ice_d548f2b3.jpg",
+      "md5": "d548f2b3f5f7c7de35413a1844580457",
+      "updated_at": "2026-12-23T21:59:09Z"
+    },
     {
       "title": "GLERL Short-Term Ice Forecast (GLCFS) - Lakes Michigan & Huron - Ice Concentration",
       "category": "graph",
