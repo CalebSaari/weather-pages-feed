@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:57:50Z",
+  "updated_at": "2026-12-23T23:57:53Z",
   "items": [
+    {
+      "title": "NWS Watch, Warning, Advisory Display Map (US)",
+      "category": "map",
+      "image": "images/20261223_235753_nws-watch-warning-advisory-display-map-us_27eb2fb5.jpg",
+      "md5": "27eb2fb51fa583a7e723c5cac6b80954",
+      "updated_at": "2026-12-23T23:57:53Z"
+    },
     {
       "title": "Puerto Rico Maximum Relative Humidity Forecast",
       "category": "map",
