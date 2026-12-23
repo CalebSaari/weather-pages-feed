@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:45:12Z",
+  "updated_at": "2026-12-23T22:45:15Z",
   "items": [
+    {
+      "title": "C3S Seasonal - JMA SST indices",
+      "category": "map",
+      "image": "images/20261223_224515_c3s-seasonal-jma-sst-indices_420c4e1c.jpg",
+      "md5": "420c4e1c963d8d167f4a558526de478b",
+      "updated_at": "2026-12-23T22:45:15Z"
+    },
     {
       "title": "C3S Seasonal - JMA SST 3-month",
       "category": "map",
