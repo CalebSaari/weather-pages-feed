@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:45:05Z",
+  "updated_at": "2026-12-23T21:45:08Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Fire Weather) - Fosberg Index",
+      "category": "map",
+      "image": "images/20261223_214508_spc-mesoanalysis-0h-fire-weather-fosberg-index_953433de.jpg",
+      "md5": "953433de309cac6cd2b2cbc8a3cf2cc4",
+      "updated_at": "2026-12-23T21:45:08Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Fire Weather) - Sfc RH / Temp / Wind",
       "category": "map",
