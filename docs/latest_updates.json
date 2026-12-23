@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:10:59Z",
+  "updated_at": "2026-12-23T23:11:02Z",
   "items": [
+    {
+      "title": "China Observed 24-Hour Rainfall Map",
+      "category": "map",
+      "image": "images/20261223_231102_china-observed-24-hour-rainfall-map_ff6119a9.jpg",
+      "md5": "ff6119a97a9a11753723e73e31425d21",
+      "updated_at": "2026-12-23T23:11:02Z"
+    },
     {
       "title": "South America Observed 24-Hour Snowfall Map",
       "category": "map",
