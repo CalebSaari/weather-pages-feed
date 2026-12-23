@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:46:44Z",
+  "updated_at": "2026-12-23T22:46:47Z",
   "items": [
+    {
+      "title": "C3S Seasonal - Meteo-France T850 3-month",
+      "category": "map",
+      "image": "images/20261223_224647_c3s-seasonal-meteo-france-t850-3-month_9db84e0b.jpg",
+      "md5": "9db84e0be56d2e1778ba69ea94fe28aa",
+      "updated_at": "2026-12-23T22:46:47Z"
+    },
     {
       "title": "C3S Seasonal - Meteo-France T850 1-month",
       "category": "map",
