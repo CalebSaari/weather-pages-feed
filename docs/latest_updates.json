@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:51:26Z",
+  "updated_at": "2026-12-23T22:51:29Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal 2m Temp - South Asia (Anomalies)",
+      "category": "map",
+      "image": "images/20261223_225129_cpc-nmme-seasonal-2m-temp-south-asia-anomalies_53024513.jpg",
+      "md5": "53024513e18b375f9fb4b14c12fc0f2b",
+      "updated_at": "2026-12-23T22:51:29Z"
+    },
     {
       "title": "CPC NMME Seasonal 2m Temp - East Asia (SkillMaps)",
       "category": "map",
