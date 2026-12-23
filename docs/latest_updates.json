@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:42:39Z",
+  "updated_at": "2026-12-23T23:42:41Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Surface) - Instantaneous Contraction Rate (Sfc)",
+      "category": "map",
+      "image": "images/20261223_234241_spc-mesoanalysis-0h-surface-instantaneous-contraction-rate-s_6cf31ee9.jpg",
+      "md5": "6cf31ee93044e013699005e74e34ee6e",
+      "updated_at": "2026-12-23T23:42:41Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Surface) - Mixing Ratio / Theta",
       "category": "map",
