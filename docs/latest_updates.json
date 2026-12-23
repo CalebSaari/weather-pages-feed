@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:15:55Z",
+  "updated_at": "2026-12-23T23:15:58Z",
   "items": [
+    {
+      "title": "SWFDP CMA-GFS - Vorticity + HGT (500 hPa)",
+      "category": "map",
+      "image": "images/20261223_231558_swfdp-cma-gfs-vorticity-hgt-500-hpa_a3e811bd.jpg",
+      "md5": "a3e811bd92f8d06609014f14bf576507",
+      "updated_at": "2026-12-23T23:15:58Z"
+    },
     {
       "title": "NMC CMA Sand & Dust (ASDF-Beijing) (6)",
       "category": "map",
