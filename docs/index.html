@@ -365,3 +365,349 @@
       border-radius: 20px;
       padding: 8px 14px;
       font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+      display: none;
+      z-index: 20;
+    }
+
+    /* Discord-style Image Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.85);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+
+    .lightbox.open { display: flex; }
+
+    .lightbox img {
+      max-width: 94vw;
+      max-height: 84vh;
+      border-radius: 6px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+    }
+
+    .lightbox-meta {
+      margin-top: 10px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+    }
+
+    .lightbox-meta a {
+      color: #00a8fc;
+      text-decoration: none;
+    }
+
+    .lightbox-meta a:hover { text-decoration: underline; }
+
+    /* Mobile Responsive */
+    @media (max-width: 760px) {
+      .sidebar {
+        position: fixed;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 50;
+        transform: translateX(-100%);
+        transition: transform 0.2s ease;
+      }
+      .sidebar.open { transform: translateX(0); }
+      .menu-toggle { display: inline-block; }
+      .topbar-topic { display: none; }
+      .search-input { width: 120px; }
+    }
+  </style>
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <div class="server-header">⛈️ Weather Bot Feed</div>
+    <div class="channel-list">
+      <div class="channel-group">Weather Channels</div>
+      <button class="channel-btn active" data-filter="all">
+        <span class="channel-name"><span class="hash">#</span> all-updates</span>
+        <span class="count-badge" id="count-all">0</span>
+      </button>
+      <button class="channel-btn" data-filter="map">
+        <span class="channel-name"><span class="hash">#</span> maps</span>
+        <span class="count-badge" id="count-map">0</span>
+      </button>
+      <button class="channel-btn" data-filter="graph">
+        <span class="channel-name"><span class="hash">#</span> graphs</span>
+        <span class="count-badge" id="count-graph">0</span>
+      </button>
+      <button class="channel-btn" data-filter="discussion">
+        <span class="channel-name"><span class="hash">#</span> discussions</span>
+        <span class="count-badge" id="count-discussion">0</span>
+      </button>
+    </div>
+    <div class="sidebar-footer">
+      <span class="live-dot"></span>
+      <span id="status">Syncing live...</span>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle channels">☰</button>
+        <span class="hash">#</span>
+        <span class="topbar-title" id="channelTitle">all-updates</span>
+        <span class="topbar-topic" id="channelTopic">Live mirror of Discord weather alerts</span>
+      </div>
+      <div class="topbar-controls">
+        <input type="search" id="searchInput" class="search-input" placeholder="Search messages..." />
+        <button class="order-btn" id="orderToggle">Oldest → Newest</button>
+      </div>
+    </header>
+
+    <main class="messages" id="messages">
+      <div class="empty-state">Loading weather channel...</div>
+    </main>
+  </div>
+
+  <button class="jump-btn" id="jumpBtn">↓ Jump to Latest</button>
+
+  <div class="lightbox" id="lightbox">
+    <img id="lightboxImg" src="" alt="" />
+    <div class="lightbox-meta">
+      <span id="lightboxTitle"></span>
+      <a id="lightboxLink" href="#" target="_blank" rel="noopener">Open in Browser</a>
+    </div>
+  </div>
+
+  <script>
+    let allItems = [];
+    let currentFilter = "all";
+    let searchQuery = "";
+    let discordOrder = true; // true = oldest at top, newest at bottom (like Discord)
+    let lastFingerprint = "";
+
+    const messagesEl = document.getElementById("messages");
+    const statusEl = document.getElementById("status");
+    const channelTitleEl = document.getElementById("channelTitle");
+    const sidebarEl = document.getElementById("sidebar");
+    const jumpBtn = document.getElementById("jumpBtn");
+    const orderToggle = document.getElementById("orderToggle");
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxTitle = document.getElementById("lightboxTitle");
+    const lightboxLink = document.getElementById("lightboxLink");
+
+    const channelNames = {
+      all: "all-updates",
+      map: "maps",
+      graph: "graphs",
+      discussion: "discussions",
+    };
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function formatDiscordTime(iso) {
+      if (!iso) return "";
+      const d = new Date(iso);
+      if (Number.isNaN(d.getTime())) return iso;
+      const now = new Date();
+      const sameDay = d.toDateString() === now.toDateString();
+      const yesterday = new Date(now);
+      yesterday.setDate(now.getDate() - 1);
+      const isYesterday = d.toDateString() === yesterday.toDateString();
+      const timeStr = d.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+      if (sameDay) return `Today at ${timeStr}`;
+      if (isYesterday) return `Yesterday at ${timeStr}`;
+      return `${d.toLocaleDateString()} ${timeStr}`;
+    }
+
+    function formatDateDivider(iso) {
+      if (!iso) return "";
+      const d = new Date(iso);
+      if (Number.isNaN(d.getTime())) return "";
+      return d.toLocaleDateString([], { year: "numeric", month: "long", day: "numeric" });
+    }
+
+    function isNearBottom() {
+      return messagesEl.scrollHeight - messagesEl.scrollTop - messagesEl.clientHeight < 160;
+    }
+
+    function scrollToLatest() {
+      if (discordOrder) {
+        messagesEl.scrollTop = messagesEl.scrollHeight;
+      } else {
+        messagesEl.scrollTop = 0;
+      }
+    }
+
+    function updateCounts() {
+      document.getElementById("count-all").textContent = allItems.length;
+      document.getElementById("count-map").textContent = allItems.filter(i => (i.category || "").toLowerCase() === "map").length;
+      document.getElementById("count-graph").textContent = allItems.filter(i => (i.category || "").toLowerCase() === "graph").length;
+      document.getElementById("count-discussion").textContent = allItems.filter(i => (i.category || "").toLowerCase() === "discussion").length;
+    }
+
+    function render(forceScrollToLatest = false) {
+      const wasAtBottom = isNearBottom();
+
+      let list = allItems.filter((item) => {
+        if (currentFilter !== "all" && (item.category || "").toLowerCase() !== currentFilter) {
+          return false;
+        }
+        if (searchQuery && !(item.title || "").toLowerCase().includes(searchQuery)) {
+          return false;
+        }
+        return true;
+      });
+
+      // latest_updates.json stores newest first; reverse for Discord bottom-up order
+      if (discordOrder) {
+        list = [...list].reverse();
+      }
+
+      if (!list.length) {
+        messagesEl.innerHTML = `<div class="empty-state">No messages in #${channelNames[currentFilter]} yet.</div>`;
+        return;
+      }
+
+      let lastDateLabel = "";
+      const html = [];
+
+      for (const item of list) {
+        const dateLabel = formatDateDivider(item.updated_at);
+        if (dateLabel && dateLabel !== lastDateLabel) {
+          html.push(`<div class="date-divider"><span>${escapeHtml(dateLabel)}</span></div>`);
+          lastDateLabel = dateLabel;
+        }
+
+        const imgSrc = `./${item.image}?t=${encodeURIComponent(item.updated_at || "")}`;
+        const safeTitle = escapeHtml(item.title || item.image);
+        const safeCat = escapeHtml((item.category || "update").toUpperCase());
+        const safeTime = escapeHtml(formatDiscordTime(item.updated_at));
+
+        html.push(`
+          <article class="message">
+            <div class="avatar" aria-hidden="true">⛈️</div>
+            <div class="msg-body">
+              <div class="msg-header">
+                <span class="bot-name">Weather Bot</span>
+                <span class="app-tag">APP</span>
+                <span class="timestamp">${safeTime}</span>
+                <span class="cat-pill">${safeCat}</span>
+              </div>
+              <div class="msg-content">📸 ${safeTitle}</div>
+              <div class="attachment">
+                <img
+                  src="${imgSrc}"
+                  alt="${safeTitle}"
+                  loading="lazy"
+                  data-full="${imgSrc}"
+                  data-title="${safeTitle}"
+                />
+              </div>
+            </div>
+          </article>
+        `);
+      }
+
+      messagesEl.innerHTML = html.join("");
+
+      if (forceScrollToLatest || (discordOrder && wasAtBottom)) {
+        requestAnimationFrame(scrollToLatest);
+      }
+    }
+
+    async function loadFeed(isInitial = false) {
+      try {
+        const res = await fetch(`./latest_updates.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error(res.status);
+        const data = await res.json();
+        const items = Array.isArray(data) ? data : (data.items || []);
+        const fingerprint = `${items.length}|${data.updated_at || ""}|${items[0]?.image || ""}`;
+
+        statusEl.textContent = `${items.length} posts • Live`;
+
+        if (fingerprint !== lastFingerprint) {
+          lastFingerprint = fingerprint;
+          allItems = items;
+          updateCounts();
+          render(isInitial);
+        }
+      } catch (err) {
+        statusEl.textContent = `Waiting for sync (${err.message})`;
+      }
+    }
+
+    // Channel switching
+    document.querySelectorAll(".channel-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".channel-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentFilter = btn.dataset.filter;
+        channelTitleEl.textContent = channelNames[currentFilter];
+        sidebarEl.classList.remove("open");
+        render(true);
+      });
+    });
+
+    // Search filter
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      searchQuery = e.target.value.trim().toLowerCase();
+      render(false);
+    });
+
+    // Sort order toggle
+    orderToggle.addEventListener("click", () => {
+      discordOrder = !discordOrder;
+      orderToggle.textContent = discordOrder ? "Oldest → Newest" : "Newest → Oldest";
+      render(true);
+    });
+
+    // Mobile sidebar toggle
+    document.getElementById("menuToggle").addEventListener("click", () => {
+      sidebarEl.classList.toggle("open");
+    });
+
+    // Jump to latest button visibility
+    messagesEl.addEventListener("scroll", () => {
+      const showJump = discordOrder ? !isNearBottom() : messagesEl.scrollTop > 300;
+      jumpBtn.style.display = showJump ? "block" : "none";
+    });
+    jumpBtn.addEventListener("click", scrollToLatest);
+
+    // Lightbox click-to-zoom
+    messagesEl.addEventListener("click", (e) => {
+      const img = e.target.closest(".attachment img");
+      if (!img) return;
+      lightboxImg.src = img.dataset.full;
+      lightboxImg.alt = img.dataset.title;
+      lightboxTitle.textContent = img.dataset.title;
+      lightboxLink.href = img.dataset.full;
+      lightbox.classList.add("open");
+    });
+
+    lightbox.addEventListener("click", (e) => {
+      if (e.target === lightbox) lightbox.classList.remove("open");
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") lightbox.classList.remove("open");
+    });
+
+    loadFeed(true);
+    setInterval(() => loadFeed(false), 20000);
+  </script>
+</body>
+</html>
