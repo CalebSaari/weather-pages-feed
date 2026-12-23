@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:36:53Z",
+  "updated_at": "2026-12-23T22:36:56Z",
   "items": [
+    {
+      "title": "CPC ENSO Composite - La Nina Precipitation (OND)",
+      "category": "map",
+      "image": "images/20261223_223656_cpc-enso-composite-la-nina-precipitation-ond_f55b86f1.jpg",
+      "md5": "f55b86f177b7369bf8e2353916998ec9",
+      "updated_at": "2026-12-23T22:36:56Z"
+    },
     {
       "title": "CPC ENSO Composite - La Nina Precipitation (SON)",
       "category": "map",
