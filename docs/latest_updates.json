@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:41:56Z",
+  "updated_at": "2026-12-23T22:41:59Z",
   "items": [
+    {
+      "title": "C3S Seasonal - BOM 10m wind speed 3-month",
+      "category": "map",
+      "image": "images/20261223_224159_c3s-seasonal-bom-10m-wind-speed-3-month_55dfb767.jpg",
+      "md5": "55dfb767ece74f1db1da25448bb9fd5b",
+      "updated_at": "2026-12-23T22:41:59Z"
+    },
     {
       "title": "C3S Seasonal - BOM 10m wind speed 1-month",
       "category": "map",
