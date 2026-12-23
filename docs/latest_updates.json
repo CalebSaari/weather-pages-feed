@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:45:17Z",
+  "updated_at": "2026-12-23T22:45:20Z",
   "items": [
+    {
+      "title": "C3S Seasonal - JMA T2m 3-month",
+      "category": "map",
+      "image": "images/20261223_224520_c3s-seasonal-jma-t2m-3-month_30601575.jpg",
+      "md5": "30601575b8f3c9ce127183eb226c25db",
+      "updated_at": "2026-12-23T22:45:20Z"
+    },
     {
       "title": "C3S Seasonal - JMA T2m 1-month",
       "category": "map",
