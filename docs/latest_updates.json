@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:33:07Z",
+  "updated_at": "2026-12-23T22:33:12Z",
   "items": [
+    {
+      "title": "CPC Seasonal Precipitation Outlook",
+      "category": "map",
+      "image": "images/20261223_223312_cpc-seasonal-precipitation-outlook_eedcd429.jpg",
+      "md5": "eedcd42940ae0238fe82728566c359f7",
+      "updated_at": "2026-12-23T22:33:12Z"
+    },
     {
       "title": "CPC Seasonal Temperature Outlook",
       "category": "map",
