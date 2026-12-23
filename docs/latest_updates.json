@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:16:12Z",
+  "updated_at": "2026-12-23T23:16:15Z",
   "items": [
+    {
+      "title": "SWFDP CMA-GEPS - Wind10 >= 20 m/s Prob (Shaded)",
+      "category": "map",
+      "image": "images/20261223_231615_swfdp-cma-geps-wind10-20-m-s-prob-shaded_10313a4e.jpg",
+      "md5": "10313a4e78dbeaa2bfb13fa0a9159629",
+      "updated_at": "2026-12-23T23:16:15Z"
+    },
     {
       "title": "SWFDP CMA-GEPS - Precip >= 100 mm/24H Prob (Shaded)",
       "category": "map",
