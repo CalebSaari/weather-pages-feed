@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:40:01Z",
+  "updated_at": "2026-12-23T22:40:03Z",
   "items": [
+    {
+      "title": "CPC NMME Monthly Probability SST Forecast for USAPI - sst2",
+      "category": "map",
+      "image": "images/20261223_224003_cpc-nmme-monthly-probability-sst-forecast-for-usapi-sst2_9eea1314.jpg",
+      "md5": "9eea13145b7c33769aaeea5fb9e39368",
+      "updated_at": "2026-12-23T22:40:03Z"
+    },
     {
       "title": "CPC NMME Monthly Probability SST Forecast for USAPI - sst1",
       "category": "map",
