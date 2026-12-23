@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:38:31Z",
+  "updated_at": "2026-12-23T22:38:33Z",
   "items": [
+    {
+      "title": "CPC CFSv2 Monthly Nino3.4 (E3)",
+      "category": "map",
+      "image": "images/20261223_223833_cpc-cfsv2-monthly-nino3-4-e3_218ff616.jpg",
+      "md5": "218ff616b3a620d1839d38ed24ef7c7c",
+      "updated_at": "2026-12-23T22:38:33Z"
+    },
     {
       "title": "CPC CFSv2 Monthly Nino3.4 (E2)",
       "category": "map",
