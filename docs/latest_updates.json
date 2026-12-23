@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:16:25Z",
+  "updated_at": "2026-12-23T23:16:27Z",
   "items": [
+    {
+      "title": "SWFDP Ensemble Forecasts Stations - Philippines (Guiuan)",
+      "category": "map",
+      "image": "images/20261223_231627_swfdp-ensemble-forecasts-stations-philippines-guiuan_f9690e43.jpg",
+      "md5": "f9690e43b7cc8a6218b4dcb45d86d499",
+      "updated_at": "2026-12-23T23:16:27Z"
+    },
     {
       "title": "SWFDP Satellite - FY4A Visible",
       "category": "map",
