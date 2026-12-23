@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:14:31Z",
+  "updated_at": "2026-12-23T22:14:33Z",
   "items": [
+    {
+      "title": "CPC Polar Stratosphere - Ozone Hole Size Time Series",
+      "category": "graph",
+      "image": "images/20261223_221433_cpc-polar-stratosphere-ozone-hole-size-time-series_99c63e19.jpg",
+      "md5": "99c63e1928941891b3401df60b84ae11",
+      "updated_at": "2026-12-23T22:14:33Z"
+    },
     {
       "title": "CPC Stratospheric Intrusion GFS 0h - O3MR 400 hPa (NA)",
       "category": "map",
