@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:56:35Z",
+  "updated_at": "2026-12-23T22:56:38Z",
   "items": [
+    {
+      "title": "VolcanoTracker - Mount Erebus (Antarctica)",
+      "category": "map",
+      "image": "images/20261223_225638_volcanotracker-mount-erebus-antarctica_bca6b9cc.jpg",
+      "md5": "bca6b9cc4d0d288a5f3baaa5d415d157",
+      "updated_at": "2026-12-23T22:56:38Z"
+    },
     {
       "title": "VolcanoTracker - Mount Nyiragongo (DR Congo)",
       "category": "map",
