@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:46:27Z",
+  "updated_at": "2026-12-23T22:46:29Z",
   "items": [
+    {
+      "title": "C3S Seasonal - Meteo-France MSLP 3-month",
+      "category": "map",
+      "image": "images/20261223_224629_c3s-seasonal-meteo-france-mslp-3-month_961be789.jpg",
+      "md5": "961be7898a26521434aaafda4d9ffb91",
+      "updated_at": "2026-12-23T22:46:29Z"
+    },
     {
       "title": "C3S Seasonal - Meteo-France MSLP 1-month",
       "category": "map",
