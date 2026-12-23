@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:42:45Z",
+  "updated_at": "2026-12-23T21:42:47Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Composite Indices) - Sgfnt Tornado (Fixed Layer)",
+      "category": "map",
+      "image": "images/20261223_214247_spc-mesoanalysis-0h-composite-indices-sgfnt-tornado-fixed-la_cb89ed53.jpg",
+      "md5": "cb89ed53c9fd8780be1345ef9b6ef223",
+      "updated_at": "2026-12-23T21:42:47Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Composite Indices) - Supercell Composite (Left-Moving)",
       "category": "map",
