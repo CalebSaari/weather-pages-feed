@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:51:03Z",
+  "updated_at": "2026-12-23T21:51:06Z",
   "items": [
+    {
+      "title": "C3S multi-system precipitation 1-month",
+      "category": "map",
+      "image": "images/20261223_215106_c3s-multi-system-precipitation-1-month_2befe9ea.jpg",
+      "md5": "2befe9ea006e8736279b53a740e3475c",
+      "updated_at": "2026-12-23T21:51:06Z"
+    },
     {
       "title": "NOAA National Water Prediction Service (NWPS) - River Gauge Map",
       "category": "map",
