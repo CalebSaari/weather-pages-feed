@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:45:29Z",
+  "updated_at": "2026-12-23T22:45:32Z",
   "items": [
+    {
+      "title": "C3S Seasonal - JMA geopotential height 500hPa 3-month",
+      "category": "map",
+      "image": "images/20261223_224532_c3s-seasonal-jma-geopotential-height-500hpa-3-month_130db172.jpg",
+      "md5": "130db17256e47960d59d74e5ce0eb6d1",
+      "updated_at": "2026-12-23T22:45:32Z"
+    },
     {
       "title": "C3S Seasonal - JMA geopotential height 500hPa 1-month",
       "category": "map",
