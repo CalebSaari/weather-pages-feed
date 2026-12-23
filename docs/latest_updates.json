@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:40:40Z",
+  "updated_at": "2026-12-23T22:40:43Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal Probability Temperature Forecast for USAPI - t1",
+      "category": "map",
+      "image": "images/20261223_224043_cpc-nmme-seasonal-probability-temperature-forecast-for-usapi_90279a33.jpg",
+      "md5": "90279a3340837b0219c7b9e7d1483aa2",
+      "updated_at": "2026-12-23T22:40:43Z"
+    },
     {
       "title": "CPC NMME Monthly Probability Temperature Forecast for USAPI - t5",
       "category": "map",
