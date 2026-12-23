@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:58:09Z",
+  "updated_at": "2026-12-23T21:58:14Z",
   "items": [
+    {
+      "title": "GLERL Annual Maximum Ice Cover Plot - Lake Huron",
+      "category": "graph",
+      "image": "images/20261223_215814_glerl-annual-maximum-ice-cover-plot-lake-huron_e4a95baf.jpg",
+      "md5": "e4a95baf01da4cc19fb47ed0c0aa539c",
+      "updated_at": "2026-12-23T21:58:14Z"
+    },
     {
       "title": "GLERL Annual Maximum Ice Cover Plot - Lake Michigan",
       "category": "graph",
