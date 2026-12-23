@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:43:06Z",
+  "updated_at": "2026-12-23T22:43:09Z",
   "items": [
+    {
+      "title": "C3S Seasonal - CMCC geopotential height 500hPa 3-month",
+      "category": "map",
+      "image": "images/20261223_224309_c3s-seasonal-cmcc-geopotential-height-500hpa-3-month_83fc5df4.jpg",
+      "md5": "83fc5df4890c5ce93e23760417912841",
+      "updated_at": "2026-12-23T22:43:09Z"
+    },
     {
       "title": "C3S Seasonal - CMCC geopotential height 500hPa 1-month",
       "category": "map",
