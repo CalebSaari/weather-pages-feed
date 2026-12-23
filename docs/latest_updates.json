@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:51:07Z",
+  "updated_at": "2026-12-23T22:51:10Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal 2m Temp - Central Asia (StdAnom)",
+      "category": "map",
+      "image": "images/20261223_225110_cpc-nmme-seasonal-2m-temp-central-asia-stdanom_17f4e0ef.jpg",
+      "md5": "17f4e0efd846ae142d21d71187db8c0b",
+      "updated_at": "2026-12-23T22:51:10Z"
+    },
     {
       "title": "CPC NMME Seasonal 2m Temp - Central Asia (Anomalies)",
       "category": "map",
