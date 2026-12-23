@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:04:32Z",
+  "updated_at": "2026-12-23T22:04:34Z",
   "items": [
+    {
+      "title": "CPC Seasonal Drought Outlook",
+      "category": "map",
+      "image": "images/20261223_220434_cpc-seasonal-drought-outlook_149d1dc6.jpg",
+      "md5": "149d1dc6bcd2b71e86ff71d9bb1e59ec",
+      "updated_at": "2026-12-23T22:04:34Z"
+    },
     {
       "title": "CPC Monthly Drought Outlook",
       "category": "map",
