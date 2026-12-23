@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:57:13Z",
+  "updated_at": "2026-12-23T21:57:17Z",
   "items": [
+    {
+      "title": "NDFD AFG Map - Snow",
+      "category": "map",
+      "image": "images/20261223_215717_ndfd-afg-map-snow_b741c65f.jpg",
+      "md5": "b741c65f506a31414f2ec29d2ed5b9f8",
+      "updated_at": "2026-12-23T21:57:17Z"
+    },
     {
       "title": "NDFD AK Map - Snow",
       "category": "map",
