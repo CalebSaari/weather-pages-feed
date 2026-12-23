@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:02:58Z",
+  "updated_at": "2026-12-23T22:04:10Z",
   "items": [
+    {
+      "title": "SPC Day 1 Fire Weather Outlook",
+      "category": "map",
+      "image": "images/20261223_220410_spc-day-1-fire-weather-outlook_022115ac.jpg",
+      "md5": "022115ace2103761740cded846de65e2",
+      "updated_at": "2026-12-23T22:04:10Z"
+    },
     {
       "title": "C3S multi-system geopotential height 500hPa 3-month",
       "category": "map",
