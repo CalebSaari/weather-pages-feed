@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:48:36Z",
+  "updated_at": "2026-12-23T22:48:39Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal Precip - Global (StdAnom)",
+      "category": "map",
+      "image": "images/20261223_224839_cpc-nmme-seasonal-precip-global-stdanom_31c6878a.jpg",
+      "md5": "31c6878adb8b5418557cad99fb3ee16c",
+      "updated_at": "2026-12-23T22:48:39Z"
+    },
     {
       "title": "CPC NMME Seasonal Precip - Global (Anomalies)",
       "category": "map",
