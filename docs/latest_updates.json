@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:46:25Z",
+  "updated_at": "2026-12-23T23:46:27Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Composite Indices) - EHI - Sfc-3km",
+      "category": "map",
+      "image": "images/20261223_234627_spc-mesoanalysis-0h-composite-indices-ehi-sfc-3km_d4d2fb67.jpg",
+      "md5": "d4d2fb67aba0e636a27b19ca2098c6d5",
+      "updated_at": "2026-12-23T23:46:27Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Composite Indices) - EHI - Sfc-1km",
       "category": "map",
