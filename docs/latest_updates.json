@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:51:58Z",
+  "updated_at": "2026-12-23T22:55:54Z",
   "items": [
+    {
+      "title": "Tertremo Live Earthquake Map",
+      "category": "map",
+      "image": "images/20261223_225554_tertremo-live-earthquake-map_79482d85.jpg",
+      "md5": "79482d8528a3b75dd3537eaef397bc8d",
+      "updated_at": "2026-12-23T22:55:54Z"
+    },
     {
       "title": "CPC NMME Seasonal 2m Temp - USRCC (SkillMaps)",
       "category": "map",
