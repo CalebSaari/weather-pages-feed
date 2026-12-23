@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:35:48Z",
+  "updated_at": "2026-12-23T21:35:51Z",
   "items": [
+    {
+      "title": "Cyclocane Tropical Weather Outlook - North Indian Ocean",
+      "category": "map",
+      "image": "images/20261223_213551_cyclocane-tropical-weather-outlook-north-indian-ocean_03c79604.jpg",
+      "md5": "03c796044ec4ae6d0f865b4c72c66a9a",
+      "updated_at": "2026-12-23T21:35:51Z"
+    },
     {
       "title": "NHC Atlantic Tropical Weather Discussion",
       "category": "discussion",
