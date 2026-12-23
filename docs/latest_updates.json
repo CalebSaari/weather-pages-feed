@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:49:51Z",
+  "updated_at": "2026-12-23T22:49:53Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal Precip - South Asia (Masked StdAnom)",
+      "category": "map",
+      "image": "images/20261223_224953_cpc-nmme-seasonal-precip-south-asia-masked-stdanom_689b58ca.jpg",
+      "md5": "689b58ca4f2c9cdf75a66a70dd52276c",
+      "updated_at": "2026-12-23T22:49:53Z"
+    },
     {
       "title": "CPC NMME Seasonal Precip - South Asia (StdAnom)",
       "category": "map",
