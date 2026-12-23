@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:15:04Z",
+  "updated_at": "2026-12-23T22:15:06Z",
   "items": [
+    {
+      "title": "CPC SBUV/2 Total Ozone - Southern Hemisphere (SH)",
+      "category": "map",
+      "image": "images/20261223_221506_cpc-sbuv-2-total-ozone-southern-hemisphere-sh_3be5ef11.jpg",
+      "md5": "3be5ef11b3ca2a8d977279b186757edc",
+      "updated_at": "2026-12-23T22:15:06Z"
+    },
     {
       "title": "CPC SBUV/2 Total Ozone - Northern Hemisphere (NH)",
       "category": "map",
