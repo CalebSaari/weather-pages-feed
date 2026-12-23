@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:05:03Z",
+  "updated_at": "2026-12-23T22:05:06Z",
   "items": [
+    {
+      "title": "AirNow Current Air Quality Map",
+      "category": "map",
+      "image": "images/20261223_220506_airnow-current-air-quality-map_f430ec5e.jpg",
+      "md5": "f430ec5e60053f7395d2bfeb06dd79cf",
+      "updated_at": "2026-12-23T22:05:06Z"
+    },
     {
       "title": "OSPO SST Contour - Washington/Oregon Coast (Filled Contour)",
       "category": "map",
