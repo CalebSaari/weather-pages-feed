@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:11:41Z",
+  "updated_at": "2026-12-23T23:11:44Z",
   "items": [
+    {
+      "title": "JMA Surface Weather Map (Analysis & Forecast)",
+      "category": "map",
+      "image": "images/20261223_231144_jma-surface-weather-map-analysis-forecast_0868cca0.jpg",
+      "md5": "0868cca03c4d42f83f5a19bf379a72c5",
+      "updated_at": "2026-12-23T23:11:44Z"
+    },
     {
       "title": "JMA Weather Distribution Forecast Map",
       "category": "map",
