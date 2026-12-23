@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:58:23Z",
+  "updated_at": "2026-12-23T21:58:25Z",
   "items": [
+    {
+      "title": "GLERL Great Lakes Average Ice Concentration Chart (2025-2026)",
+      "category": "graph",
+      "image": "images/20261223_215825_glerl-great-lakes-average-ice-concentration-chart-2025-2026_c8b6a6b3.jpg",
+      "md5": "c8b6a6b34db25f9094c5c1f475961524",
+      "updated_at": "2026-12-23T21:58:25Z"
+    },
     {
       "title": "GLERL Historical Ice Cover Animation (1973-Present)",
       "category": "map",
