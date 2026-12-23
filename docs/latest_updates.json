@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:48:57Z",
+  "updated_at": "2026-12-23T22:49:00Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal Precip - Africa (SkillMaps)",
+      "category": "map",
+      "image": "images/20261223_224900_cpc-nmme-seasonal-precip-africa-skillmaps_95e0ef4f.jpg",
+      "md5": "95e0ef4fa7e3a1dff5136e3ce668fc12",
+      "updated_at": "2026-12-23T22:49:00Z"
+    },
     {
       "title": "CPC NMME Seasonal Precip - Africa (Masked StdAnom)",
       "category": "map",
