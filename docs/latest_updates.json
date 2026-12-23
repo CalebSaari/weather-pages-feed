@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:20:11Z",
+  "updated_at": "2026-12-23T23:20:13Z",
   "items": [
+    {
+      "title": "CPC Caribbean & CA CMORPH - Aug2026 Anom Precip",
+      "category": "map",
+      "image": "images/20261223_232013_cpc-caribbean-ca-cmorph-aug2026-anom-precip_e96b8e53.jpg",
+      "md5": "e96b8e532113c123f42880e08c3aa8db",
+      "updated_at": "2026-12-23T23:20:13Z"
+    },
     {
       "title": "CPC Caribbean & CA CMORPH - Aug2026 Clim Precip",
       "category": "map",
