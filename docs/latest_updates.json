@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:19:47Z",
+  "updated_at": "2026-12-23T23:19:50Z",
   "items": [
+    {
+      "title": "CPC Caribbean & CA CMORPH - Oct2026 Clim Precip",
+      "category": "map",
+      "image": "images/20261223_231950_cpc-caribbean-ca-cmorph-oct2026-clim-precip_81e361bf.jpg",
+      "md5": "81e361bf04d615f53a6cd890ece8335c",
+      "updated_at": "2026-12-23T23:19:50Z"
+    },
     {
       "title": "CPC Caribbean & CA CMORPH - Oct2026 Total Precip",
       "category": "map",
