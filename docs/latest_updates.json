@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:13:49Z",
+  "updated_at": "2026-12-23T23:13:52Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Ensemble Mean and Spread (2 m Temperature)",
+      "category": "map",
+      "image": "images/20261223_231352_ecmwf-charts-ensemble-mean-and-spread-2-m-temperature_1e50fdef.jpg",
+      "md5": "1e50fdef1023f43fe7b1210bd37e4b6e",
+      "updated_at": "2026-12-23T23:13:52Z"
+    },
     {
       "title": "ECMWF Charts - EFI CAPE and Shift of Tails",
       "category": "map",
