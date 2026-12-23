@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:11:49Z",
+  "updated_at": "2026-12-23T23:11:52Z",
   "items": [
+    {
+      "title": "JMA AMeDAS Map - Temperature",
+      "category": "map",
+      "image": "images/20261223_231152_jma-amedas-map-temperature_e9616637.jpg",
+      "md5": "e961663732860ed2eb2cc28be0768ab4",
+      "updated_at": "2026-12-23T23:11:52Z"
+    },
     {
       "title": "JMA Aeolian Dust (Kosa) Forecast Map",
       "category": "map",
