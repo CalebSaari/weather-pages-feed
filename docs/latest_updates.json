@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:45:41Z",
+  "updated_at": "2026-12-23T22:45:43Z",
   "items": [
+    {
+      "title": "C3S Seasonal - Met Office 10m wind speed 1-month",
+      "category": "map",
+      "image": "images/20261223_224543_c3s-seasonal-met-office-10m-wind-speed-1-month_726e1e7c.jpg",
+      "md5": "726e1e7ce10fad736a947d34adeacf4b",
+      "updated_at": "2026-12-23T22:45:43Z"
+    },
     {
       "title": "C3S Seasonal - JMA sea ice concentration 1-month",
       "category": "graph",
