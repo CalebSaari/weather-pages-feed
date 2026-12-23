@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:11:09Z",
+  "updated_at": "2026-12-23T22:11:12Z",
   "items": [
+    {
+      "title": "CPC Stratosphere GFS 0h Temperature - 1 hPa (NH)",
+      "category": "map",
+      "image": "images/20261223_221112_cpc-stratosphere-gfs-0h-temperature-1-hpa-nh_5e927886.jpg",
+      "md5": "5e927886e2e676fc6ccb8d989afef69f",
+      "updated_at": "2026-12-23T22:11:12Z"
+    },
     {
       "title": "WOUDC Stratospheric Ozone Data Products",
       "category": "map",
