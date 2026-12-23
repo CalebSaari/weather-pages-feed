@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:48:05Z",
+  "updated_at": "2026-12-23T22:48:08Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal SST - Atlantic (StdAnom)",
+      "category": "map",
+      "image": "images/20261223_224808_cpc-nmme-seasonal-sst-atlantic-stdanom_1650332f.jpg",
+      "md5": "1650332fd104f8c77ab04cd7d9cc6033",
+      "updated_at": "2026-12-23T22:48:08Z"
+    },
     {
       "title": "CPC NMME Seasonal SST - Atlantic (Anomalies)",
       "category": "map",
