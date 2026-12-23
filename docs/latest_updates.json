@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:49:40Z",
+  "updated_at": "2026-12-23T22:49:42Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal Precip - East Asia (SkillMaps)",
+      "category": "map",
+      "image": "images/20261223_224942_cpc-nmme-seasonal-precip-east-asia-skillmaps_7bc35474.jpg",
+      "md5": "7bc3547487c7b1d52c026a85c8a89efb",
+      "updated_at": "2026-12-23T22:49:42Z"
+    },
     {
       "title": "CPC NMME Seasonal Precip - East Asia (Masked StdAnom)",
       "category": "map",
