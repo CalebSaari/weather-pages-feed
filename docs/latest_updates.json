@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:46:55Z",
+  "updated_at": "2026-12-23T22:46:57Z",
   "items": [
+    {
+      "title": "C3S Seasonal - Meteo-France sea ice concentration 1-month",
+      "category": "graph",
+      "image": "images/20261223_224657_c3s-seasonal-meteo-france-sea-ice-concentration-1-month_6579affd.jpg",
+      "md5": "6579affd4ceda178f383cae986ff79c9",
+      "updated_at": "2026-12-23T22:46:57Z"
+    },
     {
       "title": "C3S Seasonal - Meteo-France precipitation 3-month",
       "category": "map",
