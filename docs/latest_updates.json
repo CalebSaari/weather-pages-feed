@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:46:13Z",
+  "updated_at": "2026-12-23T22:46:16Z",
   "items": [
+    {
+      "title": "C3S Seasonal - Met Office geopotential height 500hPa 3-month",
+      "category": "map",
+      "image": "images/20261223_224616_c3s-seasonal-met-office-geopotential-height-500hpa-3-month_fea0f305.jpg",
+      "md5": "fea0f3052eb1731c13c4c29ffb3cd3cd",
+      "updated_at": "2026-12-23T22:46:16Z"
+    },
     {
       "title": "C3S Seasonal - Met Office U10hPa",
       "category": "map",
