@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:16:21Z",
+  "updated_at": "2026-12-23T23:16:25Z",
   "items": [
+    {
+      "title": "SWFDP Satellite - FY4A Visible",
+      "category": "map",
+      "image": "images/20261223_231625_swfdp-satellite-fy4a-visible_dd6bd123.jpg",
+      "md5": "dd6bd123c097d28f1169df3fb4c2ccce",
+      "updated_at": "2026-12-23T23:16:25Z"
+    },
     {
       "title": "SWFDP CMA-GEPS - h500 Spaghetti (Line 576 gpm)",
       "category": "map",
