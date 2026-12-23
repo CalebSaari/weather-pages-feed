@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:36:35Z",
+  "updated_at": "2026-12-23T21:36:38Z",
   "items": [
+    {
+      "title": "OPC North Atlantic High Seas Forecast (HSFAT1)",
+      "category": "discussion",
+      "image": "images/20261223_213638_opc-north-atlantic-high-seas-forecast-hsfat1_80cc015d.jpg",
+      "md5": "80cc015dc09035b5ed06cc6eeab87da8",
+      "updated_at": "2026-12-23T21:36:38Z"
+    },
     {
       "title": "CPC Seasonal Drought Outlook Discussion",
       "category": "discussion",
