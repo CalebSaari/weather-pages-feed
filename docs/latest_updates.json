@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:37:35Z",
+  "updated_at": "2026-12-23T22:37:37Z",
   "items": [
+    {
+      "title": "CPC Global ENSO Temperature Linear Regression (MAM)",
+      "category": "map",
+      "image": "images/20261223_223737_cpc-global-enso-temperature-linear-regression-mam_10cef1d9.jpg",
+      "md5": "10cef1d92f9be97097256939588346e2",
+      "updated_at": "2026-12-23T22:37:37Z"
+    },
     {
       "title": "CPC Global ENSO Temperature Linear Regression (FMA)",
       "category": "map",
