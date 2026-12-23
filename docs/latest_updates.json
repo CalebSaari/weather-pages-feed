@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:37:48Z",
+  "updated_at": "2026-12-23T22:37:51Z",
   "items": [
+    {
+      "title": "CPC Global ENSO Temperature Linear Regression (ASO)",
+      "category": "map",
+      "image": "images/20261223_223751_cpc-global-enso-temperature-linear-regression-aso_ab390148.jpg",
+      "md5": "ab39014808d8a3f2208545f0350863af",
+      "updated_at": "2026-12-23T22:37:51Z"
+    },
     {
       "title": "CPC Global ENSO Temperature Linear Regression (JAS)",
       "category": "map",
