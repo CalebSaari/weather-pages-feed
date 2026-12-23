@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:21:51Z",
+  "updated_at": "2026-12-23T23:21:53Z",
   "items": [
+    {
+      "title": "CPC Regional Mexico - Weekly Minimum Temperature",
+      "category": "map",
+      "image": "images/20261223_232153_cpc-regional-mexico-weekly-minimum-temperature_c4e9f577.jpg",
+      "md5": "c4e9f5774551253b9f2501edc82c63b7",
+      "updated_at": "2026-12-23T23:21:53Z"
+    },
     {
       "title": "CPC Regional Mexico - Weekly Maximum Temperature",
       "category": "map",
