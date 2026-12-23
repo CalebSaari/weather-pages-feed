@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:59:17Z",
+  "updated_at": "2026-12-23T21:59:20Z",
   "items": [
+    {
+      "title": "GLERL Short-Term Ice Forecast (GLCFS) - Lake Erie - Ice Velocity",
+      "category": "map",
+      "image": "images/20261223_215920_glerl-short-term-ice-forecast-glcfs-lake-erie-ice-velocity_dc844bb7.jpg",
+      "md5": "dc844bb70b8903376bd68471a3630bda",
+      "updated_at": "2026-12-23T21:59:20Z"
+    },
     {
       "title": "GLERL Short-Term Ice Forecast (GLCFS) - Lake Erie - Ice Thickness",
       "category": "map",
