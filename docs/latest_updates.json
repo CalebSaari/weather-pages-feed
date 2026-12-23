@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:14:27Z",
+  "updated_at": "2026-12-23T23:14:30Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Sub-Seasonal MSLP Weekly Anomalies",
+      "category": "map",
+      "image": "images/20261223_231430_ecmwf-charts-sub-seasonal-mslp-weekly-anomalies_1fc043a1.jpg",
+      "md5": "1fc043a1eeb389cb4c68615702d65afc",
+      "updated_at": "2026-12-23T23:14:30Z"
+    },
     {
       "title": "ECMWF Charts - Sub-Seasonal Precipitation Weekly Anomalies",
       "category": "map",
