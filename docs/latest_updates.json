@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:35:38Z",
+  "updated_at": "2026-12-23T22:35:41Z",
   "items": [
+    {
+      "title": "CPC ENSO Composite - El Nino Snow (JJA)",
+      "category": "map",
+      "image": "images/20261223_223541_cpc-enso-composite-el-nino-snow-jja_5e7d6429.jpg",
+      "md5": "5e7d64296564637046204e6b65709c39",
+      "updated_at": "2026-12-23T22:35:41Z"
+    },
     {
       "title": "CPC ENSO Composite - El Nino Snow (MJJ)",
       "category": "map",
