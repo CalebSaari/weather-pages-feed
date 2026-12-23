@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:17:42Z",
+  "updated_at": "2026-12-23T23:17:44Z",
   "items": [
+    {
+      "title": "CPC Central America Hazards Outlook (PDF)",
+      "category": "map",
+      "image": "images/20261223_231744_cpc-central-america-hazards-outlook-pdf_89db57ed.jpg",
+      "md5": "89db57edaee7f2348cb92b6f7cae220a",
+      "updated_at": "2026-12-23T23:17:44Z"
+    },
     {
       "title": "CPC South America GTS - Daily Temp Anom",
       "category": "map",
