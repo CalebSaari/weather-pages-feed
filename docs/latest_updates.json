@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:45:34Z",
+  "updated_at": "2026-12-23T22:45:37Z",
   "items": [
+    {
+      "title": "C3S Seasonal - JMA precipitation 3-month",
+      "category": "map",
+      "image": "images/20261223_224537_c3s-seasonal-jma-precipitation-3-month_66741d84.jpg",
+      "md5": "66741d84fe1004b51e4492c5709d064b",
+      "updated_at": "2026-12-23T22:45:37Z"
+    },
     {
       "title": "C3S Seasonal - JMA precipitation 1-month",
       "category": "map",
