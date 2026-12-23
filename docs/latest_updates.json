@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:21:40Z",
+  "updated_at": "2026-12-23T23:21:42Z",
   "items": [
+    {
+      "title": "CPC JAWF Mexico - Temperature (GTS Stations Only)",
+      "category": "map",
+      "image": "images/20261223_232142_cpc-jawf-mexico-temperature-gts-stations-only_1c51e416.jpg",
+      "md5": "1c51e41681ba4ba4602a5a36554fd496",
+      "updated_at": "2026-12-23T23:21:42Z"
+    },
     {
       "title": "CPC JAWF Mexico - GFS Precipitation Forecasts",
       "category": "map",
