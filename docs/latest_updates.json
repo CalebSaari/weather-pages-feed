@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:51:21Z",
+  "updated_at": "2026-12-23T22:51:23Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal 2m Temp - East Asia (Masked StdAnom)",
+      "category": "map",
+      "image": "images/20261223_225123_cpc-nmme-seasonal-2m-temp-east-asia-masked-stdanom_b5eec3f5.jpg",
+      "md5": "b5eec3f5400435784e3151b9d5ba51de",
+      "updated_at": "2026-12-23T22:51:23Z"
+    },
     {
       "title": "CPC NMME Seasonal 2m Temp - East Asia (StdAnom)",
       "category": "map",
