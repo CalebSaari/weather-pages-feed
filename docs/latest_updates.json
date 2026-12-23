@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:57:01Z",
+  "updated_at": "2026-12-23T23:57:04Z",
   "items": [
+    {
+      "title": "National Low-Level Wind Shear Wind Speed Forecast",
+      "category": "map",
+      "image": "images/20261223_235704_national-low-level-wind-shear-wind-speed-forecast_25e9298a.jpg",
+      "md5": "25e9298a3c5ee5e8c43b16d3a83f51f1",
+      "updated_at": "2026-12-23T23:57:04Z"
+    },
     {
       "title": "National Visibility Forecast",
       "category": "map",
