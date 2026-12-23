@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:34:16Z",
+  "updated_at": "2026-12-23T22:34:19Z",
   "items": [
+    {
+      "title": "CPC ENSO - Equatorial Upper-Ocean Temperature Anomalies",
+      "category": "map",
+      "image": "images/20261223_223419_cpc-enso-equatorial-upper-ocean-temperature-anomalies_92dadfa6.jpg",
+      "md5": "92dadfa60a89565779bbfe85a7cf891f",
+      "updated_at": "2026-12-23T22:34:19Z"
+    },
     {
       "title": "CPC ENSO - Sea Level Anomalies",
       "category": "map",
