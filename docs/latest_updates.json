@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:19:14Z",
+  "updated_at": "2026-12-23T23:19:17Z",
   "items": [
+    {
+      "title": "CPC Caribbean & CA CMORPH - Dec-Apr % Normal",
+      "category": "map",
+      "image": "images/20261223_231917_cpc-caribbean-ca-cmorph-dec-apr-normal_99700f89.jpg",
+      "md5": "99700f896e696653223f0be2eff63a09",
+      "updated_at": "2026-12-23T23:19:17Z"
+    },
     {
       "title": "CPC Caribbean & CA CMORPH - Dec-Apr Anom Precip",
       "category": "map",
