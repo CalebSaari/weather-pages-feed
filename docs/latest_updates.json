@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:46:00Z",
+  "updated_at": "2026-12-23T23:46:02Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Composite Indices) - Sgfnt Hail",
+      "category": "map",
+      "image": "images/20261223_234602_spc-mesoanalysis-0h-composite-indices-sgfnt-hail_46c29485.jpg",
+      "md5": "46c294853d9135727fdc8defb151ba94",
+      "updated_at": "2026-12-23T23:46:02Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Composite Indices) - Violent Tornado Parameter (VTP)",
       "category": "map",
