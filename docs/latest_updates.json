@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:12:28Z",
+  "updated_at": "2026-12-23T23:12:30Z",
   "items": [
+    {
+      "title": "JMA 1-Month Forecast - Snowfall (1-Month)",
+      "category": "map",
+      "image": "images/20261223_231230_jma-1-month-forecast-snowfall-1-month_c9ba4db1.jpg",
+      "md5": "c9ba4db15963c56b9f1eb2c8adffca3c",
+      "updated_at": "2026-12-23T23:12:30Z"
+    },
     {
       "title": "JMA 1-Month Forecast - Sunshine Duration (Week 1)",
       "category": "map",
