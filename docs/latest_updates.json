@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:33:54Z",
+  "updated_at": "2026-12-23T22:33:56Z",
   "items": [
+    {
+      "title": "CPC ENSO - Monthly SST Anomalies Time Series (4 Nino Regions)",
+      "category": "graph",
+      "image": "images/20261223_223356_cpc-enso-monthly-sst-anomalies-time-series-4-nino-regions_7700a555.jpg",
+      "md5": "7700a55541cf0e92e63b694944ae19cf",
+      "updated_at": "2026-12-23T22:33:56Z"
+    },
     {
       "title": "CPC ENSO - Most Recent Monthly SST Anomalies",
       "category": "map",
