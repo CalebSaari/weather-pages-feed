@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:17:08Z",
+  "updated_at": "2026-12-23T23:17:11Z",
   "items": [
+    {
+      "title": "CPC South America GFS - Week 1 700mb Divg Anom",
+      "category": "map",
+      "image": "images/20261223_231711_cpc-south-america-gfs-week-1-700mb-divg-anom_13d1a36a.jpg",
+      "md5": "13d1a36a3bbad2dce7c1f248cde46741",
+      "updated_at": "2026-12-23T23:17:11Z"
+    },
     {
       "title": "CPC South America GFS - Week 1 700mb Wind Anom",
       "category": "map",
