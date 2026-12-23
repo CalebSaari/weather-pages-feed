@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:17:28Z",
+  "updated_at": "2026-12-23T23:17:30Z",
   "items": [
+    {
+      "title": "CPC South America GTS - Daily Precip %Normal",
+      "category": "map",
+      "image": "images/20261223_231730_cpc-south-america-gts-daily-precip-normal_7600072c.jpg",
+      "md5": "7600072c84a60b43450b4da6e1a3570e",
+      "updated_at": "2026-12-23T23:17:30Z"
+    },
     {
       "title": "CPC South America GTS - Daily Precip Anom",
       "category": "map",
