@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:48:42Z",
+  "updated_at": "2026-12-23T22:48:45Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal Precip - Global (SkillMaps)",
+      "category": "map",
+      "image": "images/20261223_224845_cpc-nmme-seasonal-precip-global-skillmaps_138fe627.jpg",
+      "md5": "138fe627be11275095a1f758f5f32b35",
+      "updated_at": "2026-12-23T22:48:45Z"
+    },
     {
       "title": "CPC NMME Seasonal Precip - Global (Masked StdAnom)",
       "category": "map",
