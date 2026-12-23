@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:49:00Z",
+  "updated_at": "2026-12-23T22:49:02Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal Precip - CAM&Caribbean (Anomalies)",
+      "category": "map",
+      "image": "images/20261223_224902_cpc-nmme-seasonal-precip-cam-caribbean-anomalies_cdcc4b3e.jpg",
+      "md5": "cdcc4b3e3823f8796093190f1c55bb77",
+      "updated_at": "2026-12-23T22:49:02Z"
+    },
     {
       "title": "CPC NMME Seasonal Precip - Africa (SkillMaps)",
       "category": "map",
