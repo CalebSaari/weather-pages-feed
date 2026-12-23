@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:04:43Z",
+  "updated_at": "2026-12-23T22:04:45Z",
   "items": [
+    {
+      "title": "CPC UV Alert Map (USA)",
+      "category": "map",
+      "image": "images/20261223_220445_cpc-uv-alert-map-usa_bed59fff.jpg",
+      "md5": "bed59fff02e14e65eb96506d3340c84e",
+      "updated_at": "2026-12-23T22:04:45Z"
+    },
     {
       "title": "CPC Current UV Index Forecast Map",
       "category": "map",
