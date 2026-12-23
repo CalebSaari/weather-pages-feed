@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:14:52Z",
+  "updated_at": "2026-12-23T22:14:54Z",
   "items": [
+    {
+      "title": "CPC Polar Stratosphere - S.H. Polar Temps vs Eddy Heat Flux",
+      "category": "map",
+      "image": "images/20261223_221454_cpc-polar-stratosphere-s-h-polar-temps-vs-eddy-heat-flux_fb977879.jpg",
+      "md5": "fb97787949fbf4484dd75c91986d2049",
+      "updated_at": "2026-12-23T22:14:54Z"
+    },
     {
       "title": "CPC Polar Stratosphere - South Poleward Eddy Heat Flux (100 hPa)",
       "category": "map",
