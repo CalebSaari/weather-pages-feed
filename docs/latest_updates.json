@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:18:41Z",
+  "updated_at": "2026-12-23T23:18:43Z",
   "items": [
+    {
+      "title": "CPC Central America GTS - Daily Temp Anom",
+      "category": "map",
+      "image": "images/20261223_231843_cpc-central-america-gts-daily-temp-anom_252623d3.jpg",
+      "md5": "252623d362a959dc22027c33cca13262",
+      "updated_at": "2026-12-23T23:18:43Z"
+    },
     {
       "title": "CPC Central America GTS - Daily Normal",
       "category": "map",
