@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:47:50Z",
+  "updated_at": "2026-12-23T22:47:53Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal SST - Pacific (Anomalies)",
+      "category": "map",
+      "image": "images/20261223_224753_cpc-nmme-seasonal-sst-pacific-anomalies_bbac2df6.jpg",
+      "md5": "bbac2df6505987f2c1214334f0881fd7",
+      "updated_at": "2026-12-23T22:47:53Z"
+    },
     {
       "title": "CPC NMME Seasonal SST - Global (3Category Prob)",
       "category": "map",
