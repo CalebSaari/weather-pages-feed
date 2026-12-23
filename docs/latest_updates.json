@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:59:22Z",
+  "updated_at": "2026-12-23T21:59:24Z",
   "items": [
+    {
+      "title": "GLERL Short-Term Ice Forecast (GLCFS) - Lake America (Ontario) - Ice Thickness",
+      "category": "map",
+      "image": "images/20261223_215924_glerl-short-term-ice-forecast-glcfs-lake-america-ontario-ice_643c2503.jpg",
+      "md5": "643c250350eec26733a14d1b6069c14e",
+      "updated_at": "2026-12-23T21:59:24Z"
+    },
     {
       "title": "GLERL Short-Term Ice Forecast (GLCFS) - Lake America (Ontario) - Ice Concentration",
       "category": "graph",
