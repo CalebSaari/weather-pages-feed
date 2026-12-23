@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:04:52Z",
+  "updated_at": "2026-12-23T22:04:55Z",
   "items": [
+    {
+      "title": "NIFC Current Wildland Fire Potential Outlook (Month 1)",
+      "category": "map",
+      "image": "images/20261223_220455_nifc-current-wildland-fire-potential-outlook-month-1_a445c3ac.jpg",
+      "md5": "a445c3ac87afb24edfa46942f058e9b0",
+      "updated_at": "2026-12-23T22:04:55Z"
+    },
     {
       "title": "CPC Seasonal Soil Moisture Precip-Temp Outlook (Lead 1)",
       "category": "map",
