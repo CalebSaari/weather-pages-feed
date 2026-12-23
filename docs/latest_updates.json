@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:44:22Z",
+  "updated_at": "2026-12-23T22:44:25Z",
   "items": [
+    {
+      "title": "C3S Seasonal - ECMWF 10m wind speed 1-month",
+      "category": "map",
+      "image": "images/20261223_224425_c3s-seasonal-ecmwf-10m-wind-speed-1-month_068898c7.jpg",
+      "md5": "068898c7350f26676f7b92aa09937cc2",
+      "updated_at": "2026-12-23T22:44:25Z"
+    },
     {
       "title": "C3S Seasonal - ECCC precipitation 3-month",
       "category": "map",
