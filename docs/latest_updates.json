@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:47:10Z",
+  "updated_at": "2026-12-23T22:47:12Z",
   "items": [
+    {
+      "title": "C3S Seasonal - NCEP SST indices",
+      "category": "map",
+      "image": "images/20261223_224712_c3s-seasonal-ncep-sst-indices_72a7ac08.jpg",
+      "md5": "72a7ac08a673de5f99a59ffaadbb89d7",
+      "updated_at": "2026-12-23T22:47:12Z"
+    },
     {
       "title": "C3S Seasonal - NCEP SST 3-month",
       "category": "map",
