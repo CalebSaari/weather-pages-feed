@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:35:00Z",
+  "updated_at": "2026-12-23T22:35:02Z",
   "items": [
+    {
+      "title": "CPC ENSO Composite - El Nino Precipitation (MAM)",
+      "category": "map",
+      "image": "images/20261223_223502_cpc-enso-composite-el-nino-precipitation-mam_2195ad33.jpg",
+      "md5": "2195ad33da0e4322912f4eb01946470a",
+      "updated_at": "2026-12-23T22:35:02Z"
+    },
     {
       "title": "CPC ENSO Composite - El Nino Precipitation (FMA)",
       "category": "map",
