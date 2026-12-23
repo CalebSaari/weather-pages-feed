@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:41:34Z",
+  "updated_at": "2026-12-23T22:41:37Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Seasonal Sea Surface Temperature Anomaly",
+      "category": "map",
+      "image": "images/20261223_224137_ecmwf-charts-seasonal-sea-surface-temperature-anomaly_a83cbf82.jpg",
+      "md5": "a83cbf82ae1ceaf80a8d4ec33771ab90",
+      "updated_at": "2026-12-23T22:41:37Z"
+    },
     {
       "title": "ECMWF Charts - Seasonal MSLP Anomaly",
       "category": "map",
