@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:54:50Z",
+  "updated_at": "2026-12-23T21:54:52Z",
   "items": [
+    {
+      "title": "Alaska Snowfall Analysis & Forecast (NOAA NDFD)",
+      "category": "map",
+      "image": "images/20261223_215452_alaska-snowfall-analysis-forecast-noaa-ndfd_8b5b5faa.jpg",
+      "md5": "8b5b5faa5ff77b2a27c9cc1accf78cc9",
+      "updated_at": "2026-12-23T21:54:52Z"
+    },
     {
       "title": "Hawaii Snowfall Analysis & Forecast (NOAA NDFD)",
       "category": "map",
