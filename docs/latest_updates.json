@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:48:13Z",
+  "updated_at": "2026-12-23T22:48:15Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal SST - Indian Ocean (Anomalies)",
+      "category": "map",
+      "image": "images/20261223_224815_cpc-nmme-seasonal-sst-indian-ocean-anomalies_9b83d8d4.jpg",
+      "md5": "9b83d8d47ba7781b66e8adfdf23c3793",
+      "updated_at": "2026-12-23T22:48:15Z"
+    },
     {
       "title": "CPC NMME Seasonal SST - Atlantic (SkillMaps)",
       "category": "map",
