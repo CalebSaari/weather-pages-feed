@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:33:49Z",
+  "updated_at": "2026-12-23T22:33:52Z",
   "items": [
+    {
+      "title": "CPC ENSO - Weekly SST and Climatology Time Series (4 Nino Regions)",
+      "category": "graph",
+      "image": "images/20261223_223352_cpc-enso-weekly-sst-and-climatology-time-series-4-nino-regio_05cc9279.jpg",
+      "md5": "05cc9279c855acac7b3eacb62fc0dc61",
+      "updated_at": "2026-12-23T22:33:52Z"
+    },
     {
       "title": "CPC ENSO - Weekly SST Anomalies Time Series (4 Nino Regions)",
       "category": "graph",
