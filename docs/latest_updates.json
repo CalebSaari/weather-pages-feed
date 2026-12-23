@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:48:50Z",
+  "updated_at": "2026-12-23T22:48:54Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal Precip - Africa (StdAnom)",
+      "category": "map",
+      "image": "images/20261223_224854_cpc-nmme-seasonal-precip-africa-stdanom_527f6023.jpg",
+      "md5": "527f6023555837a5d595c44dd50fb4a4",
+      "updated_at": "2026-12-23T22:48:54Z"
+    },
     {
       "title": "CPC NMME Seasonal Precip - Africa (Anomalies)",
       "category": "map",
