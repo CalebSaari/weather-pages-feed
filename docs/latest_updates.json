@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:46:25Z",
+  "updated_at": "2026-12-23T21:46:27Z",
   "items": [
+    {
+      "title": "JMA Tropical Cyclone (Typhoon) Information Map",
+      "category": "map",
+      "image": "images/20261223_214627_jma-tropical-cyclone-typhoon-information-map_fc8c73b6.jpg",
+      "md5": "fc8c73b65528bf2a46e7a0b3067ebde1",
+      "updated_at": "2026-12-23T21:46:27Z"
+    },
     {
       "title": "Cyclocane Spaghetti Model Map - 08 SH",
       "category": "map",
