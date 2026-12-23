@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:04:25Z",
+  "updated_at": "2026-12-23T22:04:29Z",
   "items": [
+    {
+      "title": "U.S. Drought Monitor (Page 2)",
+      "category": "map",
+      "image": "images/20261223_220429_u-s-drought-monitor-page-2_67b3e546.jpg",
+      "md5": "67b3e546178ff013600ba8f2942e9b51",
+      "updated_at": "2026-12-23T22:04:29Z"
+    },
     {
       "title": "U.S. Drought Monitor (Page 1)",
       "category": "map",
