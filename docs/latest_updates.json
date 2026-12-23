@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:43:24Z",
+  "updated_at": "2026-12-23T22:43:26Z",
   "items": [
+    {
+      "title": "C3S Seasonal - DWD SST 3-month",
+      "category": "map",
+      "image": "images/20261223_224326_c3s-seasonal-dwd-sst-3-month_04adbeee.jpg",
+      "md5": "04adbeeece063cc6b614690bf8a2a0d7",
+      "updated_at": "2026-12-23T22:43:26Z"
+    },
     {
       "title": "C3S Seasonal - DWD SST 1-month",
       "category": "map",
