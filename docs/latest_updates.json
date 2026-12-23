@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:14:33Z",
+  "updated_at": "2026-12-23T23:14:35Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Sub-Seasonal EFI of 2 m Temperature",
+      "category": "map",
+      "image": "images/20261223_231435_ecmwf-charts-sub-seasonal-efi-of-2-m-temperature_694ff8e7.jpg",
+      "md5": "694ff8e7fec3531b930b1b665e8ff8e8",
+      "updated_at": "2026-12-23T23:14:35Z"
+    },
     {
       "title": "ECMWF Charts - Sub-Seasonal Winds Weekly Mean Anomalies",
       "category": "map",
