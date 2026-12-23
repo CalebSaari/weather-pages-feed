@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:09:15Z",
+  "updated_at": "2026-12-23T22:09:18Z",
   "items": [
+    {
+      "title": "OSPO SST Contour - California Coast (Colored Field)",
+      "category": "map",
+      "image": "images/20261223_220918_ospo-sst-contour-california-coast-colored-field_2754f95a.jpg",
+      "md5": "2754f95aad86c2a71558a88f0de4bfbe",
+      "updated_at": "2026-12-23T22:09:18Z"
+    },
     {
       "title": "OSPO SST Contour - Bering Strait (Filled Contour)",
       "category": "map",
