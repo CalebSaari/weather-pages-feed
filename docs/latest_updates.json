@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:45:02Z",
+  "updated_at": "2026-12-23T22:45:04Z",
   "items": [
+    {
+      "title": "C3S Seasonal - JMA MSLP 1-month",
+      "category": "map",
+      "image": "images/20261223_224504_c3s-seasonal-jma-mslp-1-month_e6ee30d1.jpg",
+      "md5": "e6ee30d1d4faadcb049f59a5a7d4acdc",
+      "updated_at": "2026-12-23T22:45:04Z"
+    },
     {
       "title": "C3S Seasonal - JMA 10m wind speed 3-month",
       "category": "map",
