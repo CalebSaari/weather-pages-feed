@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:04:34Z",
+  "updated_at": "2026-12-23T22:04:36Z",
   "items": [
+    {
+      "title": "AFAC Seasonal Bushfire Outlook - Summer 2026 (Current)",
+      "category": "map",
+      "image": "images/20261223_220436_afac-seasonal-bushfire-outlook-summer-2026-current_b61c9f4d.jpg",
+      "md5": "b61c9f4d1df4a68e2a3b56f969ab2967",
+      "updated_at": "2026-12-23T22:04:36Z"
+    },
     {
       "title": "CPC Seasonal Drought Outlook",
       "category": "map",
