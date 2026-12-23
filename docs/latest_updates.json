@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:19:55Z",
+  "updated_at": "2026-12-23T23:19:57Z",
   "items": [
+    {
+      "title": "CPC Caribbean & CA CMORPH - Sep2026 Total Precip",
+      "category": "map",
+      "image": "images/20261223_231957_cpc-caribbean-ca-cmorph-sep2026-total-precip_15516f20.jpg",
+      "md5": "15516f203ce8344aac4d132f6e871308",
+      "updated_at": "2026-12-23T23:19:57Z"
+    },
     {
       "title": "CPC Caribbean & CA CMORPH - Oct2026 % Normal",
       "category": "map",
