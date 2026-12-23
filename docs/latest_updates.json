@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:44:45Z",
+  "updated_at": "2026-12-23T22:44:48Z",
   "items": [
+    {
+      "title": "C3S Seasonal - ECMWF geopotential height 500hPa 1-month",
+      "category": "map",
+      "image": "images/20261223_224448_c3s-seasonal-ecmwf-geopotential-height-500hpa-1-month_fb52b94d.jpg",
+      "md5": "fb52b94dd51d3268a1a91dfafbdffa64",
+      "updated_at": "2026-12-23T22:44:48Z"
+    },
     {
       "title": "C3S Seasonal - ECMWF T850 1-month",
       "category": "map",
