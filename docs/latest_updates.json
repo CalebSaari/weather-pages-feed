@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:57:59Z",
+  "updated_at": "2026-12-23T21:58:01Z",
   "items": [
+    {
+      "title": "GLERL Annual Maximum Ice Cover Plot - Great Lakes Basin",
+      "category": "graph",
+      "image": "images/20261223_215801_glerl-annual-maximum-ice-cover-plot-great-lakes-basin_350d457f.jpg",
+      "md5": "350d457f65b3eb4e742cb04154b65afb",
+      "updated_at": "2026-12-23T21:58:01Z"
+    },
     {
       "title": "GLERL Current Season Daily Ice Cover - Great Lakes Basin",
       "category": "map",
