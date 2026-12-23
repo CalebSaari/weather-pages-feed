@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:43:14Z",
+  "updated_at": "2026-12-23T22:43:18Z",
   "items": [
+    {
+      "title": "C3S Seasonal - CMCC sea ice concentration 1-month",
+      "category": "graph",
+      "image": "images/20261223_224318_c3s-seasonal-cmcc-sea-ice-concentration-1-month_7a2f8856.jpg",
+      "md5": "7a2f88567ad7c868c7ff378d2a7926c3",
+      "updated_at": "2026-12-23T22:43:18Z"
+    },
     {
       "title": "C3S Seasonal - CMCC precipitation 3-month",
       "category": "map",
