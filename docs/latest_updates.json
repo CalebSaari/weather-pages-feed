@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:41:49Z",
+  "updated_at": "2026-12-23T22:41:51Z",
   "items": [
+    {
+      "title": "WMO GSCU - July-August-September 2026 (Temperature Forecast Map)",
+      "category": "map",
+      "image": "images/20261223_224151_wmo-gscu-july-august-september-2026-temperature-forecast-map_03050412.jpg",
+      "md5": "030504124985fcbc278b88bd0b454d24",
+      "updated_at": "2026-12-23T22:41:51Z"
+    },
     {
       "title": "WMO GSCU - August-September-October 2026 (Temperature Forecast Map)",
       "category": "map",
