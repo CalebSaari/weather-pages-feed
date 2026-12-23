@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:37:50Z",
+  "updated_at": "2026-12-23T21:37:52Z",
   "items": [
+    {
+      "title": "SPC Tornado Prob",
+      "category": "map",
+      "image": "images/20261223_213752_spc-tornado-prob_f89e13c0.jpg",
+      "md5": "f89e13c0c57d4c5e0870d88facc2317b",
+      "updated_at": "2026-12-23T21:37:52Z"
+    },
     {
       "title": "SPC Watch ww0742",
       "category": "discussion",
