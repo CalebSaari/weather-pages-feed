@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:50:28Z",
+  "updated_at": "2026-12-23T22:50:31Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal 2m Temp - Global (3Category Prob)",
+      "category": "map",
+      "image": "images/20261223_225031_cpc-nmme-seasonal-2m-temp-global-3category-prob_0b06b602.jpg",
+      "md5": "0b06b602df942dead184d7ce2c38a74b",
+      "updated_at": "2026-12-23T22:50:31Z"
+    },
     {
       "title": "CPC NMME Seasonal 2m Temp - Global (SkillMaps)",
       "category": "map",
