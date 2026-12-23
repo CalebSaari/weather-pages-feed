@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:41:37Z",
+  "updated_at": "2026-12-23T22:41:39Z",
   "items": [
+    {
+      "title": "WMO GSCU - December 2026 - February 2027 (Precipitation Forecast Map)",
+      "category": "map",
+      "image": "images/20261223_224139_wmo-gscu-december-2026-february-2027-precipitation-forecast-_6d36a332.jpg",
+      "md5": "6d36a332f867f82d20d4e05d0614f26a",
+      "updated_at": "2026-12-23T22:41:39Z"
+    },
     {
       "title": "ECMWF Charts - Seasonal Sea Surface Temperature Anomaly",
       "category": "map",
