@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:49:21Z",
+  "updated_at": "2026-12-23T22:49:23Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal Precip - Central Asia (Anomalies)",
+      "category": "map",
+      "image": "images/20261223_224923_cpc-nmme-seasonal-precip-central-asia-anomalies_51b18e59.jpg",
+      "md5": "51b18e5986940994341330aa22d4528f",
+      "updated_at": "2026-12-23T22:49:23Z"
+    },
     {
       "title": "CPC NMME Seasonal Precip - Maritime-CONT (SkillMaps)",
       "category": "map",
