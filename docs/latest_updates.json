@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:14:25Z",
+  "updated_at": "2026-12-23T23:14:27Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Sub-Seasonal Precipitation Weekly Anomalies",
+      "category": "map",
+      "image": "images/20261223_231427_ecmwf-charts-sub-seasonal-precipitation-weekly-anomalies_917741b3.jpg",
+      "md5": "917741b3918c63966bed41ac788e0985",
+      "updated_at": "2026-12-23T23:14:27Z"
+    },
     {
       "title": "ECMWF Charts - Sub-Seasonal 2 m Temperature Weekly Anomalies",
       "category": "map",
