@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:45:21Z",
+  "updated_at": "2026-12-23T23:45:23Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Wind Shear) - SR Wind - Anvil Level",
+      "category": "map",
+      "image": "images/20261223_234523_spc-mesoanalysis-0h-wind-shear-sr-wind-anvil-level_b7f6ddfe.jpg",
+      "md5": "b7f6ddfef9490746cae5f2044364c3fb",
+      "updated_at": "2026-12-23T23:45:23Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Wind Shear) - SR Wind - 9-11km",
       "category": "map",
