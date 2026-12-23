@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:38:05Z",
+  "updated_at": "2026-12-23T22:38:08Z",
   "items": [
+    {
+      "title": "CPC Official NOAA ENSO Strength Probabilities",
+      "category": "graph",
+      "image": "images/20261223_223808_cpc-official-noaa-enso-strength-probabilities_886464c8.jpg",
+      "md5": "886464c8e3c6188873dec5ab1420b00a",
+      "updated_at": "2026-12-23T22:38:08Z"
+    },
     {
       "title": "CPC Official NOAA ENSO Probabilities",
       "category": "graph",
