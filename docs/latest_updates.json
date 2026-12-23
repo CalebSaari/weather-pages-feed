@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:48:45Z",
+  "updated_at": "2026-12-23T23:50:03Z",
   "items": [
+    {
+      "title": "NWS GIS Viewer - Alaska Observed RFC QPE",
+      "category": "map",
+      "image": "images/20261223_235003_nws-gis-viewer-alaska-observed-rfc-qpe_9ec7bed5.jpg",
+      "md5": "9ec7bed5dadc9d5d8d9cf576b590d850",
+      "updated_at": "2026-12-23T23:50:03Z"
+    },
     {
       "title": "Cyclocane Interactive Spaghetti Model Map (Global Overview)",
       "category": "map",
