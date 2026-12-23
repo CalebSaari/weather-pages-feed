@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:37:11Z",
+  "updated_at": "2026-12-23T22:37:14Z",
   "items": [
+    {
+      "title": "CPC ENSO Composite - La Nina Snow (MJJ)",
+      "category": "map",
+      "image": "images/20261223_223714_cpc-enso-composite-la-nina-snow-mjj_9bf0c1a6.jpg",
+      "md5": "9bf0c1a6bbf741feed9d23a13a0c393f",
+      "updated_at": "2026-12-23T22:37:14Z"
+    },
     {
       "title": "CPC ENSO Composite - La Nina Snow (AMJ)",
       "category": "map",
