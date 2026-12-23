@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:34:12Z",
+  "updated_at": "2026-12-23T22:34:16Z",
   "items": [
+    {
+      "title": "CPC ENSO - Sea Level Anomalies",
+      "category": "map",
+      "image": "images/20261223_223416_cpc-enso-sea-level-anomalies_7803bf55.jpg",
+      "md5": "7803bf554652eff3d4836ed975b8918c",
+      "updated_at": "2026-12-23T22:34:16Z"
+    },
     {
       "title": "CPC ENSO - Equatorial 155m Depth Temperature Anomalies",
       "category": "map",
