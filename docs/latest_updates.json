@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:51:02Z",
+  "updated_at": "2026-12-23T22:51:05Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal 2m Temp - Maritime-CONT (SkillMaps)",
+      "category": "map",
+      "image": "images/20261223_225105_cpc-nmme-seasonal-2m-temp-maritime-cont-skillmaps_3fbc3477.jpg",
+      "md5": "3fbc3477c76783235ec8dfbe346066c6",
+      "updated_at": "2026-12-23T22:51:05Z"
+    },
     {
       "title": "CPC NMME Seasonal 2m Temp - Maritime-CONT (Masked StdAnom)",
       "category": "map",
