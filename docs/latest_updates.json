@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:04:45Z",
+  "updated_at": "2026-12-23T22:04:47Z",
   "items": [
+    {
+      "title": "CPC Week 1 Soil Moisture Anomaly Change",
+      "category": "map",
+      "image": "images/20261223_220447_cpc-week-1-soil-moisture-anomaly-change_eb37e805.jpg",
+      "md5": "eb37e805d8e61874cedd3939d625061e",
+      "updated_at": "2026-12-23T22:04:47Z"
+    },
     {
       "title": "CPC UV Alert Map (USA)",
       "category": "map",
