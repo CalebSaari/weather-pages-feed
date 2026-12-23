@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:46:24Z",
+  "updated_at": "2026-12-23T22:46:27Z",
   "items": [
+    {
+      "title": "C3S Seasonal - Meteo-France MSLP 1-month",
+      "category": "map",
+      "image": "images/20261223_224627_c3s-seasonal-meteo-france-mslp-1-month_750351f3.jpg",
+      "md5": "750351f3520a0c3df89ca73af5a3f750",
+      "updated_at": "2026-12-23T22:46:27Z"
+    },
     {
       "title": "C3S Seasonal - Meteo-France 10m wind speed 1-month",
       "category": "map",
