@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:46:55Z",
+  "updated_at": "2026-12-23T21:48:15Z",
   "items": [
+    {
+      "title": "WPC Excessive Rainfall 94E/WBG",
+      "category": "map",
+      "image": "images/20261223_214815_wpc-excessive-rainfall-94e-wbg_06857eff.jpg",
+      "md5": "06857eff0ca53ad8718d919422261ccc",
+      "updated_at": "2026-12-23T21:48:15Z"
+    },
     {
       "title": "SWFDP Typhoon EPS - Typhoon Probability",
       "category": "map",
