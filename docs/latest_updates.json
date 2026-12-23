@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:04:20Z",
+  "updated_at": "2026-12-23T22:04:22Z",
   "items": [
+    {
+      "title": "CPC Monthly Soil Moisture Outlook (Lead 1)",
+      "category": "map",
+      "image": "images/20261223_220422_cpc-monthly-soil-moisture-outlook-lead-1_05d81302.jpg",
+      "md5": "05d81302959c785abfb1c509264d03bc",
+      "updated_at": "2026-12-23T22:04:22Z"
+    },
     {
       "title": "CPC Daily Soil Moisture Forecast",
       "category": "map",
