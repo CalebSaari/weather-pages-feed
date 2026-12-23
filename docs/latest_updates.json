@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:58:25Z",
+  "updated_at": "2026-12-23T21:58:28Z",
   "items": [
+    {
+      "title": "GLERL Latest Daily Great Lakes Ice Cover Map (2026-05-16)",
+      "category": "map",
+      "image": "images/20261223_215828_glerl-latest-daily-great-lakes-ice-cover-map-2026-05-16_6b867e21.jpg",
+      "md5": "6b867e21d1bcfb9c8cb0eff684646ee1",
+      "updated_at": "2026-12-23T21:58:28Z"
+    },
     {
       "title": "GLERL Great Lakes Average Ice Concentration Chart (2025-2026)",
       "category": "graph",
