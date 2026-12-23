@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:36:29Z",
+  "updated_at": "2026-12-23T22:36:32Z",
   "items": [
+    {
+      "title": "CPC ENSO Composite - La Nina Precipitation (FMA)",
+      "category": "map",
+      "image": "images/20261223_223632_cpc-enso-composite-la-nina-precipitation-fma_fe1631fe.jpg",
+      "md5": "fe1631fe1633bebbb6fc7710bfa69f5e",
+      "updated_at": "2026-12-23T22:36:32Z"
+    },
     {
       "title": "CPC ENSO Composite - La Nina Precipitation (JFM)",
       "category": "map",
