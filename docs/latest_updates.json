@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:16:18Z",
+  "updated_at": "2026-12-23T23:16:21Z",
   "items": [
+    {
+      "title": "SWFDP CMA-GEPS - h500 Spaghetti (Line 576 gpm)",
+      "category": "map",
+      "image": "images/20261223_231621_swfdp-cma-geps-h500-spaghetti-line-576-gpm_bb56419e.jpg",
+      "md5": "bb56419e562df3ee385abfb4765d795f",
+      "updated_at": "2026-12-23T23:16:21Z"
+    },
     {
       "title": "SWFDP CMA-GEPS - Wind10 >= 30 m/s Prob (Shaded)",
       "category": "map",
