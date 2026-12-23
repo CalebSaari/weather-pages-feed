@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:34:44Z",
+  "updated_at": "2026-12-23T22:34:47Z",
   "items": [
+    {
+      "title": "CPC ENSO Composite - El Nino Temperature (SON)",
+      "category": "map",
+      "image": "images/20261223_223447_cpc-enso-composite-el-nino-temperature-son_b2d82276.jpg",
+      "md5": "b2d82276a32a07540d8531ec819a0aff",
+      "updated_at": "2026-12-23T22:34:47Z"
+    },
     {
       "title": "CPC ENSO Composite - El Nino Temperature (ASO)",
       "category": "map",
