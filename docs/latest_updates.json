@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:50:29Z",
+  "updated_at": "2026-12-23T21:50:32Z",
   "items": [
+    {
+      "title": "NDFD AK Map - QPF",
+      "category": "map",
+      "image": "images/20261223_215032_ndfd-ak-map-qpf_988e0355.jpg",
+      "md5": "988e03559b55537eeeb969776f6bd814",
+      "updated_at": "2026-12-23T21:50:32Z"
+    },
     {
       "title": "Puerto Rico Total Quantitative Precipitation Forecast",
       "category": "map",
