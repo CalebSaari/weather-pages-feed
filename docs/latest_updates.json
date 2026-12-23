@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:33:28Z",
+  "updated_at": "2026-12-23T22:33:30Z",
   "items": [
+    {
+      "title": "CPC ENSO - 200-hPa Wind Anomalies (Last 30 Days)",
+      "category": "map",
+      "image": "images/20261223_223330_cpc-enso-200-hpa-wind-anomalies-last-30-days_e938ae44.jpg",
+      "md5": "e938ae442ab65440f9922fe26444789b",
+      "updated_at": "2026-12-23T22:33:30Z"
+    },
     {
       "title": "CPC ENSO - 850-hPa Wind Anomalies (Last 30 Days)",
       "category": "map",
