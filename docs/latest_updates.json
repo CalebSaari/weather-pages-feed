@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:44:38Z",
+  "updated_at": "2026-12-23T23:44:41Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Thermodynamics) - 3-Hour Most-Unstable CAPE Change",
+      "category": "map",
+      "image": "images/20261223_234441_spc-mesoanalysis-0h-thermodynamics-3-hour-most-unstable-cape_e9309d93.jpg",
+      "md5": "e9309d93f795fa4b9698d06aad001d22",
+      "updated_at": "2026-12-23T23:44:41Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Thermodynamics) - 3-Hour 100mb Mixed-Layer CAPE Change",
       "category": "map",
