@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:38:10Z",
+  "updated_at": "2026-12-23T22:38:12Z",
   "items": [
+    {
+      "title": "PSL ENSO - Today's SSTs",
+      "category": "map",
+      "image": "images/20261223_223812_psl-enso-today-s-ssts_c848948f.jpg",
+      "md5": "c848948ff7ee34e8d93a509764d86435",
+      "updated_at": "2026-12-23T22:38:12Z"
+    },
     {
       "title": "CPC Official NOAA ENSO Strength Probabilities - Color Shading Example",
       "category": "graph",
