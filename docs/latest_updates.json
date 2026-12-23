@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:18:33Z",
+  "updated_at": "2026-12-23T23:18:35Z",
   "items": [
+    {
+      "title": "CPC Central America GTS - Daily Max Temp",
+      "category": "map",
+      "image": "images/20261223_231835_cpc-central-america-gts-daily-max-temp_43cdeb19.jpg",
+      "md5": "43cdeb19374e46049cc49999a7691282",
+      "updated_at": "2026-12-23T23:18:35Z"
+    },
     {
       "title": "CPC Central America GTS - Daily Precip %Normal",
       "category": "map",
