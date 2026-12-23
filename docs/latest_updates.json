@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:38:12Z",
+  "updated_at": "2026-12-23T22:38:14Z",
   "items": [
+    {
+      "title": "PSL ENSO - Today's SST Anomalies",
+      "category": "map",
+      "image": "images/20261223_223814_psl-enso-today-s-sst-anomalies_f0b1432a.jpg",
+      "md5": "f0b1432a16b4453492bb7e1c3d41ccd9",
+      "updated_at": "2026-12-23T22:38:14Z"
+    },
     {
       "title": "PSL ENSO - Today's SSTs",
       "category": "map",
