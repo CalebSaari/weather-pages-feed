@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:33:33Z",
+  "updated_at": "2026-12-23T22:33:35Z",
   "items": [
+    {
+      "title": "CPC ENSO - Time-Longitude Section of Anomalous OLR",
+      "category": "map",
+      "image": "images/20261223_223335_cpc-enso-time-longitude-section-of-anomalous-olr_edc7e21e.jpg",
+      "md5": "edc7e21e72b7e9166f4c83dc5fabf89a",
+      "updated_at": "2026-12-23T22:33:35Z"
+    },
     {
       "title": "CPC ENSO - Pentad Mean and Anomalous OLR",
       "category": "map",
