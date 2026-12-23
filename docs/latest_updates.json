@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:43:50Z",
+  "updated_at": "2026-12-23T22:43:52Z",
   "items": [
+    {
+      "title": "C3S Seasonal - DWD sea ice concentration 1-month",
+      "category": "graph",
+      "image": "images/20261223_224352_c3s-seasonal-dwd-sea-ice-concentration-1-month_b146d8e1.jpg",
+      "md5": "b146d8e1183fc377ee671823cd40a214",
+      "updated_at": "2026-12-23T22:43:52Z"
+    },
     {
       "title": "C3S Seasonal - DWD precipitation 3-month",
       "category": "map",
