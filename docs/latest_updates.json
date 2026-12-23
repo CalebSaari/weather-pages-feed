@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:39:40Z",
+  "updated_at": "2026-12-23T22:39:43Z",
   "items": [
+    {
+      "title": "CPC CFSv2 3-Month-Mean SST Anomaly (Tropical Pacific) (E2)",
+      "category": "map",
+      "image": "images/20261223_223943_cpc-cfsv2-3-month-mean-sst-anomaly-tropical-pacific-e2_2c6d1333.jpg",
+      "md5": "2c6d13338c47ff53d5846966fdb3ff21",
+      "updated_at": "2026-12-23T22:39:43Z"
+    },
     {
       "title": "CPC CFSv2 3-Month-Mean SST Anomaly (Tropical Pacific) (E1)",
       "category": "map",
