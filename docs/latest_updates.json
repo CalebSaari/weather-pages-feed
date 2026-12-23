@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:37:07Z",
+  "updated_at": "2026-12-23T22:37:09Z",
   "items": [
+    {
+      "title": "CPC ENSO Composite - La Nina Snow (MAM)",
+      "category": "map",
+      "image": "images/20261223_223709_cpc-enso-composite-la-nina-snow-mam_f130200b.jpg",
+      "md5": "f130200ba2eaa874a1e8b899ccbcbaf6",
+      "updated_at": "2026-12-23T22:37:09Z"
+    },
     {
       "title": "CPC ENSO Composite - La Nina Snow (FMA)",
       "category": "map",
