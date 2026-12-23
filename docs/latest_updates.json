@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:45:38Z",
+  "updated_at": "2026-12-23T21:45:41Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Beta) - Prob EF4+ (Conditional on RM Supercell)",
+      "category": "map",
+      "image": "images/20261223_214541_spc-mesoanalysis-0h-beta-prob-ef4-conditional-on-rm-supercel_bfc41c20.jpg",
+      "md5": "bfc41c200a3b1f1b66d1456fb887302e",
+      "updated_at": "2026-12-23T21:45:41Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Beta) - Prob EF2+ (Conditional on RM Supercell)",
       "category": "map",
