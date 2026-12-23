@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:22:31Z",
+  "updated_at": "2026-12-23T23:22:33Z",
   "items": [
+    {
+      "title": "NHC Marine Mexico Pacific - Wave Height (ft) - Contour",
+      "category": "map",
+      "image": "images/20261223_232233_nhc-marine-mexico-pacific-wave-height-ft-contour_63b3c464.jpg",
+      "md5": "63b3c464899548a1f9c2086152277572",
+      "updated_at": "2026-12-23T23:22:33Z"
+    },
     {
       "title": "NHC Marine Mexico Pacific - Wave Height (ft) - Image",
       "category": "map",
