@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:44:20Z",
+  "updated_at": "2026-12-23T22:44:22Z",
   "items": [
+    {
+      "title": "C3S Seasonal - ECCC precipitation 3-month",
+      "category": "map",
+      "image": "images/20261223_224422_c3s-seasonal-eccc-precipitation-3-month_6734f191.jpg",
+      "md5": "6734f191b9538ded3b4dc078382683f1",
+      "updated_at": "2026-12-23T22:44:22Z"
+    },
     {
       "title": "C3S Seasonal - ECCC precipitation 1-month",
       "category": "map",
