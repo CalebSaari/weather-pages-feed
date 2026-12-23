@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:06:40Z",
+  "updated_at": "2026-12-23T22:06:43Z",
   "items": [
+    {
+      "title": "AWC G-AIRMET Map",
+      "category": "map",
+      "image": "images/20261223_220643_awc-g-airmet-map_d0609da4.jpg",
+      "md5": "d0609da40816f438e234c01dcb8505f7",
+      "updated_at": "2026-12-23T22:06:43Z"
+    },
     {
       "title": "AWC SIGMET Map",
       "category": "map",
