@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:17:23Z",
+  "updated_at": "2026-12-23T23:17:25Z",
   "items": [
+    {
+      "title": "CPC South America GTS - Daily Precip Clim",
+      "category": "map",
+      "image": "images/20261223_231725_cpc-south-america-gts-daily-precip-clim_7a7e0ee4.jpg",
+      "md5": "7a7e0ee4b31c876de8f058ef4052b233",
+      "updated_at": "2026-12-23T23:17:25Z"
+    },
     {
       "title": "CPC South America GTS - Daily Precip Reported",
       "category": "map",
