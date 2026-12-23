@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:15:01Z",
+  "updated_at": "2026-12-23T22:15:04Z",
   "items": [
+    {
+      "title": "CPC SBUV/2 Total Ozone - Northern Hemisphere (NH)",
+      "category": "map",
+      "image": "images/20261223_221504_cpc-sbuv-2-total-ozone-northern-hemisphere-nh_aa05592c.jpg",
+      "md5": "aa05592cd8ce79d78c48770778a8ed46",
+      "updated_at": "2026-12-23T22:15:04Z"
+    },
     {
       "title": "CPC OMPS Total Ozone - Global",
       "category": "map",
