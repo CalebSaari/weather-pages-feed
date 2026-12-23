@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:55:31Z",
+  "updated_at": "2026-12-23T21:55:34Z",
   "items": [
+    {
+      "title": "NOHRSC 24-Hr Snow Melt - Yesterday (Dec 22)",
+      "category": "map",
+      "image": "images/20261223_215534_nohrsc-24-hr-snow-melt-yesterday-dec-22_7305ede8.jpg",
+      "md5": "7305ede89f060a5517b57487d043b6af",
+      "updated_at": "2026-12-23T21:55:34Z"
+    },
     {
       "title": "NOHRSC 24-Hr Snow Precip - Yesterday (Dec 22)",
       "category": "map",
