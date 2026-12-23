@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:41:31Z",
+  "updated_at": "2026-12-23T22:41:34Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Seasonal MSLP Anomaly",
+      "category": "map",
+      "image": "images/20261223_224134_ecmwf-charts-seasonal-mslp-anomaly_1a05cb29.jpg",
+      "md5": "1a05cb2940e90939778049fcf24120c6",
+      "updated_at": "2026-12-23T22:41:34Z"
+    },
     {
       "title": "ECMWF Charts - Seasonal Precipitation Anomaly",
       "category": "map",
