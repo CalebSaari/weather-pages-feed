@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:22:07Z",
+  "updated_at": "2026-12-23T23:22:10Z",
   "items": [
+    {
+      "title": "CPC Regional Mexico - 3-Month Percent of Normal Precipitation",
+      "category": "map",
+      "image": "images/20261223_232210_cpc-regional-mexico-3-month-percent-of-normal-precipitation_f17aa1e8.jpg",
+      "md5": "f17aa1e86416c5e4539971c6f89fefe8",
+      "updated_at": "2026-12-23T23:22:10Z"
+    },
     {
       "title": "CPC Regional Mexico - 3-Month Total Precipitation",
       "category": "map",
