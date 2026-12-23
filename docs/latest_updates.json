@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:38:24Z",
+  "updated_at": "2026-12-23T22:38:26Z",
   "items": [
+    {
+      "title": "PSL ENSO - Multivariate ENSO Index (MEI.v2 Time Series)",
+      "category": "graph",
+      "image": "images/20261223_223826_psl-enso-multivariate-enso-index-mei-v2-time-series_41b4faac.jpg",
+      "md5": "41b4faaca2e716d92c324f7a1e6afcb8",
+      "updated_at": "2026-12-23T22:38:26Z"
+    },
     {
       "title": "PSL ENSO - Current US Region Marine Heatwaves (detrended)",
       "category": "graph",
