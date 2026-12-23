@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:49:07Z",
+  "updated_at": "2026-12-23T22:49:10Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal Precip - CAM&Caribbean (SkillMaps)",
+      "category": "map",
+      "image": "images/20261223_224910_cpc-nmme-seasonal-precip-cam-caribbean-skillmaps_2e6e0f19.jpg",
+      "md5": "2e6e0f19c10b612f3723c5b80eebc4a5",
+      "updated_at": "2026-12-23T22:49:10Z"
+    },
     {
       "title": "CPC NMME Seasonal Precip - CAM&Caribbean (Masked StdAnom)",
       "category": "map",
