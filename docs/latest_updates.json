@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:05:06Z",
+  "updated_at": "2026-12-23T22:05:08Z",
   "items": [
+    {
+      "title": "AirNow Today's Air Quality Forecast Map",
+      "category": "map",
+      "image": "images/20261223_220508_airnow-today-s-air-quality-forecast-map_5b564e51.jpg",
+      "md5": "5b564e51112d5636eff264c9d1068f65",
+      "updated_at": "2026-12-23T22:05:08Z"
+    },
     {
       "title": "AirNow Current Air Quality Map",
       "category": "map",
