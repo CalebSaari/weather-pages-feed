@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:44:28Z",
+  "updated_at": "2026-12-23T21:44:31Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Winter Weather) - Near-Freezing Surface Temp",
+      "category": "map",
+      "image": "images/20261223_214431_spc-mesoanalysis-0h-winter-weather-near-freezing-surface-tem_8f3655a0.jpg",
+      "md5": "8f3655a07b67a04aceb6ab3b1b1cd81e",
+      "updated_at": "2026-12-23T21:44:31Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Winter Weather) - Precipitation Type",
       "category": "map",
