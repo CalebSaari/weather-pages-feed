@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:51:08Z",
+  "updated_at": "2026-12-23T21:54:44Z",
   "items": [
+    {
+      "title": "NWS Snowfall Analysis (24-Hour)",
+      "category": "map",
+      "image": "images/20261223_215444_nws-snowfall-analysis-24-hour_b6858a20.jpg",
+      "md5": "b6858a20fd236c0c0201af3741b4981d",
+      "updated_at": "2026-12-23T21:54:44Z"
+    },
     {
       "title": "C3S multi-system precipitation 3-month",
       "category": "map",
