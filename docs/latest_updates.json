@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:36:23Z",
+  "updated_at": "2026-12-23T22:36:26Z",
   "items": [
+    {
+      "title": "CPC ENSO Composite - La Nina Temperature (DJF)",
+      "category": "map",
+      "image": "images/20261223_223626_cpc-enso-composite-la-nina-temperature-djf_5771f63f.jpg",
+      "md5": "5771f63f96cd3468f13e701e8eb983ac",
+      "updated_at": "2026-12-23T22:36:26Z"
+    },
     {
       "title": "CPC ENSO Composite - La Nina Temperature (NDJ)",
       "category": "map",
