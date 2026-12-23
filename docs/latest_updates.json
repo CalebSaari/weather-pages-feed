@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:50:00Z",
+  "updated_at": "2026-12-23T22:50:03Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal Precip - South America (Masked StdAnom)",
+      "category": "map",
+      "image": "images/20261223_225003_cpc-nmme-seasonal-precip-south-america-masked-stdanom_ef4124b3.jpg",
+      "md5": "ef4124b35d74a53515f3fdea82c8b0ab",
+      "updated_at": "2026-12-23T22:50:03Z"
+    },
     {
       "title": "CPC NMME Seasonal Precip - South America (StdAnom)",
       "category": "map",
