@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:35:57Z",
+  "updated_at": "2026-12-23T22:36:00Z",
   "items": [
+    {
+      "title": "CPC ENSO Composite - La Nina Temperature (FMA)",
+      "category": "map",
+      "image": "images/20261223_223600_cpc-enso-composite-la-nina-temperature-fma_3482e369.jpg",
+      "md5": "3482e3696dcf04fea60f49a9475cb5d7",
+      "updated_at": "2026-12-23T22:36:00Z"
+    },
     {
       "title": "CPC ENSO Composite - La Nina Temperature (JFM)",
       "category": "map",
