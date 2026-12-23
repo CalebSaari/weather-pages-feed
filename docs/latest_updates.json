@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:13:52Z",
+  "updated_at": "2026-12-23T23:13:55Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Probability of 2 m Temperature Below 0C",
+      "category": "map",
+      "image": "images/20261223_231355_ecmwf-charts-probability-of-2-m-temperature-below-0c_5eb54f53.jpg",
+      "md5": "5eb54f53934864ce11b0f415f6913494",
+      "updated_at": "2026-12-23T23:13:55Z"
+    },
     {
       "title": "ECMWF Charts - Ensemble Mean and Spread (2 m Temperature)",
       "category": "map",
