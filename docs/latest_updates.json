@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:50:56Z",
+  "updated_at": "2026-12-23T22:50:59Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal 2m Temp - Maritime-CONT (StdAnom)",
+      "category": "map",
+      "image": "images/20261223_225059_cpc-nmme-seasonal-2m-temp-maritime-cont-stdanom_1fbb9cbd.jpg",
+      "md5": "1fbb9cbdfa987f507788230f6c806741",
+      "updated_at": "2026-12-23T22:50:59Z"
+    },
     {
       "title": "CPC NMME Seasonal 2m Temp - Maritime-CONT (Anomalies)",
       "category": "map",
