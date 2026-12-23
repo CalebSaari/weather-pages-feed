@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:50:19Z",
+  "updated_at": "2026-12-23T22:50:23Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal 2m Temp - Global (StdAnom)",
+      "category": "map",
+      "image": "images/20261223_225023_cpc-nmme-seasonal-2m-temp-global-stdanom_03f11526.jpg",
+      "md5": "03f11526f4d2a4a577b10c8dd723151e",
+      "updated_at": "2026-12-23T22:50:23Z"
+    },
     {
       "title": "CPC NMME Seasonal 2m Temp - Global (Anomalies)",
       "category": "map",
