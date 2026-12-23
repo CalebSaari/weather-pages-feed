@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:22:10Z",
+  "updated_at": "2026-12-23T23:22:12Z",
   "items": [
+    {
+      "title": "CPC Regional Mexico - 3-Month Average Temperature",
+      "category": "map",
+      "image": "images/20261223_232212_cpc-regional-mexico-3-month-average-temperature_6d7c587d.jpg",
+      "md5": "6d7c587d8fffbe3429e74e6587951f38",
+      "updated_at": "2026-12-23T23:22:12Z"
+    },
     {
       "title": "CPC Regional Mexico - 3-Month Percent of Normal Precipitation",
       "category": "map",
