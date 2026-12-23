@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:49:23Z",
+  "updated_at": "2026-12-23T22:49:26Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal Precip - Central Asia (StdAnom)",
+      "category": "map",
+      "image": "images/20261223_224926_cpc-nmme-seasonal-precip-central-asia-stdanom_827825c3.jpg",
+      "md5": "827825c379af9b16bcb6d5ee67cebeea",
+      "updated_at": "2026-12-23T22:49:26Z"
+    },
     {
       "title": "CPC NMME Seasonal Precip - Central Asia (Anomalies)",
       "category": "map",
