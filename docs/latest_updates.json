@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:58:44Z",
+  "updated_at": "2026-12-23T21:58:46Z",
   "items": [
+    {
+      "title": "GLERL CoastWatch Ice Concentration (2026 vs Long-Term Avg) - Lake Michigan",
+      "category": "discussion",
+      "image": "images/20261223_215846_glerl-coastwatch-ice-concentration-2026-vs-long-term-avg-lak_fc11c2b2.jpg",
+      "md5": "fc11c2b286d15db16179706e5d83b9e6",
+      "updated_at": "2026-12-23T21:58:46Z"
+    },
     {
       "title": "GLERL CoastWatch Ice Concentration (2026 vs Long-Term Avg) - Lake Superior",
       "category": "discussion",
