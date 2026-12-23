@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:18:30Z",
+  "updated_at": "2026-12-23T23:18:33Z",
   "items": [
+    {
+      "title": "CPC Central America GTS - Daily Precip %Normal",
+      "category": "map",
+      "image": "images/20261223_231833_cpc-central-america-gts-daily-precip-normal_8f39190e.jpg",
+      "md5": "8f39190ee995883a57f7cef1b019552c",
+      "updated_at": "2026-12-23T23:18:33Z"
+    },
     {
       "title": "CPC Central America GTS - Daily Precip Anom",
       "category": "map",
