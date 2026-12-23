@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:49:10Z",
+  "updated_at": "2026-12-23T22:49:13Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal Precip - Maritime-CONT (Anomalies)",
+      "category": "map",
+      "image": "images/20261223_224913_cpc-nmme-seasonal-precip-maritime-cont-anomalies_7d5629a8.jpg",
+      "md5": "7d5629a899b9a1c94c9b92ca95c6a29e",
+      "updated_at": "2026-12-23T22:49:13Z"
+    },
     {
       "title": "CPC NMME Seasonal Precip - CAM&Caribbean (SkillMaps)",
       "category": "map",
