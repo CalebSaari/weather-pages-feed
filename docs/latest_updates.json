@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:00:32Z",
+  "updated_at": "2026-12-23T22:00:35Z",
   "items": [
+    {
+      "title": "Weather History (Minnesota)",
+      "category": "map",
+      "image": "images/20261223_220035_weather-history-minnesota_ece2d95e.jpg",
+      "md5": "ece2d95e64ed66af346bd73dcfa9ad8e",
+      "updated_at": "2026-12-23T22:00:35Z"
+    },
     {
       "title": "NOAA Map",
       "category": "map",
