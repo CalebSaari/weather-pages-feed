@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:46:47Z",
+  "updated_at": "2026-12-23T22:46:49Z",
   "items": [
+    {
+      "title": "C3S Seasonal - Meteo-France geopotential height 500hPa 1-month",
+      "category": "map",
+      "image": "images/20261223_224649_c3s-seasonal-meteo-france-geopotential-height-500hpa-1-month_d62fe7c4.jpg",
+      "md5": "d62fe7c4c80b44b69a57fb3405c32a28",
+      "updated_at": "2026-12-23T22:46:49Z"
+    },
     {
       "title": "C3S Seasonal - Meteo-France T850 3-month",
       "category": "map",
