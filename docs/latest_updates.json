@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:50:58Z",
+  "updated_at": "2026-12-23T21:51:00Z",
   "items": [
+    {
+      "title": "CPC GFS Week 1 Accumulated Precipitation Outlook",
+      "category": "map",
+      "image": "images/20261223_215100_cpc-gfs-week-1-accumulated-precipitation-outlook_b59969c7.jpg",
+      "md5": "b59969c74fc2a91a08b73e394101c406",
+      "updated_at": "2026-12-23T21:51:00Z"
+    },
     {
       "title": "NDFD AJK Map - QPF 48-Hour",
       "category": "map",
