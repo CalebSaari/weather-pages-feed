@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:51:05Z",
+  "updated_at": "2026-12-23T22:51:07Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal 2m Temp - Central Asia (Anomalies)",
+      "category": "map",
+      "image": "images/20261223_225107_cpc-nmme-seasonal-2m-temp-central-asia-anomalies_1860ad0b.jpg",
+      "md5": "1860ad0b1652af6deda64879ef665209",
+      "updated_at": "2026-12-23T22:51:07Z"
+    },
     {
       "title": "CPC NMME Seasonal 2m Temp - Maritime-CONT (SkillMaps)",
       "category": "map",
