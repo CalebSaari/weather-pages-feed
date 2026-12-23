@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:18:52Z",
+  "updated_at": "2026-12-23T23:18:54Z",
   "items": [
+    {
+      "title": "CPC Caribbean & CA CMORPH - May-Aug % Normal",
+      "category": "map",
+      "image": "images/20261223_231854_cpc-caribbean-ca-cmorph-may-aug-normal_d41a5cae.jpg",
+      "md5": "d41a5cae2c0c09737837266ff0b213ce",
+      "updated_at": "2026-12-23T23:18:54Z"
+    },
     {
       "title": "CPC Caribbean & CA CMORPH - May-Aug Anom Precip",
       "category": "map",
