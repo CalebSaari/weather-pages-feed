@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:59:11Z",
+  "updated_at": "2026-12-23T21:59:15Z",
   "items": [
+    {
+      "title": "GLERL Short-Term Ice Forecast (GLCFS) - Lake Erie - Ice Concentration",
+      "category": "graph",
+      "image": "images/20261223_215915_glerl-short-term-ice-forecast-glcfs-lake-erie-ice-concentrat_cee27970.jpg",
+      "md5": "cee279704d7a369ac10c7021b30270c2",
+      "updated_at": "2026-12-23T21:59:15Z"
+    },
     {
       "title": "GLERL Short-Term Ice Forecast (GLCFS) - Lakes Michigan & Huron - Ice Velocity",
       "category": "map",
