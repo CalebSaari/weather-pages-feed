@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:35:05Z",
+  "updated_at": "2026-12-23T22:35:08Z",
   "items": [
+    {
+      "title": "CPC ENSO Composite - El Nino Precipitation (MJJ)",
+      "category": "map",
+      "image": "images/20261223_223508_cpc-enso-composite-el-nino-precipitation-mjj_5e1ffef6.jpg",
+      "md5": "5e1ffef6c618e3a8920dfa5834215cc8",
+      "updated_at": "2026-12-23T22:35:08Z"
+    },
     {
       "title": "CPC ENSO Composite - El Nino Precipitation (AMJ)",
       "category": "map",
