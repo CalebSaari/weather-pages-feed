@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:10:53Z",
+  "updated_at": "2026-12-23T22:11:09Z",
   "items": [
+    {
+      "title": "WOUDC Stratospheric Ozone Data Products",
+      "category": "map",
+      "image": "images/20261223_221109_woudc-stratospheric-ozone-data-products_88cb9d2e.jpg",
+      "md5": "88cb9d2e7938f2a1f35e9bec7378f28a",
+      "updated_at": "2026-12-23T22:11:09Z"
+    },
     {
       "title": "OSPO SST Contour - Washington/Oregon Coast (Filled Contour)",
       "category": "map",
