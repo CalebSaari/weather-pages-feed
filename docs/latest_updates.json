@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:16:51Z",
+  "updated_at": "2026-12-23T23:16:54Z",
   "items": [
+    {
+      "title": "CPC South America GFS - Week 1 850mb Wind Total",
+      "category": "map",
+      "image": "images/20261223_231654_cpc-south-america-gfs-week-1-850mb-wind-total_db5e4d64.jpg",
+      "md5": "db5e4d64aa9f94c472cbdae3ba7d1d7b",
+      "updated_at": "2026-12-23T23:16:54Z"
+    },
     {
       "title": "CPC South America GFS - Week 1 Precip",
       "category": "map",
