@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:08:11Z",
+  "updated_at": "2026-12-23T22:08:14Z",
   "items": [
+    {
+      "title": "OSPO CRW Satellite Bleaching Alerts",
+      "category": "map",
+      "image": "images/20261223_220814_ospo-crw-satellite-bleaching-alerts_e4fabc4d.jpg",
+      "md5": "e4fabc4d237082d31e662dc7b8f6694a",
+      "updated_at": "2026-12-23T22:08:14Z"
+    },
     {
       "title": "OSPO SST Contour Charts",
       "category": "map",
