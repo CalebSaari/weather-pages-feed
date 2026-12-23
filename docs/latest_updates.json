@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:44:27Z",
+  "updated_at": "2026-12-23T22:44:30Z",
   "items": [
+    {
+      "title": "C3S Seasonal - ECMWF MSLP 1-month",
+      "category": "map",
+      "image": "images/20261223_224430_c3s-seasonal-ecmwf-mslp-1-month_8f2ff7ee.jpg",
+      "md5": "8f2ff7ee65e2d6cb5b49c0d181a3355f",
+      "updated_at": "2026-12-23T22:44:30Z"
+    },
     {
       "title": "C3S Seasonal - ECMWF 10m wind speed 3-month",
       "category": "map",
