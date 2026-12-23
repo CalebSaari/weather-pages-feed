@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:46:09Z",
+  "updated_at": "2026-12-23T22:46:11Z",
   "items": [
+    {
+      "title": "C3S Seasonal - Met Office T850 3-month",
+      "category": "map",
+      "image": "images/20261223_224611_c3s-seasonal-met-office-t850-3-month_5b3e0948.jpg",
+      "md5": "5b3e094847299addb904fe5547e143ce",
+      "updated_at": "2026-12-23T22:46:11Z"
+    },
     {
       "title": "C3S Seasonal - Met Office T850 1-month",
       "category": "map",
