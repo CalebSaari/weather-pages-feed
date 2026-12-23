@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:13:40Z",
+  "updated_at": "2026-12-23T23:13:43Z",
   "items": [
+    {
+      "title": "ECMWF Charts - EFI Total Precipitation and Shift of Tails",
+      "category": "map",
+      "image": "images/20261223_231343_ecmwf-charts-efi-total-precipitation-and-shift-of-tails_99290105.jpg",
+      "md5": "99290105f2840fcb4a1eff804f18a967",
+      "updated_at": "2026-12-23T23:13:43Z"
+    },
     {
       "title": "ECMWF Charts - EFI 2 m Temperature and Shift of Tails",
       "category": "map",
