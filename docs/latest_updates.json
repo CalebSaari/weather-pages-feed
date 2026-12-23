@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:42:08Z",
+  "updated_at": "2026-12-23T22:42:11Z",
   "items": [
+    {
+      "title": "C3S Seasonal - BOM SST indices",
+      "category": "map",
+      "image": "images/20261223_224211_c3s-seasonal-bom-sst-indices_805e784c.jpg",
+      "md5": "805e784c631609b89bd013777247e7d4",
+      "updated_at": "2026-12-23T22:42:11Z"
+    },
     {
       "title": "C3S Seasonal - BOM SST 3-month",
       "category": "map",
