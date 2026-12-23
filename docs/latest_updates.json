@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:41:42Z",
+  "updated_at": "2026-12-23T22:41:44Z",
   "items": [
+    {
+      "title": "WMO GSCU - October-November-December 2026 (Temperature Forecast Map)",
+      "category": "map",
+      "image": "images/20261223_224144_wmo-gscu-october-november-december-2026-temperature-forecast_7fe8be28.jpg",
+      "md5": "7fe8be28a82ae9d877d3d984b88dbaf3",
+      "updated_at": "2026-12-23T22:41:44Z"
+    },
     {
       "title": "WMO GSCU - November-December-January 2026 (Precipitation Forecast Map)",
       "category": "map",
