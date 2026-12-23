@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:21:42Z",
+  "updated_at": "2026-12-23T23:21:44Z",
   "items": [
+    {
+      "title": "CPC JAWF Mexico - Monthly Maps (CPC Leaky Bucket Model)",
+      "category": "map",
+      "image": "images/20261223_232144_cpc-jawf-mexico-monthly-maps-cpc-leaky-bucket-model_231ea757.jpg",
+      "md5": "231ea757190aeb9a041cb4a16adeeb41",
+      "updated_at": "2026-12-23T23:21:44Z"
+    },
     {
       "title": "CPC JAWF Mexico - Temperature (GTS Stations Only)",
       "category": "map",
