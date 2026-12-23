@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:46:39Z",
+  "updated_at": "2026-12-23T22:46:42Z",
   "items": [
+    {
+      "title": "C3S Seasonal - Meteo-France T2m 3-month",
+      "category": "map",
+      "image": "images/20261223_224642_c3s-seasonal-meteo-france-t2m-3-month_eef113d6.jpg",
+      "md5": "eef113d6e973e6d6c8fbc49dc3dbc985",
+      "updated_at": "2026-12-23T22:46:42Z"
+    },
     {
       "title": "C3S Seasonal - Meteo-France T2m 1-month",
       "category": "map",
