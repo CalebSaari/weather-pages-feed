@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:06:53Z",
+  "updated_at": "2026-12-23T22:06:56Z",
   "items": [
+    {
+      "title": "AWC TCF/eTCF/ECFP Convective Forecasts",
+      "category": "map",
+      "image": "images/20261223_220656_awc-tcf-etcf-ecfp-convective-forecasts_cc4b67f9.jpg",
+      "md5": "cc4b67f9f955e82ef8dbb8de71328e85",
+      "updated_at": "2026-12-23T22:06:56Z"
+    },
     {
       "title": "AWC TAF Map",
       "category": "map",
