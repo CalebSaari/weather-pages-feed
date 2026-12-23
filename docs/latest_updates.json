@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:47:45Z",
+  "updated_at": "2026-12-23T22:47:48Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal SST - Global (SkillMaps)",
+      "category": "map",
+      "image": "images/20261223_224748_cpc-nmme-seasonal-sst-global-skillmaps_3cbd0d08.jpg",
+      "md5": "3cbd0d088f927fa5bc9f0fbc9126f6b7",
+      "updated_at": "2026-12-23T22:47:48Z"
+    },
     {
       "title": "CPC NMME Seasonal SST - Global (Masked StdAnom)",
       "category": "map",
