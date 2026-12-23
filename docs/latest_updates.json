@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:50:06Z",
+  "updated_at": "2026-12-23T22:50:08Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal Precip - USRCC (Anomalies)",
+      "category": "map",
+      "image": "images/20261223_225008_cpc-nmme-seasonal-precip-usrcc-anomalies_a65c2255.jpg",
+      "md5": "a65c2255d45b8a811e5727bc854c06f6",
+      "updated_at": "2026-12-23T22:50:08Z"
+    },
     {
       "title": "CPC NMME Seasonal Precip - South America (SkillMaps)",
       "category": "map",
