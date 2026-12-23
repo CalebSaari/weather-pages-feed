@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:14:01Z",
+  "updated_at": "2026-12-23T23:14:04Z",
   "items": [
+    {
+      "title": "ECMWF Charts - AIFS Single: 500 hPa Height and 850 hPa Temp",
+      "category": "map",
+      "image": "images/20261223_231404_ecmwf-charts-aifs-single-500-hpa-height-and-850-hpa-temp_b40f0d3e.jpg",
+      "md5": "b40f0d3ed8f26368608f0299a09efc96",
+      "updated_at": "2026-12-23T23:14:04Z"
+    },
     {
       "title": "ECMWF Charts - AIFS Single: 2 m Temperature and 10 m Wind",
       "category": "map",
