@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:55:20Z",
+  "updated_at": "2026-12-23T21:55:22Z",
   "items": [
+    {
+      "title": "NOHRSC Snow Water Equivalent (SWE) - Yesterday (Dec 22)",
+      "category": "map",
+      "image": "images/20261223_215522_nohrsc-snow-water-equivalent-swe-yesterday-dec-22_db4c7fe8.jpg",
+      "md5": "db4c7fe894bbebfa3d58ad31bbfb6175",
+      "updated_at": "2026-12-23T21:55:22Z"
+    },
     {
       "title": "NOHRSC 24-Hr Non-Snow Precip - Today (Dec 23)",
       "category": "map",
