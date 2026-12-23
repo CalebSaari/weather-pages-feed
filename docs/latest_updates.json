@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:42:28Z",
+  "updated_at": "2026-12-23T22:42:31Z",
   "items": [
+    {
+      "title": "C3S Seasonal - BOM precipitation 1-month",
+      "category": "map",
+      "image": "images/20261223_224231_c3s-seasonal-bom-precipitation-1-month_f61aae07.jpg",
+      "md5": "f61aae0728236d1a2318b9baff37e6bd",
+      "updated_at": "2026-12-23T22:42:31Z"
+    },
     {
       "title": "C3S Seasonal - BOM geopotential height 500hPa 3-month",
       "category": "map",
