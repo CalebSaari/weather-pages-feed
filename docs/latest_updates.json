@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:08:05Z",
+  "updated_at": "2026-12-23T22:08:08Z",
   "items": [
+    {
+      "title": "OSPO 5 km Geo-Polar Blended SST (bdn)",
+      "category": "map",
+      "image": "images/20261223_220808_ospo-5-km-geo-polar-blended-sst-bdn_4d508341.jpg",
+      "md5": "4d5083417f9956d7c7c3cdf71bc923db",
+      "updated_at": "2026-12-23T22:08:08Z"
+    },
     {
       "title": "OSPO SST Anomaly Charts",
       "category": "map",
