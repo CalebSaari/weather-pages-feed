@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:00:49Z",
+  "updated_at": "2026-12-23T22:00:51Z",
   "items": [
+    {
+      "title": "NWS Honolulu NPAC",
+      "category": "map",
+      "image": "images/20261223_220051_nws-honolulu-npac_b43bfdf8.jpg",
+      "md5": "b43bfdf8e838c2122120fcb8aaffc8bf",
+      "updated_at": "2026-12-23T22:00:51Z"
+    },
     {
       "title": "WPC NAM Alaska Surface 5",
       "category": "map",
