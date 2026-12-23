@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:08:32Z",
+  "updated_at": "2026-12-23T22:08:36Z",
   "items": [
+    {
+      "title": "OSPO SST Contour - Global (Colored Field, Hi-Res)",
+      "category": "map",
+      "image": "images/20261223_220836_ospo-sst-contour-global-colored-field-hi-res_2c49421c.jpg",
+      "md5": "2c49421c476204bdd521a3bfd51d84ee",
+      "updated_at": "2026-12-23T22:08:36Z"
+    },
     {
       "title": "OSPO SST Contour - Global (Colored Field)",
       "category": "map",
