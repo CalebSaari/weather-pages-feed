@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:08:26Z",
+  "updated_at": "2026-12-23T22:08:28Z",
   "items": [
+    {
+      "title": "OSPO SST Contour Chart - Overview",
+      "category": "map",
+      "image": "images/20261223_220828_ospo-sst-contour-chart-overview_685d8b38.jpg",
+      "md5": "685d8b38a8c34dfefcb31bfd7c071c48",
+      "updated_at": "2026-12-23T22:08:28Z"
+    },
     {
       "title": "C3S multi-system SST indices",
       "category": "map",
