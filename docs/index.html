@@ -307,8 +307,8 @@
     }
 
     .timestamp {
-      color: var(--text-muted);
-      font-size: 0.75rem;
+      color: #b5bac1;
+      font-size: 0.8rem;
       margin-left: 2px;
     }
 
@@ -345,6 +345,12 @@
       width: auto;
       height: auto;
       cursor: zoom-in;
+    }
+
+    .sent-footer {
+      margin-top: 6px;
+      font-size: 0.76rem;
+      color: var(--text-muted);
     }
 
     .empty-state {
@@ -398,9 +404,16 @@
       margin-top: 10px;
       display: flex;
       align-items: center;
-      gap: 16px;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
       color: var(--text-secondary);
       font-size: 0.88rem;
+    }
+
+    .lightbox-time {
+      color: var(--text-muted);
+      font-size: 0.82rem;
     }
 
     .lightbox-meta a {
@@ -481,6 +494,7 @@
     <img id="lightboxImg" src="" alt="" />
     <div class="lightbox-meta">
       <span id="lightboxTitle"></span>
+      <span id="lightboxTime" class="lightbox-time"></span>
       <a id="lightboxLink" href="#" target="_blank" rel="noopener">Open in Browser</a>
     </div>
   </div>
@@ -501,6 +515,7 @@
     const lightbox = document.getElementById("lightbox");
     const lightboxImg = document.getElementById("lightboxImg");
     const lightboxTitle = document.getElementById("lightboxTitle");
+    const lightboxTime = document.getElementById("lightboxTime");
     const lightboxLink = document.getElementById("lightboxLink");
 
     const channelNames = {
@@ -521,26 +536,31 @@
     function parseTimestamp(raw) {
       if (!raw) return 0;
       const str = String(raw).trim();
-      // Handle "YYYY-MM-DD HH:MM UTC" or "YYYY-MM-DD HH:MM:SS UTC"
       const utcMatch = str.match(/^(\d{4}-\d{2}-\d{2})\s+(\d{2}:\d{2}(?::\d{2})?)\s*UTC$/i);
       const normalized = utcMatch ? `${utcMatch[1]}T${utcMatch[2]}Z` : str;
       const ms = Date.parse(normalized);
       return Number.isNaN(ms) ? 0 : ms;
     }
 
-    function formatDiscordTime(raw) {
+    function formatSentTime(raw) {
       const ms = parseTimestamp(raw);
-      if (!ms) return raw || "";
+      if (!ms) return raw ? `Sent ${raw}` : "";
       const d = new Date(ms);
       const now = new Date();
       const sameDay = d.toDateString() === now.toDateString();
       const yesterday = new Date(now);
       yesterday.setDate(now.getDate() - 1);
       const isYesterday = d.toDateString() === yesterday.toDateString();
-      const timeStr = d.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
-      if (sameDay) return `Today at ${timeStr}`;
-      if (isYesterday) return `Yesterday at ${timeStr}`;
-      return `${d.toLocaleDateString()} ${timeStr}`;
+      const timeStr = d.toLocaleTimeString([], {
+        hour: "numeric",
+        minute: "2-digit",
+        second: "2-digit",
+        timeZoneName: "short",
+      });
+      if (sameDay) return `Sent Today at ${timeStr}`;
+      if (isYesterday) return `Sent Yesterday at ${timeStr}`;
+      const dateStr = d.toLocaleDateString([], { month: "short", day: "numeric", year: "numeric" });
+      return `Sent ${dateStr} at ${timeStr}`;
     }
 
     function formatDateDivider(raw) {
@@ -581,7 +601,6 @@
         return true;
       });
 
-      // Sort strictly by parsed timestamp so older and newer posts are always in exact order
       list = [...list].sort((a, b) => {
         const diff = parseTimestamp(a.updated_at) - parseTimestamp(b.updated_at);
         if (diff !== 0) return discordOrder ? diff : -diff;
@@ -606,7 +625,8 @@
         const imgSrc = `./${item.image}?t=${encodeURIComponent(item.updated_at || "")}`;
         const safeTitle = escapeHtml(item.title || item.image);
         const safeCat = escapeHtml((item.category || "update").toUpperCase());
-        const safeTime = escapeHtml(formatDiscordTime(item.updated_at));
+        const safeTime = escapeHtml(formatSentTime(item.updated_at));
+        const safeRawUtc = escapeHtml(item.updated_at || "");
 
         html.push(`
           <article class="message">
@@ -615,7 +635,7 @@
               <div class="msg-header">
                 <span class="bot-name">Weather Bot</span>
                 <span class="app-tag">APP</span>
-                <span class="timestamp">${safeTime}</span>
+                <span class="timestamp" title="${safeRawUtc}">${safeTime}</span>
                 <span class="cat-pill">${safeCat}</span>
               </div>
               <div class="msg-content">📸 ${safeTitle}</div>
@@ -626,8 +646,10 @@
                   loading="lazy"
                   data-full="${imgSrc}"
                   data-title="${safeTitle}"
+                  data-time="${safeTime}"
                 />
               </div>
+              <div class="sent-footer">${safeTime}</div>
             </div>
           </article>
         `);
@@ -705,6 +727,7 @@
       lightboxImg.src = img.dataset.full;
       lightboxImg.alt = img.dataset.title;
       lightboxTitle.textContent = img.dataset.title;
+      lightboxTime.textContent = img.dataset.time || "";
       lightboxLink.href = img.dataset.full;
       lightbox.classList.add("open");
     });
