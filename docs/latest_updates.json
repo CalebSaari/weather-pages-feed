@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:10:40Z",
+  "updated_at": "2026-12-23T22:10:43Z",
   "items": [
+    {
+      "title": "OSPO SST Contour - US Pacific (Contoured Field)",
+      "category": "map",
+      "image": "images/20261223_221043_ospo-sst-contour-us-pacific-contoured-field_f31d2054.jpg",
+      "md5": "f31d20547e55bc42004a565db1c58251",
+      "updated_at": "2026-12-23T22:10:43Z"
+    },
     {
       "title": "OSPO SST Contour - US Pacific (Colored Field)",
       "category": "map",
