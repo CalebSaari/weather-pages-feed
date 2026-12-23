@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:50:47Z",
+  "updated_at": "2026-12-23T21:50:49Z",
   "items": [
+    {
+      "title": "NDFD AFC Map - QPF 24-Hour",
+      "category": "map",
+      "image": "images/20261223_215049_ndfd-afc-map-qpf-24-hour_c17ba834.jpg",
+      "md5": "c17ba83420a2de65d718e333e2eeb6de",
+      "updated_at": "2026-12-23T21:50:49Z"
+    },
     {
       "title": "NDFD AFC Map - QPF",
       "category": "map",
