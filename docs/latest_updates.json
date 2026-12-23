@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:48:18Z",
+  "updated_at": "2026-12-23T22:48:21Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal SST - Indian Ocean (Masked StdAnom)",
+      "category": "map",
+      "image": "images/20261223_224821_cpc-nmme-seasonal-sst-indian-ocean-masked-stdanom_9887a53b.jpg",
+      "md5": "9887a53bbcbc4a0317d93212b715994b",
+      "updated_at": "2026-12-23T22:48:21Z"
+    },
     {
       "title": "CPC NMME Seasonal SST - Indian Ocean (StdAnom)",
       "category": "map",
