@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:50:50Z",
+  "updated_at": "2026-12-23T22:50:54Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal 2m Temp - CAM&Caribbean (SkillMaps)",
+      "category": "map",
+      "image": "images/20261223_225054_cpc-nmme-seasonal-2m-temp-cam-caribbean-skillmaps_c482d920.jpg",
+      "md5": "c482d9202e9aff0b70505019e3474e23",
+      "updated_at": "2026-12-23T22:50:54Z"
+    },
     {
       "title": "CPC NMME Seasonal 2m Temp - CAM&Caribbean (Masked StdAnom)",
       "category": "map",
