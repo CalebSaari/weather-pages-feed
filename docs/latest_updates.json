@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:58:14Z",
+  "updated_at": "2026-12-23T21:58:18Z",
   "items": [
+    {
+      "title": "GLERL Annual Maximum Ice Cover Plot - Lake Erie",
+      "category": "graph",
+      "image": "images/20261223_215818_glerl-annual-maximum-ice-cover-plot-lake-erie_64dda3ea.jpg",
+      "md5": "64dda3ea58832d0d8c6d197563584760",
+      "updated_at": "2026-12-23T21:58:18Z"
+    },
     {
       "title": "GLERL Annual Maximum Ice Cover Plot - Lake Huron",
       "category": "graph",
