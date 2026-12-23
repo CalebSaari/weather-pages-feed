@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:04:40Z",
+  "updated_at": "2026-12-23T22:04:43Z",
   "items": [
+    {
+      "title": "CPC Current UV Index Forecast Map",
+      "category": "map",
+      "image": "images/20261223_220443_cpc-current-uv-index-forecast-map_7e345adf.jpg",
+      "md5": "7e345adf00833fee74c649edb8783d15",
+      "updated_at": "2026-12-23T22:04:43Z"
+    },
     {
       "title": "AFAC Seasonal Bushfire Outlook Portal",
       "category": "map",
