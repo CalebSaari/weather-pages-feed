@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:13:10Z",
+  "updated_at": "2026-12-23T23:13:13Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Total Cloud Cover",
+      "category": "map",
+      "image": "images/20261223_231313_ecmwf-charts-total-cloud-cover_735b9a08.jpg",
+      "md5": "735b9a0839bb3a847b9c629f91932736",
+      "updated_at": "2026-12-23T23:13:13Z"
+    },
     {
       "title": "ECMWF Charts - Snow Depth and Sea Ice",
       "category": "map",
