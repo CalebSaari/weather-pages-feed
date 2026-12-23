@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:47:55Z",
+  "updated_at": "2026-12-23T22:47:59Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal SST - Pacific (Masked StdAnom)",
+      "category": "map",
+      "image": "images/20261223_224759_cpc-nmme-seasonal-sst-pacific-masked-stdanom_429b3e11.jpg",
+      "md5": "429b3e11d65cf21362de1b76ff6cf98b",
+      "updated_at": "2026-12-23T22:47:59Z"
+    },
     {
       "title": "CPC NMME Seasonal SST - Pacific (StdAnom)",
       "category": "map",
