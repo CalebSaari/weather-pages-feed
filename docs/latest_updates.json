@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:50:34Z",
+  "updated_at": "2026-12-23T21:50:37Z",
   "items": [
+    {
+      "title": "NDFD AK Map - QPF 48-Hour",
+      "category": "map",
+      "image": "images/20261223_215037_ndfd-ak-map-qpf-48-hour_98c62209.jpg",
+      "md5": "98c622090739ac49af249cea5b483737",
+      "updated_at": "2026-12-23T21:50:37Z"
+    },
     {
       "title": "NDFD AK Map - QPF 24-Hour",
       "category": "map",
