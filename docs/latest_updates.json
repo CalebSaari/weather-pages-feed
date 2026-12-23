@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:56:26Z",
+  "updated_at": "2026-12-23T22:56:28Z",
   "items": [
+    {
+      "title": "VolcanoTracker - Taal Volcano (Philippines)",
+      "category": "map",
+      "image": "images/20261223_225628_volcanotracker-taal-volcano-philippines_51e23a17.jpg",
+      "md5": "51e23a17e8e5d21dfa25eaa438ec851b",
+      "updated_at": "2026-12-23T22:56:28Z"
+    },
     {
       "title": "VolcanoTracker - Mount Merapi (Indonesia)",
       "category": "map",
