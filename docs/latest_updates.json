@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:04:47Z",
+  "updated_at": "2026-12-23T22:04:50Z",
   "items": [
+    {
+      "title": "CPC Monthly Soil Moisture Precip-Temp Outlook (Lead 1)",
+      "category": "map",
+      "image": "images/20261223_220450_cpc-monthly-soil-moisture-precip-temp-outlook-lead-1_a9b0b31f.jpg",
+      "md5": "a9b0b31f61f0d61e06f30bc8da761bf7",
+      "updated_at": "2026-12-23T22:04:50Z"
+    },
     {
       "title": "CPC Week 1 Soil Moisture Anomaly Change",
       "category": "map",
