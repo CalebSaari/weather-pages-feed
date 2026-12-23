@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:11:23Z",
+  "updated_at": "2026-12-23T23:11:25Z",
   "items": [
+    {
+      "title": "JMA Kikikuru Risk Map - Landslide",
+      "category": "map",
+      "image": "images/20261223_231125_jma-kikikuru-risk-map-landslide_f435e283.jpg",
+      "md5": "f435e283542d7a9da2480221a1c169fb",
+      "updated_at": "2026-12-23T23:11:25Z"
+    },
     {
       "title": "JMA Designated River Flood Forecast Map",
       "category": "map",
