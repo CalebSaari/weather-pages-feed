@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:18:43Z",
+  "updated_at": "2026-12-23T23:18:46Z",
   "items": [
+    {
+      "title": "CPC Caribbean & CA CMORPH - May-Aug Total Precip",
+      "category": "map",
+      "image": "images/20261223_231846_cpc-caribbean-ca-cmorph-may-aug-total-precip_e5521fbb.jpg",
+      "md5": "e5521fbbebf576438521102a2da91c2d",
+      "updated_at": "2026-12-23T23:18:46Z"
+    },
     {
       "title": "CPC Central America GTS - Daily Temp Anom",
       "category": "map",
