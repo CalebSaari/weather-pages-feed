@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:58:54Z",
+  "updated_at": "2026-12-23T21:58:56Z",
   "items": [
+    {
+      "title": "GLERL Short-Term Ice Forecast (GLCFS) - Lake Superior - Ice Concentration",
+      "category": "graph",
+      "image": "images/20261223_215856_glerl-short-term-ice-forecast-glcfs-lake-superior-ice-concen_30ea20e7.jpg",
+      "md5": "30ea20e771c50fc55959b5d940ee2258",
+      "updated_at": "2026-12-23T21:58:56Z"
+    },
     {
       "title": "GLERL CoastWatch Ice Concentration (2026 vs Long-Term Avg) - Lake Erie",
       "category": "discussion",
