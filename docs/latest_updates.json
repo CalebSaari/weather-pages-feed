@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:42:58Z",
+  "updated_at": "2026-12-23T22:43:01Z",
   "items": [
+    {
+      "title": "C3S Seasonal - CMCC T850 3-month",
+      "category": "map",
+      "image": "images/20261223_224301_c3s-seasonal-cmcc-t850-3-month_89a7b287.jpg",
+      "md5": "89a7b28721c6f0f095241513f7b87edd",
+      "updated_at": "2026-12-23T22:43:01Z"
+    },
     {
       "title": "C3S Seasonal - CMCC T2m 3-month",
       "category": "map",
