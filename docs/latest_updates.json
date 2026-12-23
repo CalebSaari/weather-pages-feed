@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:41:39Z",
+  "updated_at": "2026-12-23T22:41:42Z",
   "items": [
+    {
+      "title": "WMO GSCU - November-December-January 2026 (Precipitation Forecast Map)",
+      "category": "map",
+      "image": "images/20261223_224142_wmo-gscu-november-december-january-2026-precipitation-foreca_095126c1.jpg",
+      "md5": "095126c19f040fa4ab0165c2036f0c26",
+      "updated_at": "2026-12-23T22:41:42Z"
+    },
     {
       "title": "WMO GSCU - December 2026 - February 2027 (Precipitation Forecast Map)",
       "category": "map",
