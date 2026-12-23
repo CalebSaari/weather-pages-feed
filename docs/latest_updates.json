@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:47:35Z",
+  "updated_at": "2026-12-23T22:47:37Z",
   "items": [
+    {
+      "title": "BCC CMACPSv3 - Global SLP Monthly (202611 -> 202612)",
+      "category": "map",
+      "image": "images/20261223_224737_bcc-cmacpsv3-global-slp-monthly-202611-202612_bc13d4d6.jpg",
+      "md5": "bc13d4d6b7d378d2be4b3e57d368aad0",
+      "updated_at": "2026-12-23T22:47:37Z"
+    },
     {
       "title": "C3S Seasonal - NCEP precipitation 3-month",
       "category": "map",
