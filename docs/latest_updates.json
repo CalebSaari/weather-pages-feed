@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:46:36Z",
+  "updated_at": "2026-12-23T21:46:40Z",
   "items": [
+    {
+      "title": "NMC CMA Forecast - Typhoon / Ocean (2)",
+      "category": "map",
+      "image": "images/20261223_214640_nmc-cma-forecast-typhoon-ocean-2_ed491082.jpg",
+      "md5": "ed491082daddad35ab603b4b44f723f4",
+      "updated_at": "2026-12-23T21:46:40Z"
+    },
     {
       "title": "NMC CMA Forecast - Typhoon / Ocean (1)",
       "category": "map",
