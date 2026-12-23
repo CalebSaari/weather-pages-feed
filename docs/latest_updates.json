@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:13:07Z",
+  "updated_at": "2026-12-23T23:13:10Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Snow Depth and Sea Ice",
+      "category": "map",
+      "image": "images/20261223_231310_ecmwf-charts-snow-depth-and-sea-ice_28490b8b.jpg",
+      "md5": "28490b8bcb5b022af7c9bee96e375d29",
+      "updated_at": "2026-12-23T23:13:10Z"
+    },
     {
       "title": "ECMWF Charts - Precipitation Type",
       "category": "map",
