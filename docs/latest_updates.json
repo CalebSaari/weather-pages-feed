@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:46:52Z",
+  "updated_at": "2026-12-23T22:46:55Z",
   "items": [
+    {
+      "title": "C3S Seasonal - Meteo-France precipitation 3-month",
+      "category": "map",
+      "image": "images/20261223_224655_c3s-seasonal-meteo-france-precipitation-3-month_7bb6870c.jpg",
+      "md5": "7bb6870cbfb79c63a212db004624dcf8",
+      "updated_at": "2026-12-23T22:46:55Z"
+    },
     {
       "title": "C3S Seasonal - Meteo-France precipitation 1-month",
       "category": "map",
