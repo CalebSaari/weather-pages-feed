@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:57:44Z",
+  "updated_at": "2026-12-23T21:57:46Z",
   "items": [
+    {
+      "title": "GLERL Current Season Daily Ice Cover - Lake Superior",
+      "category": "map",
+      "image": "images/20261223_215746_glerl-current-season-daily-ice-cover-lake-superior_e5e52dc8.jpg",
+      "md5": "e5e52dc820f6690e07407c34321adea3",
+      "updated_at": "2026-12-23T21:57:46Z"
+    },
     {
       "title": "NWS ASIP Sea Surface Temperature - Cook Inlet",
       "category": "map",
