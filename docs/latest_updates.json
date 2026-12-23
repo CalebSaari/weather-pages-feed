@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:02:54Z",
+  "updated_at": "2026-12-23T22:02:56Z",
   "items": [
+    {
+      "title": "C3S multi-system geopotential height 500hPa 1-month",
+      "category": "map",
+      "image": "images/20261223_220256_c3s-multi-system-geopotential-height-500hpa-1-month_fa8eccd7.jpg",
+      "md5": "fa8eccd75a710d84ffd94b5181de0c6a",
+      "updated_at": "2026-12-23T22:02:56Z"
+    },
     {
       "title": "C3S multi-system T850 3-month",
       "category": "map",
