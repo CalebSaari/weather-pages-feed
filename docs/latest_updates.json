@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:41:54Z",
+  "updated_at": "2026-12-23T22:41:56Z",
   "items": [
+    {
+      "title": "C3S Seasonal - BOM 10m wind speed 1-month",
+      "category": "map",
+      "image": "images/20261223_224156_c3s-seasonal-bom-10m-wind-speed-1-month_59c9b01b.jpg",
+      "md5": "59c9b01b5194f99ccf2a74ac4c05c2d0",
+      "updated_at": "2026-12-23T22:41:56Z"
+    },
     {
       "title": "WMO GSCU - June-July-August 2026 (Precipitation Forecast Map)",
       "category": "map",
