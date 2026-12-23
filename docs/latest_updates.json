@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:13:59Z",
+  "updated_at": "2026-12-23T23:14:01Z",
   "items": [
+    {
+      "title": "ECMWF Charts - AIFS Single: 2 m Temperature and 10 m Wind",
+      "category": "map",
+      "image": "images/20261223_231401_ecmwf-charts-aifs-single-2-m-temperature-and-10-m-wind_c960159d.jpg",
+      "md5": "c960159d5682b00b2afa355e9a519651",
+      "updated_at": "2026-12-23T23:14:01Z"
+    },
     {
       "title": "ECMWF Charts - Probability of Precipitation",
       "category": "map",
