@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:50:11Z",
+  "updated_at": "2026-12-23T22:50:14Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal Precip - USRCC (Masked StdAnom)",
+      "category": "map",
+      "image": "images/20261223_225014_cpc-nmme-seasonal-precip-usrcc-masked-stdanom_dce02b13.jpg",
+      "md5": "dce02b13a3718e5d9a7c3617b8c1173c",
+      "updated_at": "2026-12-23T22:50:14Z"
+    },
     {
       "title": "CPC NMME Seasonal Precip - USRCC (StdAnom)",
       "category": "map",
