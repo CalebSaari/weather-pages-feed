@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:02:28Z",
+  "updated_at": "2026-12-23T22:02:30Z",
   "items": [
+    {
+      "title": "CPC Week 1 Calculated Averaged Evaporation Outlook",
+      "category": "map",
+      "image": "images/20261223_220230_cpc-week-1-calculated-averaged-evaporation-outlook_3846d309.jpg",
+      "md5": "3846d30955b8b0f1927a2c87c23bc0c5",
+      "updated_at": "2026-12-23T22:02:30Z"
+    },
     {
       "title": "Puerto Rico Maximum Relative Humidity Forecast",
       "category": "map",
