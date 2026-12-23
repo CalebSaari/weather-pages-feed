@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:39:33Z",
+  "updated_at": "2026-12-23T22:39:37Z",
   "items": [
+    {
+      "title": "CPC CFSv2 3-Month-Mean SST Anomaly (Global) (E3)",
+      "category": "map",
+      "image": "images/20261223_223937_cpc-cfsv2-3-month-mean-sst-anomaly-global-e3_ea6931e1.jpg",
+      "md5": "ea6931e1f42b865f57af816cb5586742",
+      "updated_at": "2026-12-23T22:39:37Z"
+    },
     {
       "title": "CPC CFSv2 3-Month-Mean SST Anomaly (Global) (E2)",
       "category": "map",
