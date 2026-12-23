@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:33:45Z",
+  "updated_at": "2026-12-23T22:33:47Z",
   "items": [
+    {
+      "title": "CPC ENSO - Time-Longitude Section of SST Anomalies (5N-5S)",
+      "category": "map",
+      "image": "images/20261223_223347_cpc-enso-time-longitude-section-of-sst-anomalies-5n-5s_c04ef2db.jpg",
+      "md5": "c04ef2db2f25cd94ea0012240780fe57",
+      "updated_at": "2026-12-23T22:33:47Z"
+    },
     {
       "title": "CPC ENSO - Weekly SST Anomalies",
       "category": "map",
