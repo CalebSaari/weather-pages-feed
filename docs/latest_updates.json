@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:38:08Z",
+  "updated_at": "2026-12-23T22:38:10Z",
   "items": [
+    {
+      "title": "CPC Official NOAA ENSO Strength Probabilities - Color Shading Example",
+      "category": "graph",
+      "image": "images/20261223_223810_cpc-official-noaa-enso-strength-probabilities-color-shading-_5f140ea3.jpg",
+      "md5": "5f140ea336600b81bb7974e9518614f5",
+      "updated_at": "2026-12-23T22:38:10Z"
+    },
     {
       "title": "CPC Official NOAA ENSO Strength Probabilities",
       "category": "graph",
