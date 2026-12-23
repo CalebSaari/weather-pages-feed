@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:38:19Z",
+  "updated_at": "2026-12-23T22:38:22Z",
   "items": [
+    {
+      "title": "PSL ENSO - Current Global Marine Heatwaves (detrended)",
+      "category": "graph",
+      "image": "images/20261223_223822_psl-enso-current-global-marine-heatwaves-detrended_c1b62b0c.jpg",
+      "md5": "c1b62b0cf84515093fd883467255093c",
+      "updated_at": "2026-12-23T22:38:22Z"
+    },
     {
       "title": "PSL ENSO - Today's OLR Anomalies",
       "category": "map",
