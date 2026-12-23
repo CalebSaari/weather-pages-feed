@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:14:45Z",
+  "updated_at": "2026-12-23T23:14:48Z",
   "items": [
+    {
+      "title": "NEACC Forecasts - Extreme Events (Map 2)",
+      "category": "map",
+      "image": "images/20261223_231448_neacc-forecasts-extreme-events-map-2_03bd7d8b.jpg",
+      "md5": "03bd7d8bb45e1a5318d08b324ea48e50",
+      "updated_at": "2026-12-23T23:14:48Z"
+    },
     {
       "title": "NEACC Forecasts - Subseasonal Forecast (Map 2)",
       "category": "map",
