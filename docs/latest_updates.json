@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:56:30Z",
+  "updated_at": "2026-12-23T22:56:33Z",
   "items": [
+    {
+      "title": "VolcanoTracker - Piton de la Fournaise (Reunion Island, France)",
+      "category": "map",
+      "image": "images/20261223_225633_volcanotracker-piton-de-la-fournaise-reunion-island-france_179cd27f.jpg",
+      "md5": "179cd27fcf7673dcdd394296ec21258c",
+      "updated_at": "2026-12-23T22:56:33Z"
+    },
     {
       "title": "VolcanoTracker - Cotopaxi (Ecuador)",
       "category": "map",
