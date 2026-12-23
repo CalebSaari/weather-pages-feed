@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:09:26Z",
+  "updated_at": "2026-12-23T22:09:28Z",
   "items": [
+    {
+      "title": "OSPO SST Contour - Equatorial Pacific Ocean (Contoured Field)",
+      "category": "map",
+      "image": "images/20261223_220928_ospo-sst-contour-equatorial-pacific-ocean-contoured-field_6d2cea5f.jpg",
+      "md5": "6d2cea5fe33250c1690b8aeea3c78d8d",
+      "updated_at": "2026-12-23T22:09:28Z"
+    },
     {
       "title": "OSPO SST Contour - Equatorial Pacific Ocean (Colored Field)",
       "category": "map",
