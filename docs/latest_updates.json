@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:17:50Z",
+  "updated_at": "2026-12-23T23:17:52Z",
   "items": [
+    {
+      "title": "CPC Caribbean & CA GEFS - Week 1 Max Temp Anom",
+      "category": "map",
+      "image": "images/20261223_231752_cpc-caribbean-ca-gefs-week-1-max-temp-anom_fed49c20.jpg",
+      "md5": "fed49c2010c9a36c93e5964878b7dbff",
+      "updated_at": "2026-12-23T23:17:52Z"
+    },
     {
       "title": "CPC Caribbean & CA GEFS - Week 1 Max Temp",
       "category": "map",
