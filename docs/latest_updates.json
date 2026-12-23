@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:46:17Z",
+  "updated_at": "2026-12-23T21:46:19Z",
   "items": [
+    {
+      "title": "JTWC Western Pacific Significant Tropical Weather Advisory",
+      "category": "map",
+      "image": "images/20261223_214619_jtwc-western-pacific-significant-tropical-weather-advisory_3fcf827a.jpg",
+      "md5": "3fcf827ac41a1acc1238ac331de47fb6",
+      "updated_at": "2026-12-23T21:46:19Z"
+    },
     {
       "title": "CPC Weeks 2-3 Global Tropics Hazards Outlook (GTH)",
       "category": "map",
