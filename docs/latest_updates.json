@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:02:34Z",
+  "updated_at": "2026-12-23T22:02:36Z",
   "items": [
+    {
+      "title": "C3S multi-system 10m wind speed 1-month",
+      "category": "map",
+      "image": "images/20261223_220236_c3s-multi-system-10m-wind-speed-1-month_ca451a9b.jpg",
+      "md5": "ca451a9b65684c0376e50220b32418ea",
+      "updated_at": "2026-12-23T22:02:36Z"
+    },
     {
       "title": "NWS Watch, Warning, Advisory Display Map (US)",
       "category": "map",
