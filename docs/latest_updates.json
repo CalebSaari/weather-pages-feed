@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:45:46Z",
+  "updated_at": "2026-12-23T21:46:17Z",
   "items": [
+    {
+      "title": "CPC Weeks 2-3 Global Tropics Hazards Outlook (GTH)",
+      "category": "map",
+      "image": "images/20261223_214617_cpc-weeks-2-3-global-tropics-hazards-outlook-gth_0beca64a.jpg",
+      "md5": "0beca64a83e2a09eec53c1b62cc906c4",
+      "updated_at": "2026-12-23T21:46:17Z"
+    },
     {
       "title": "SWFDP Ensemble Forecasts Stations - Thailand (NakhonRatchasima)",
       "category": "map",
