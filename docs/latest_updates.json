@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:37:58Z",
+  "updated_at": "2026-12-23T22:38:01Z",
   "items": [
+    {
+      "title": "CPC Global ENSO Temperature Linear Regression (DJF)",
+      "category": "map",
+      "image": "images/20261223_223801_cpc-global-enso-temperature-linear-regression-djf_47b1404f.jpg",
+      "md5": "47b1404f8825e4cdc442339f62d00562",
+      "updated_at": "2026-12-23T22:38:01Z"
+    },
     {
       "title": "CPC Global ENSO Temperature Linear Regression (NDJ)",
       "category": "map",
