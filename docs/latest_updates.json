@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:08:08Z",
+  "updated_at": "2026-12-23T22:08:11Z",
   "items": [
+    {
+      "title": "OSPO SST Contour Charts",
+      "category": "map",
+      "image": "images/20261223_220811_ospo-sst-contour-charts_d12c1c8a.jpg",
+      "md5": "d12c1c8a6500c9d72021806da37f9794",
+      "updated_at": "2026-12-23T22:08:11Z"
+    },
     {
       "title": "OSPO 5 km Geo-Polar Blended SST (bdn)",
       "category": "map",
