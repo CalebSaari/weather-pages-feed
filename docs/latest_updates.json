@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:41:28Z",
+  "updated_at": "2026-12-23T22:41:31Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Seasonal Precipitation Anomaly",
+      "category": "map",
+      "image": "images/20261223_224131_ecmwf-charts-seasonal-precipitation-anomaly_6233d3f0.jpg",
+      "md5": "6233d3f00ff442d6c3550d3647e300f0",
+      "updated_at": "2026-12-23T22:41:31Z"
+    },
     {
       "title": "ECMWF Charts - Seasonal 2 m Temperature Anomaly",
       "category": "map",
