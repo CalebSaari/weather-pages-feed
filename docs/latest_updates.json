@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:13:16Z",
+  "updated_at": "2026-12-23T23:13:18Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Convective Indices (MUCAPE / K-Index / Totalx)",
+      "category": "map",
+      "image": "images/20261223_231318_ecmwf-charts-convective-indices-mucape-k-index-totalx_f1aebe80.jpg",
+      "md5": "f1aebe80557628cb9de5d0fae4f4a7ec",
+      "updated_at": "2026-12-23T23:13:18Z"
+    },
     {
       "title": "ECMWF Charts - Visibility",
       "category": "map",
