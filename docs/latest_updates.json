@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:08:14Z",
+  "updated_at": "2026-12-23T22:08:18Z",
   "items": [
+    {
+      "title": "GLERL Great Lakes Surface Water Temperature (GLSEA)",
+      "category": "map",
+      "image": "images/20261223_220818_glerl-great-lakes-surface-water-temperature-glsea_fc5a0272.jpg",
+      "md5": "fc5a02725e63d20e25aa244fe599c61f",
+      "updated_at": "2026-12-23T22:08:18Z"
+    },
     {
       "title": "OSPO CRW Satellite Bleaching Alerts",
       "category": "map",
