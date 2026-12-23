@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:47:15Z",
+  "updated_at": "2026-12-23T22:47:18Z",
   "items": [
+    {
+      "title": "C3S Seasonal - NCEP T2m 3-month",
+      "category": "map",
+      "image": "images/20261223_224718_c3s-seasonal-ncep-t2m-3-month_4e0d5747.jpg",
+      "md5": "4e0d574738252b40c5be359e8306a703",
+      "updated_at": "2026-12-23T22:47:18Z"
+    },
     {
       "title": "C3S Seasonal - NCEP T2m 1-month",
       "category": "map",
