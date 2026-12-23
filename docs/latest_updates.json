@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:09:18Z",
+  "updated_at": "2026-12-23T22:09:21Z",
   "items": [
+    {
+      "title": "OSPO SST Contour - California Coast (Contoured Field)",
+      "category": "map",
+      "image": "images/20261223_220921_ospo-sst-contour-california-coast-contoured-field_0b9fe489.jpg",
+      "md5": "0b9fe4896a863592f23b7b0ed6aa058f",
+      "updated_at": "2026-12-23T22:09:21Z"
+    },
     {
       "title": "OSPO SST Contour - California Coast (Colored Field)",
       "category": "map",
