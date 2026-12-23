@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:36:18Z",
+  "updated_at": "2026-12-23T21:36:21Z",
   "items": [
+    {
+      "title": "U.S. Drought Monitor Summary XML",
+      "category": "discussion",
+      "image": "images/20261223_213621_u-s-drought-monitor-summary-xml_8e891599.jpg",
+      "md5": "8e891599f9f582f2970f6d91d6c0f6ce",
+      "updated_at": "2026-12-23T21:36:21Z"
+    },
     {
       "title": "WPC Heavy Snow and Icing Discussion",
       "category": "discussion",
