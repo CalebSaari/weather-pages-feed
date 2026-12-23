@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:14:30Z",
+  "updated_at": "2026-12-23T23:14:33Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Sub-Seasonal Winds Weekly Mean Anomalies",
+      "category": "map",
+      "image": "images/20261223_231433_ecmwf-charts-sub-seasonal-winds-weekly-mean-anomalies_33c6dcf8.jpg",
+      "md5": "33c6dcf8802bf98b3e90e8a095529fa7",
+      "updated_at": "2026-12-23T23:14:33Z"
+    },
     {
       "title": "ECMWF Charts - Sub-Seasonal MSLP Weekly Anomalies",
       "category": "map",
