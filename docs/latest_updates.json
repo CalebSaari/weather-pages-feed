@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:14:43Z",
+  "updated_at": "2026-12-23T23:14:45Z",
   "items": [
+    {
+      "title": "NEACC Forecasts - Subseasonal Forecast (Map 2)",
+      "category": "map",
+      "image": "images/20261223_231445_neacc-forecasts-subseasonal-forecast-map-2_7722dcf4.jpg",
+      "md5": "7722dcf4abc6fa2ce2eca865afa6123b",
+      "updated_at": "2026-12-23T23:14:45Z"
+    },
     {
       "title": "NEACC Forecasts - Ped Index and SPI (Map 2)",
       "category": "map",
