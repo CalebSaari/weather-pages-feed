@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:13:55Z",
+  "updated_at": "2026-12-23T23:13:59Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Probability of Precipitation",
+      "category": "map",
+      "image": "images/20261223_231359_ecmwf-charts-probability-of-precipitation_29fc8350.jpg",
+      "md5": "29fc8350b5ec3628ab60b7753f95411d",
+      "updated_at": "2026-12-23T23:13:59Z"
+    },
     {
       "title": "ECMWF Charts - Probability of 2 m Temperature Below 0C",
       "category": "map",
