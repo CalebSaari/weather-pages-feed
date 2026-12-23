@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:33:30Z",
+  "updated_at": "2026-12-23T22:33:33Z",
   "items": [
+    {
+      "title": "CPC ENSO - Pentad Mean and Anomalous OLR",
+      "category": "map",
+      "image": "images/20261223_223333_cpc-enso-pentad-mean-and-anomalous-olr_1d54fc46.jpg",
+      "md5": "1d54fc46af6a2e693bb89f10c6ac60fd",
+      "updated_at": "2026-12-23T22:33:33Z"
+    },
     {
       "title": "CPC ENSO - 200-hPa Wind Anomalies (Last 30 Days)",
       "category": "map",
