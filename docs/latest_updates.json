@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:02:14Z",
+  "updated_at": "2026-12-23T22:02:16Z",
   "items": [
+    {
+      "title": "Guam Maximum Relative Humidity Forecast",
+      "category": "map",
+      "image": "images/20261223_220216_guam-maximum-relative-humidity-forecast_cce0bcd9.jpg",
+      "md5": "cce0bcd910b47d4deb2a0d9ffbeaf5f2",
+      "updated_at": "2026-12-23T22:02:16Z"
+    },
     {
       "title": "Guam Minimum Relative Humidity Forecast",
       "category": "map",
