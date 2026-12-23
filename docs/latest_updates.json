@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:14:18Z",
+  "updated_at": "2026-12-23T23:14:22Z",
   "items": [
+    {
+      "title": "ECMWF Charts - AIFS Ensemble: Probability of Precipitation",
+      "category": "map",
+      "image": "images/20261223_231422_ecmwf-charts-aifs-ensemble-probability-of-precipitation_e984bd92.jpg",
+      "md5": "e984bd929811382753bdf1987d0ee76d",
+      "updated_at": "2026-12-23T23:14:22Z"
+    },
     {
       "title": "ECMWF Charts - AIFS Ensemble: Mean and Spread (2 m Temperature)",
       "category": "map",
