@@ -32,7 +32,6 @@
       overflow: hidden;
     }
 
-    /* Left Discord Channel Sidebar */
     .sidebar {
       width: 240px;
       background: var(--bg-sidebar);
@@ -87,27 +86,10 @@
       text-align: left;
     }
 
-    .channel-btn:hover {
-      background: #35373c;
-      color: var(--text-secondary);
-    }
-
-    .channel-btn.active {
-      background: var(--bg-active);
-      color: var(--text-primary);
-    }
-
-    .channel-name {
-      display: flex;
-      align-items: center;
-      gap: 7px;
-    }
-
-    .hash {
-      color: var(--text-muted);
-      font-size: 1.15rem;
-      font-weight: 400;
-    }
+    .channel-btn:hover { background: #35373c; color: var(--text-secondary); }
+    .channel-btn.active { background: var(--bg-active); color: var(--text-primary); }
+    .channel-name { display: flex; align-items: center; gap: 7px; }
+    .hash { color: var(--text-muted); font-size: 1.15rem; font-weight: 400; }
 
     .count-badge {
       font-size: 0.72rem;
@@ -136,7 +118,6 @@
       flex-shrink: 0;
     }
 
-    /* Main Chat Area */
     .main {
       flex: 1;
       display: flex;
@@ -157,12 +138,7 @@
       flex-shrink: 0;
     }
 
-    .topbar-left {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      min-width: 0;
-    }
+    .topbar-left { display: flex; align-items: center; gap: 8px; min-width: 0; }
 
     .menu-toggle {
       display: none;
@@ -174,11 +150,7 @@
       padding: 4px 6px;
     }
 
-    .topbar-title {
-      font-weight: 700;
-      font-size: 1rem;
-      white-space: nowrap;
-    }
+    .topbar-title { font-weight: 700; font-size: 1rem; white-space: nowrap; }
 
     .topbar-topic {
       color: var(--text-muted);
@@ -190,12 +162,7 @@
       white-space: nowrap;
     }
 
-    .topbar-controls {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-shrink: 0;
-    }
+    .topbar-controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
 
     .search-input {
       background: var(--bg-input);
@@ -223,7 +190,6 @@
 
     .order-btn:hover { background: var(--bg-active); }
 
-    /* Message Stream */
     .messages {
       flex: 1;
       overflow-y: auto;
@@ -241,26 +207,11 @@
     }
 
     .date-divider::before,
-    .date-divider::after {
-      content: "";
-      flex: 1;
-      height: 1px;
-      background: var(--border);
-    }
+    .date-divider::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+    .date-divider span { padding: 0 10px; }
 
-    .date-divider span {
-      padding: 0 10px;
-    }
-
-    .message {
-      display: flex;
-      gap: 16px;
-      padding: 6px 20px 10px;
-    }
-
-    .message:hover {
-      background: var(--bg-hover);
-    }
+    .message { display: flex; gap: 16px; padding: 6px 20px 10px; }
+    .message:hover { background: var(--bg-hover); }
 
     .avatar {
       width: 40px;
@@ -276,10 +227,7 @@
       user-select: none;
     }
 
-    .msg-body {
-      min-width: 0;
-      flex: 1;
-    }
+    .msg-body { min-width: 0; flex: 1; }
 
     .msg-header {
       display: flex;
@@ -289,11 +237,7 @@
       margin-bottom: 4px;
     }
 
-    .bot-name {
-      font-weight: 600;
-      font-size: 0.98rem;
-      color: #ffffff;
-    }
+    .bot-name { font-weight: 600; font-size: 0.98rem; color: #ffffff; }
 
     .app-tag {
       background: var(--blurple);
@@ -306,11 +250,7 @@
       vertical-align: middle;
     }
 
-    .timestamp {
-      color: #b5bac1;
-      font-size: 0.8rem;
-      margin-left: 2px;
-    }
+    .timestamp { color: #b5bac1; font-size: 0.8rem; margin-left: 2px; }
 
     .cat-pill {
       font-size: 0.68rem;
@@ -347,20 +287,34 @@
       cursor: zoom-in;
     }
 
-    .sent-footer {
-      margin-top: 6px;
-      font-size: 0.76rem;
+    .img-fallback {
+      padding: 12px 14px;
+      font-size: 0.82rem;
       color: var(--text-muted);
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
     }
 
-    .empty-state {
-      color: var(--text-muted);
-      padding: 2rem;
-      text-align: center;
-      font-size: 0.95rem;
+    .img-fallback button,
+    .img-fallback a {
+      color: #00a8fc;
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 3px 8px;
+      text-decoration: none;
+      cursor: pointer;
+      font-size: 0.78rem;
     }
 
-    /* Jump to bottom bar */
+    .sent-footer { margin-top: 6px; font-size: 0.76rem; color: var(--text-muted); }
+    .sent-footer a { color: #00a8fc; text-decoration: none; margin-left: 8px; }
+    .sent-footer a:hover { text-decoration: underline; }
+
+    .empty-state { color: var(--text-muted); padding: 2rem; text-align: center; font-size: 0.95rem; }
+
     .jump-btn {
       position: fixed;
       right: 24px;
@@ -378,7 +332,6 @@
       z-index: 20;
     }
 
-    /* Discord-style Image Lightbox */
     .lightbox {
       position: fixed;
       inset: 0;
@@ -411,19 +364,10 @@
       font-size: 0.88rem;
     }
 
-    .lightbox-time {
-      color: var(--text-muted);
-      font-size: 0.82rem;
-    }
-
-    .lightbox-meta a {
-      color: #00a8fc;
-      text-decoration: none;
-    }
-
+    .lightbox-time { color: var(--text-muted); font-size: 0.82rem; }
+    .lightbox-meta a { color: #00a8fc; text-decoration: none; }
     .lightbox-meta a:hover { text-decoration: underline; }
 
-    /* Mobile Responsive */
     @media (max-width: 760px) {
       .sidebar {
         position: fixed;
@@ -503,7 +447,7 @@
     let allItems = [];
     let currentFilter = "all";
     let searchQuery = "";
-    let discordOrder = true; // true = oldest at top, newest at bottom (like Discord)
+    let discordOrder = true;
     let lastFingerprint = "";
 
     const messagesEl = document.getElementById("messages");
@@ -525,12 +469,40 @@
       discussion: "discussions",
     };
 
+    const categoryAliases = {
+      map: "map",
+      maps: "map",
+      rain: "map",
+      snow: "map",
+      radar: "map",
+      outlook: "map",
+      graph: "graph",
+      graphs: "graph",
+      chart: "graph",
+      charts: "graph",
+      plot: "graph",
+      model: "graph",
+      discussion: "discussion",
+      discussions: "discussion",
+      thread: "discussion",
+      threads: "discussion",
+      chat: "discussion",
+    };
+
+    function normCategory(c) {
+      return categoryAliases[String(c || "").toLowerCase().trim()] || "map";
+    }
+
     function escapeHtml(str) {
       return String(str || "")
         .replace(/&/g, "&amp;")
         .replace(/</g, "&lt;")
         .replace(/>/g, "&gt;")
         .replace(/"/g, "&quot;");
+    }
+
+    function cleanRelPath(p) {
+      return String(p || "").trim().replace(/^\/+/, "").replace(/^docs\//, "");
     }
 
     function parseTimestamp(raw) {
@@ -582,17 +554,18 @@
     }
 
     function updateCounts() {
+      const cats = allItems.map((i) => normCategory(i.category));
       document.getElementById("count-all").textContent = allItems.length;
-      document.getElementById("count-map").textContent = allItems.filter(i => (i.category || "").toLowerCase() === "map").length;
-      document.getElementById("count-graph").textContent = allItems.filter(i => (i.category || "").toLowerCase() === "graph").length;
-      document.getElementById("count-discussion").textContent = allItems.filter(i => (i.category || "").toLowerCase() === "discussion").length;
+      document.getElementById("count-map").textContent = cats.filter((c) => c === "map").length;
+      document.getElementById("count-graph").textContent = cats.filter((c) => c === "graph").length;
+      document.getElementById("count-discussion").textContent = cats.filter((c) => c === "discussion").length;
     }
 
     function render(forceScrollToLatest = false) {
       const wasAtBottom = isNearBottom();
 
       let list = allItems.filter((item) => {
-        if (currentFilter !== "all" && (item.category || "").toLowerCase() !== currentFilter) {
+        if (currentFilter !== "all" && normCategory(item.category) !== currentFilter) {
           return false;
         }
         if (searchQuery && !(item.title || "").toLowerCase().includes(searchQuery)) {
@@ -608,7 +581,7 @@
       });
 
       if (!list.length) {
-        messagesEl.innerHTML = `<div class="empty-state">No messages in #${channelNames[currentFilter]} yet.</div>`;
+        messagesEl.innerHTML = `<div class="empty-state">No images in #${channelNames[currentFilter]} yet.</div>`;
         return;
       }
 
@@ -622,11 +595,15 @@
           lastDateLabel = dateLabel;
         }
 
-        const imgSrc = `./${item.image}?t=${encodeURIComponent(item.updated_at || "")}`;
-        const safeTitle = escapeHtml(item.title || item.image);
-        const safeCat = escapeHtml((item.category || "update").toUpperCase());
+        const relPath = cleanRelPath(item.image);
+        const imgSrc = `./${relPath}?t=${encodeURIComponent(item.updated_at || "")}`;
+        const safeTitle = escapeHtml(item.title || relPath);
+        const safeCat = escapeHtml((item.category || normCategory(item.category)).toUpperCase());
         const safeTime = escapeHtml(formatSentTime(item.updated_at));
         const safeRawUtc = escapeHtml(item.updated_at || "");
+        const sourceLink = item.source_url && /^https?:\/\//i.test(item.source_url)
+          ? `<a href="${escapeHtml(item.source_url)}" target="_blank" rel="noopener">Source</a>`
+          : "";
 
         html.push(`
           <article class="message">
@@ -647,9 +624,15 @@
                   data-full="${imgSrc}"
                   data-title="${safeTitle}"
                   data-time="${safeTime}"
+                  onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
                 />
+                <div class="img-fallback" style="display:none;">
+                  <span>Image unavailable: ${escapeHtml(relPath)}</span>
+                  <button type="button" onclick="const img=this.parentElement.previousElementSibling;this.parentElement.style.display='none';img.style.display='block';img.src='./${escapeHtml(relPath)}?retry='+Date.now();">Retry</button>
+                  <a href="./${escapeHtml(relPath)}" target="_blank" rel="noopener">Open file</a>
+                </div>
               </div>
-              <div class="sent-footer">${safeTime}</div>
+              <div class="sent-footer">${safeTime}${sourceLink}</div>
             </div>
           </article>
         `);
@@ -667,10 +650,12 @@
         const res = await fetch(`./latest_updates.json?t=${Date.now()}`, { cache: "no-store" });
         if (!res.ok) throw new Error(res.status);
         const data = await res.json();
-        const items = Array.isArray(data) ? data : (data.items || []);
-        const fingerprint = `${items.length}|${data.updated_at || ""}|${items[0]?.image || ""}`;
+        const rawItems = Array.isArray(data) ? data : (data.items || []);
+        // Only keep items that actually have a saved image path so empty placeholders never render as broken icons
+        const items = rawItems.filter((i) => i && cleanRelPath(i.image).length > 0);
+        const fingerprint = `${items.length}|${data.generated_at || data.updated_at || ""}|${items[0]?.image || ""}`;
 
-        statusEl.textContent = `${items.length} posts • Live`;
+        statusEl.textContent = `${items.length} images • Live`;
 
         if (fingerprint !== lastFingerprint) {
           lastFingerprint = fingerprint;
@@ -683,7 +668,6 @@
       }
     }
 
-    // Channel switching
     document.querySelectorAll(".channel-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         document.querySelectorAll(".channel-btn").forEach((b) => b.classList.remove("active"));
@@ -695,32 +679,27 @@
       });
     });
 
-    // Search filter
     document.getElementById("searchInput").addEventListener("input", (e) => {
       searchQuery = e.target.value.trim().toLowerCase();
       render(false);
     });
 
-    // Sort order toggle
     orderToggle.addEventListener("click", () => {
       discordOrder = !discordOrder;
       orderToggle.textContent = discordOrder ? "Oldest → Newest" : "Newest → Oldest";
       render(true);
     });
 
-    // Mobile sidebar toggle
     document.getElementById("menuToggle").addEventListener("click", () => {
       sidebarEl.classList.toggle("open");
     });
 
-    // Jump to latest button visibility
     messagesEl.addEventListener("scroll", () => {
       const showJump = discordOrder ? !isNearBottom() : messagesEl.scrollTop > 300;
       jumpBtn.style.display = showJump ? "block" : "none";
     });
     jumpBtn.addEventListener("click", scrollToLatest);
 
-    // Lightbox click-to-zoom
     messagesEl.addEventListener("click", (e) => {
       const img = e.target.closest(".attachment img");
       if (!img) return;
