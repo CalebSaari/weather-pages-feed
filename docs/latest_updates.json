@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:17:48Z",
+  "updated_at": "2026-12-23T23:17:50Z",
   "items": [
+    {
+      "title": "CPC Caribbean & CA GEFS - Week 1 Max Temp",
+      "category": "map",
+      "image": "images/20261223_231750_cpc-caribbean-ca-gefs-week-1-max-temp_ddf81b1b.jpg",
+      "md5": "ddf81b1bd405d70ba5e85055cc02348d",
+      "updated_at": "2026-12-23T23:17:50Z"
+    },
     {
       "title": "CPC Caribbean & Central America - Hispaniola Weekly Hazards (DOS)",
       "category": "map",
