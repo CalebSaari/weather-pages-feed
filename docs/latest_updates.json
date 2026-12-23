@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:39:18Z",
+  "updated_at": "2026-12-23T22:39:21Z",
   "items": [
+    {
+      "title": "CPC CFSv2 Seasonal rNino3.4 (E3)",
+      "category": "map",
+      "image": "images/20261223_223921_cpc-cfsv2-seasonal-rnino3-4-e3_5480412d.jpg",
+      "md5": "5480412d38f160272fdc4ccd31d1faa0",
+      "updated_at": "2026-12-23T22:39:21Z"
+    },
     {
       "title": "CPC CFSv2 Seasonal rNino3.4 (E2)",
       "category": "map",
