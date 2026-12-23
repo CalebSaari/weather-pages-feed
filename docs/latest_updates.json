@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:17:30Z",
+  "updated_at": "2026-12-23T23:17:32Z",
   "items": [
+    {
+      "title": "CPC South America GTS - Daily Max Temp",
+      "category": "map",
+      "image": "images/20261223_231732_cpc-south-america-gts-daily-max-temp_967b35a2.jpg",
+      "md5": "967b35a2893d0a72e8036d3528b4cbdf",
+      "updated_at": "2026-12-23T23:17:32Z"
+    },
     {
       "title": "CPC South America GTS - Daily Precip %Normal",
       "category": "map",
