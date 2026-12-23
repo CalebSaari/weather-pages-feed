@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:16:39Z",
+  "updated_at": "2026-12-23T23:16:42Z",
   "items": [
+    {
+      "title": "CPC South America GFS - Week 1 Max Temp Anom",
+      "category": "map",
+      "image": "images/20261223_231642_cpc-south-america-gfs-week-1-max-temp-anom_bb452d88.jpg",
+      "md5": "bb452d88ef27655522c5c2a29c1d1fa3",
+      "updated_at": "2026-12-23T23:16:42Z"
+    },
     {
       "title": "CPC South America GFS - Week 1 Max Temp",
       "category": "map",
