@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:11:46Z",
+  "updated_at": "2026-12-23T23:11:49Z",
   "items": [
+    {
+      "title": "JMA Aeolian Dust (Kosa) Forecast Map",
+      "category": "map",
+      "image": "images/20261223_231149_jma-aeolian-dust-kosa-forecast-map_946873a0.jpg",
+      "md5": "946873a0df3c0ac7d7b4266acd3a9547",
+      "updated_at": "2026-12-23T23:11:49Z"
+    },
     {
       "title": "JMA UV Index Forecast Map",
       "category": "map",
