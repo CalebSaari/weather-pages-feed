@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:42:52Z",
+  "updated_at": "2026-12-23T21:42:55Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Composite Indices) - Cond. Prob. Sigtor (Eqn 1)",
+      "category": "map",
+      "image": "images/20261223_214255_spc-mesoanalysis-0h-composite-indices-cond-prob-sigtor-eqn-1_10b7922c.jpg",
+      "md5": "10b7922c696f96d2a6bfb26bbf9b90b4",
+      "updated_at": "2026-12-23T21:42:55Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Composite Indices) - Sgfnt Tornado (0-500m SRH)",
       "category": "map",
