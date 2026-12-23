@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:47:05Z",
+  "updated_at": "2026-12-23T22:47:08Z",
   "items": [
+    {
+      "title": "C3S Seasonal - NCEP SST 1-month",
+      "category": "map",
+      "image": "images/20261223_224708_c3s-seasonal-ncep-sst-1-month_cbc78980.jpg",
+      "md5": "cbc7898055447ed44bbd69a2dfa6b732",
+      "updated_at": "2026-12-23T22:47:08Z"
+    },
     {
       "title": "C3S Seasonal - NCEP MSLP 3-month",
       "category": "map",
