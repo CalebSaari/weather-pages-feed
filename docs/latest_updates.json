@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:35:39Z",
+  "updated_at": "2026-12-23T21:35:41Z",
   "items": [
+    {
+      "title": "WPC ERO Discussion",
+      "category": "discussion",
+      "image": "images/20261223_213541_wpc-ero-discussion_cc313fbf.jpg",
+      "md5": "cc313fbfd556c0ff4461279861dad5ef",
+      "updated_at": "2026-12-23T21:35:41Z"
+    },
     {
       "title": "Hawaii Extended Forecast Discussion",
       "category": "discussion",
