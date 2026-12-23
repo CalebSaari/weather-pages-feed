@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:08:00Z",
+  "updated_at": "2026-12-23T22:08:03Z",
   "items": [
+    {
+      "title": "OSPO Coral Bleaching HotSpots Charts",
+      "category": "map",
+      "image": "images/20261223_220803_ospo-coral-bleaching-hotspots-charts_1acdf9af.jpg",
+      "md5": "1acdf9af4a57e9f1961eb724edfb2ad4",
+      "updated_at": "2026-12-23T22:08:03Z"
+    },
     {
       "title": "OSPO Coral Bleaching 5km Portal",
       "category": "map",
