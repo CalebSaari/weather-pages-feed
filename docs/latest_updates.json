@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:55:56Z",
+  "updated_at": "2026-12-23T22:55:59Z",
   "items": [
+    {
+      "title": "JMA Earthquake Information (Seismic Intensity Map)",
+      "category": "map",
+      "image": "images/20261223_225559_jma-earthquake-information-seismic-intensity-map_7f27d1d0.jpg",
+      "md5": "7f27d1d0d4bafc6e175158943852a64a",
+      "updated_at": "2026-12-23T22:55:59Z"
+    },
     {
       "title": "JMA Tsunami Warnings / Advisories Map",
       "category": "map",
