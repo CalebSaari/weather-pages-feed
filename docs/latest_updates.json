@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:01:42Z",
+  "updated_at": "2026-12-23T22:01:44Z",
   "items": [
+    {
+      "title": "National Wind Probability Forecast",
+      "category": "map",
+      "image": "images/20261223_220144_national-wind-probability-forecast_f91bee4c.jpg",
+      "md5": "f91bee4c4a2f7eea42707d02cdb9d489",
+      "updated_at": "2026-12-23T22:01:44Z"
+    },
     {
       "title": "National 24-Hour Dry Lightning Probability Forecast",
       "category": "map",
