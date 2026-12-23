@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:48:33Z",
+  "updated_at": "2026-12-23T22:48:36Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal Precip - Global (Anomalies)",
+      "category": "map",
+      "image": "images/20261223_224836_cpc-nmme-seasonal-precip-global-anomalies_712c428c.jpg",
+      "md5": "712c428cf320c678b14d0ad6304c5ff1",
+      "updated_at": "2026-12-23T22:48:36Z"
+    },
     {
       "title": "CPC NMME Seasonal SST - Atlantic&Indian (SkillMaps)",
       "category": "map",
