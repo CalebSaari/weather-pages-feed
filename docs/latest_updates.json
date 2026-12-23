@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:58:21Z",
+  "updated_at": "2026-12-23T21:58:23Z",
   "items": [
+    {
+      "title": "GLERL Historical Ice Cover Animation (1973-Present)",
+      "category": "map",
+      "image": "images/20261223_215823_glerl-historical-ice-cover-animation-1973-present_8830d336.gif",
+      "md5": "8830d33650b0e9e8695c7d0befd35198",
+      "updated_at": "2026-12-23T21:58:23Z"
+    },
     {
       "title": "GLERL Annual Maximum Ice Cover Plot - Lake America (Ontario)",
       "category": "graph",
