@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:33:42Z",
+  "updated_at": "2026-12-23T22:33:45Z",
   "items": [
+    {
+      "title": "CPC ENSO - Weekly SST Anomalies",
+      "category": "map",
+      "image": "images/20261223_223345_cpc-enso-weekly-sst-anomalies_7825361c.jpg",
+      "md5": "7825361c6970401bf4bcfe9ba2bf5647",
+      "updated_at": "2026-12-23T22:33:45Z"
+    },
     {
       "title": "CPC ENSO - 850-hPa Zonal Wind Time-Longitude (Anomalous)",
       "category": "map",
