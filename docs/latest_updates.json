@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:43:57Z",
+  "updated_at": "2026-12-23T22:44:01Z",
   "items": [
+    {
+      "title": "C3S Seasonal - ECCC SST 3-month",
+      "category": "map",
+      "image": "images/20261223_224401_c3s-seasonal-eccc-sst-3-month_102a5d26.jpg",
+      "md5": "102a5d26dd8e42b82898c301346cc512",
+      "updated_at": "2026-12-23T22:44:01Z"
+    },
     {
       "title": "C3S Seasonal - ECCC SST 1-month",
       "category": "map",
