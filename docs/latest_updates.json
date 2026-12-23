@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:43:29Z",
+  "updated_at": "2026-12-23T22:43:32Z",
   "items": [
+    {
+      "title": "C3S Seasonal - DWD T2m 1-month",
+      "category": "map",
+      "image": "images/20261223_224332_c3s-seasonal-dwd-t2m-1-month_e939c667.jpg",
+      "md5": "e939c667cbbfd009d5d6179f429a23c5",
+      "updated_at": "2026-12-23T22:43:32Z"
+    },
     {
       "title": "C3S Seasonal - DWD SST indices",
       "category": "map",
