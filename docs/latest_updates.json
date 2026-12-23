@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:16:36Z",
+  "updated_at": "2026-12-23T23:16:39Z",
   "items": [
+    {
+      "title": "CPC South America GFS - Week 1 Max Temp",
+      "category": "map",
+      "image": "images/20261223_231639_cpc-south-america-gfs-week-1-max-temp_413169fa.jpg",
+      "md5": "413169fa814be9fadfbd836455475442",
+      "updated_at": "2026-12-23T23:16:39Z"
+    },
     {
       "title": "SWFDP Ensemble Forecasts Stations - Cambodia (Takeo)",
       "category": "map",
