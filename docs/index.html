@@ -518,10 +518,20 @@
         .replace(/"/g, "&quot;");
     }
 
-    function formatDiscordTime(iso) {
-      if (!iso) return "";
-      const d = new Date(iso);
-      if (Number.isNaN(d.getTime())) return iso;
+    function parseTimestamp(raw) {
+      if (!raw) return 0;
+      const str = String(raw).trim();
+      // Handle "YYYY-MM-DD HH:MM UTC" or "YYYY-MM-DD HH:MM:SS UTC"
+      const utcMatch = str.match(/^(\d{4}-\d{2}-\d{2})\s+(\d{2}:\d{2}(?::\d{2})?)\s*UTC$/i);
+      const normalized = utcMatch ? `${utcMatch[1]}T${utcMatch[2]}Z` : str;
+      const ms = Date.parse(normalized);
+      return Number.isNaN(ms) ? 0 : ms;
+    }
+
+    function formatDiscordTime(raw) {
+      const ms = parseTimestamp(raw);
+      if (!ms) return raw || "";
+      const d = new Date(ms);
       const now = new Date();
       const sameDay = d.toDateString() === now.toDateString();
       const yesterday = new Date(now);
@@ -533,11 +543,10 @@
       return `${d.toLocaleDateString()} ${timeStr}`;
     }
 
-    function formatDateDivider(iso) {
-      if (!iso) return "";
-      const d = new Date(iso);
-      if (Number.isNaN(d.getTime())) return "";
-      return d.toLocaleDateString([], { year: "numeric", month: "long", day: "numeric" });
+    function formatDateDivider(raw) {
+      const ms = parseTimestamp(raw);
+      if (!ms) return "";
+      return new Date(ms).toLocaleDateString([], { year: "numeric", month: "long", day: "numeric" });
     }
 
     function isNearBottom() {
@@ -572,10 +581,12 @@
         return true;
       });
 
-      // latest_updates.json stores newest first; reverse for Discord bottom-up order
-      if (discordOrder) {
-        list = [...list].reverse();
-      }
+      // Sort strictly by parsed timestamp so older and newer posts are always in exact order
+      list = [...list].sort((a, b) => {
+        const diff = parseTimestamp(a.updated_at) - parseTimestamp(b.updated_at);
+        if (diff !== 0) return discordOrder ? diff : -diff;
+        return (a.title || "").localeCompare(b.title || "");
+      });
 
       if (!list.length) {
         messagesEl.innerHTML = `<div class="empty-state">No messages in #${channelNames[currentFilter]} yet.</div>`;
