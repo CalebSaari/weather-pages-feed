@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:57:11Z",
+  "updated_at": "2026-12-23T23:57:13Z",
   "items": [
+    {
+      "title": "Alaska Trimmed Maximum Temperature Forecast",
+      "category": "map",
+      "image": "images/20261223_235713_alaska-trimmed-maximum-temperature-forecast_2f3e5fe8.jpg",
+      "md5": "2f3e5fe84034a53e657f37adff7e57cc",
+      "updated_at": "2026-12-23T23:57:13Z"
+    },
     {
       "title": "National 24-Hour Dry Lightning Probability Forecast",
       "category": "map",
