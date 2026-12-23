@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:45:37Z",
+  "updated_at": "2026-12-23T22:45:41Z",
   "items": [
+    {
+      "title": "C3S Seasonal - JMA sea ice concentration 1-month",
+      "category": "graph",
+      "image": "images/20261223_224541_c3s-seasonal-jma-sea-ice-concentration-1-month_a1ca35a5.jpg",
+      "md5": "a1ca35a5a1e7267fc63fac6513577624",
+      "updated_at": "2026-12-23T22:45:41Z"
+    },
     {
       "title": "C3S Seasonal - JMA precipitation 3-month",
       "category": "map",
