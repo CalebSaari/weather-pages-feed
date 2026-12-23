@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:38:26Z",
+  "updated_at": "2026-12-23T22:38:29Z",
   "items": [
+    {
+      "title": "CPC CFSv2 Monthly Nino3.4 (E1)",
+      "category": "map",
+      "image": "images/20261223_223829_cpc-cfsv2-monthly-nino3-4-e1_2107211a.jpg",
+      "md5": "2107211aaaa6f64d4adaddc5cab5731f",
+      "updated_at": "2026-12-23T22:38:29Z"
+    },
     {
       "title": "PSL ENSO - Multivariate ENSO Index (MEI.v2 Time Series)",
       "category": "graph",
