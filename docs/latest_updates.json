@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:13:18Z",
+  "updated_at": "2026-12-23T23:13:21Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Simulated Water Vapour Imagery",
+      "category": "map",
+      "image": "images/20261223_231321_ecmwf-charts-simulated-water-vapour-imagery_a8de1da0.jpg",
+      "md5": "a8de1da061a0eff798fd0a96f74faac2",
+      "updated_at": "2026-12-23T23:13:21Z"
+    },
     {
       "title": "ECMWF Charts - Convective Indices (MUCAPE / K-Index / Totalx)",
       "category": "map",
