@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:46:21Z",
+  "updated_at": "2026-12-23T22:46:24Z",
   "items": [
+    {
+      "title": "C3S Seasonal - Meteo-France 10m wind speed 1-month",
+      "category": "map",
+      "image": "images/20261223_224624_c3s-seasonal-meteo-france-10m-wind-speed-1-month_39a40375.jpg",
+      "md5": "39a40375e328ea4262f605c883da4d1c",
+      "updated_at": "2026-12-23T22:46:24Z"
+    },
     {
       "title": "C3S Seasonal - Met Office sea ice concentration 1-month",
       "category": "graph",
