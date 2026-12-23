@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:14:07Z",
+  "updated_at": "2026-12-23T22:14:10Z",
   "items": [
+    {
+      "title": "CPC Stratospheric Intrusion GFS 0h - Tropopause Height (NA)",
+      "category": "map",
+      "image": "images/20261223_221410_cpc-stratospheric-intrusion-gfs-0h-tropopause-height-na_71a6d8c0.jpg",
+      "md5": "71a6d8c04404a51596656665d39b692c",
+      "updated_at": "2026-12-23T22:14:10Z"
+    },
     {
       "title": "CPC Stratospheric Intrusion GFS 0h - PV on 320K (NA)",
       "category": "map",
