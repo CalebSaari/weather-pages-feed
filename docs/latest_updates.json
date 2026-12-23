@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:13:13Z",
+  "updated_at": "2026-12-23T23:13:16Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Visibility",
+      "category": "map",
+      "image": "images/20261223_231316_ecmwf-charts-visibility_f10f9ff9.jpg",
+      "md5": "f10f9ff929981272a37ef37106b093e0",
+      "updated_at": "2026-12-23T23:13:16Z"
+    },
     {
       "title": "ECMWF Charts - Total Cloud Cover",
       "category": "map",
