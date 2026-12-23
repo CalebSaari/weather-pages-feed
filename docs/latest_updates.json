@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:02:39Z",
+  "updated_at": "2026-12-23T22:02:42Z",
   "items": [
+    {
+      "title": "C3S multi-system MSLP 1-month",
+      "category": "map",
+      "image": "images/20261223_220242_c3s-multi-system-mslp-1-month_4778018b.jpg",
+      "md5": "4778018b3cd8f57743433183bac0a879",
+      "updated_at": "2026-12-23T22:02:42Z"
+    },
     {
       "title": "C3S multi-system 10m wind speed 3-month",
       "category": "map",
