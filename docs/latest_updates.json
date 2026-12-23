@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:15:06Z",
+  "updated_at": "2026-12-23T22:15:09Z",
   "items": [
+    {
+      "title": "CPC CFSR Isentropic Analysis - 450K PV (NH)",
+      "category": "map",
+      "image": "images/20261223_221509_cpc-cfsr-isentropic-analysis-450k-pv-nh_67c517b8.jpg",
+      "md5": "67c517b882df415b62f6c222f8d5e70a",
+      "updated_at": "2026-12-23T22:15:09Z"
+    },
     {
       "title": "CPC SBUV/2 Total Ozone - Southern Hemisphere (SH)",
       "category": "map",
