@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:43:18Z",
+  "updated_at": "2026-12-23T22:43:21Z",
   "items": [
+    {
+      "title": "C3S Seasonal - DWD MSLP 1-month",
+      "category": "map",
+      "image": "images/20261223_224321_c3s-seasonal-dwd-mslp-1-month_466ff7c8.jpg",
+      "md5": "466ff7c8ce194e33455fb839b0684b74",
+      "updated_at": "2026-12-23T22:43:21Z"
+    },
     {
       "title": "C3S Seasonal - CMCC sea ice concentration 1-month",
       "category": "graph",
