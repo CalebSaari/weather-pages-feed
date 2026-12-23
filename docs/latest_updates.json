@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:46:49Z",
+  "updated_at": "2026-12-23T21:46:52Z",
   "items": [
+    {
+      "title": "SWFDP Typhoon EPS - Typhoon Track",
+      "category": "map",
+      "image": "images/20261223_214652_swfdp-typhoon-eps-typhoon-track_efb38101.jpg",
+      "md5": "efb38101e05fb6ed7c859b62de232f77",
+      "updated_at": "2026-12-23T21:46:52Z"
+    },
     {
       "title": "NMC CMA Numerical Models - Typhoon Path",
       "category": "map",
