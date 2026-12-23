@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:14:14Z",
+  "updated_at": "2026-12-23T22:14:17Z",
   "items": [
+    {
+      "title": "CPC Stratospheric Intrusion GFS 0h - O3MR 100 hPa (NA)",
+      "category": "map",
+      "image": "images/20261223_221417_cpc-stratospheric-intrusion-gfs-0h-o3mr-100-hpa-na_c4d0b68c.jpg",
+      "md5": "c4d0b68c5d88e9aeb3b6da855fc4f849",
+      "updated_at": "2026-12-23T22:14:17Z"
+    },
     {
       "title": "CPC Stratospheric Intrusion GFS 0h - Total Ozone (NA)",
       "category": "map",
