@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-23T22:50:54Z",
+  "updated_at": "2026-12-23T22:50:56Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal 2m Temp - Maritime-CONT (Anomalies)",
+      "category": "map",
+      "image": "images/20261223_225056_cpc-nmme-seasonal-2m-temp-maritime-cont-anomalies_2bd92f59.jpg",
+      "md5": "2bd92f59dc5e47514b7d4b85f19e3286",
+      "updated_at": "2026-12-23T22:50:56Z"
+    },
     {
       "title": "CPC NMME Seasonal 2m Temp - CAM&Caribbean (SkillMaps)",
       "category": "map",
