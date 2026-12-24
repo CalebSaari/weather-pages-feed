@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:13:37Z",
+  "updated_at": "2026-12-24T12:13:39Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Multi-Parameter) - Most-Unstable LI / 850 & 500mb Winds",
+      "category": "map",
+      "image": "images/20261224_121339_spc-mesoanalysis-0h-multi-parameter-most-unstable-li-850-500_745e75e9.jpg",
+      "md5": "745e75e9bc52586ee65e8f82f9a0b895",
+      "updated_at": "2026-12-24T12:13:39Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Multi-Parameter) - Most-Unstable CAPE / Effective Bulk Shear",
       "category": "map",
