@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:59:08Z",
+  "updated_at": "2026-12-24T12:59:11Z",
   "items": [
+    {
+      "title": "CPC CFSv2 Monthly Nino3.4 (E1)",
+      "category": "map",
+      "image": "images/20261224_125911_cpc-cfsv2-monthly-nino3-4-e1_1f3baffa.jpg",
+      "md5": "1f3baffa79e4305553e70734d8c2c29b",
+      "updated_at": "2026-12-24T12:59:11Z"
+    },
     {
       "title": "PSL ENSO - Current US Region Marine Heatwaves (detrended)",
       "category": "graph",
