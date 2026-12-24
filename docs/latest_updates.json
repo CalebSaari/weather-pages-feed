@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T00:08:50Z",
+  "updated_at": "2026-12-24T00:08:52Z",
   "items": [
+    {
+      "title": "JMA Weather Warnings / Advisories Map",
+      "category": "map",
+      "image": "images/20261224_000852_jma-weather-warnings-advisories-map_e12646d7.jpg",
+      "md5": "e12646d72133e4c2f8e33ba70b3c7cde",
+      "updated_at": "2026-12-24T00:08:52Z"
+    },
     {
       "title": "Japan Observed 24-Hour Rainfall Map",
       "category": "map",
