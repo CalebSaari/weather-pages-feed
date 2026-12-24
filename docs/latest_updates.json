@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T04:34:17Z",
+  "updated_at": "2026-12-24T04:34:19Z",
   "items": [
+    {
+      "title": "WPC Surface 90fwbg",
+      "category": "map",
+      "image": "images/20261224_043419_wpc-surface-90fwbg_1fa14ef4.jpg",
+      "md5": "1fa14ef4d69873786ca09fd9b87b7768",
+      "updated_at": "2026-12-24T04:34:19Z"
+    },
     {
       "title": "WPC Short Range Forecast (94fndfd)",
       "category": "map",
