@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:01:39Z",
+  "updated_at": "2026-12-24T13:01:42Z",
   "items": [
+    {
+      "title": "C3S Seasonal - ECCC SST 1-month",
+      "category": "map",
+      "image": "images/20261224_130142_c3s-seasonal-eccc-sst-1-month_7901fbaf.jpg",
+      "md5": "7901fbaf0a88f171db22b5ef44b2e98f",
+      "updated_at": "2026-12-24T13:01:42Z"
+    },
     {
       "title": "C3S Seasonal - ECCC 10m wind speed 3-month",
       "category": "map",
