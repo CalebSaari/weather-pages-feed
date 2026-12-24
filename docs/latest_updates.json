@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:27:30Z",
+  "updated_at": "2026-12-24T13:27:33Z",
   "items": [
+    {
+      "title": "CPC Caribbean & CA GEFS - Week 1 Precip",
+      "category": "map",
+      "image": "images/20261224_132733_cpc-caribbean-ca-gefs-week-1-precip_61380e3a.jpg",
+      "md5": "61380e3ab578c69e5152d3fa9c57a5cb",
+      "updated_at": "2026-12-24T13:27:33Z"
+    },
     {
       "title": "CPC Caribbean & CA GEFS - Week 1 Min Temp Anom",
       "category": "map",
