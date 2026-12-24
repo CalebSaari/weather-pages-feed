@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T04:47:15Z",
+  "updated_at": "2026-12-24T04:47:17Z",
   "items": [
+    {
+      "title": "Europe Observed 24-Hour Snowfall Map",
+      "category": "map",
+      "image": "images/20261224_044717_europe-observed-24-hour-snowfall-map_9f099cbb.jpg",
+      "md5": "9f099cbbff000d62f80910c39842e022",
+      "updated_at": "2026-12-24T04:47:17Z"
+    },
     {
       "title": "Europe Observed 24-Hour Rainfall Map",
       "category": "map",
