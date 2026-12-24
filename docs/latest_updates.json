@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T19:45:12Z",
+  "updated_at": "2026-12-24T19:45:15Z",
   "items": [
+    {
+      "title": "National 24-Hour Fire Weather Probability Forecast",
+      "category": "map",
+      "image": "images/20261224_194515_national-24-hour-fire-weather-probability-forecast_139a734f.jpg",
+      "md5": "139a734f84dfc61e52d30317393a2818",
+      "updated_at": "2026-12-24T19:45:15Z"
+    },
     {
       "title": "SPC Day 1 Fire Weather Outlook",
       "category": "map",
