@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:01:09Z",
+  "updated_at": "2026-12-24T13:01:12Z",
   "items": [
+    {
+      "title": "C3S Seasonal - CMCC SST indices",
+      "category": "map",
+      "image": "images/20261224_130112_c3s-seasonal-cmcc-sst-indices_654aea03.jpg",
+      "md5": "654aea03134382d4e96d583ecfcfb604",
+      "updated_at": "2026-12-24T13:01:12Z"
+    },
     {
       "title": "C3S Seasonal - CMCC MSLP 1-month",
       "category": "map",
