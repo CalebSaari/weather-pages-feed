@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:24:02Z",
+  "updated_at": "2026-12-24T13:24:05Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Thermal Comfort Parameters (UTCI)",
+      "category": "map",
+      "image": "images/20261224_132405_ecmwf-charts-thermal-comfort-parameters-utci_dbe4642e.jpg",
+      "md5": "dbe4642e41477ffd6f8adb9c363e7ddc",
+      "updated_at": "2026-12-24T13:24:05Z"
+    },
     {
       "title": "ECMWF Charts - Wind and Geopotential Heights",
       "category": "map",
