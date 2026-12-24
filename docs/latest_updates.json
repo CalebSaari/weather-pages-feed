@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:23:59Z",
+  "updated_at": "2026-12-24T13:24:02Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Wind and Geopotential Heights",
+      "category": "map",
+      "image": "images/20261224_132402_ecmwf-charts-wind-and-geopotential-heights_9e35f1e3.jpg",
+      "md5": "9e35f1e3ad507414c1e20dd6067523dc",
+      "updated_at": "2026-12-24T13:24:02Z"
+    },
     {
       "title": "ECMWF Charts - Temperature and Geopotential Height",
       "category": "map",
