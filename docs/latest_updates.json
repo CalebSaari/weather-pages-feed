@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T04:21:04Z",
+  "updated_at": "2026-12-24T04:21:06Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Thermodynamics) - 6-Hour Mid-Level LR Change",
+      "category": "map",
+      "image": "images/20261224_042106_spc-mesoanalysis-0h-thermodynamics-6-hour-mid-level-lr-chang_ce2c4104.jpg",
+      "md5": "ce2c4104bbc1c97d436532637d205d89",
+      "updated_at": "2026-12-24T04:21:06Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Thermodynamics) - 3-Hour Low-Level LR Change",
       "category": "map",
