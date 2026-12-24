@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T04:34:36Z",
+  "updated_at": "2026-12-24T04:34:38Z",
   "items": [
+    {
+      "title": "National 34-Knot Cumulative Wind Speed Probability Forecast",
+      "category": "map",
+      "image": "images/20261224_043438_national-34-knot-cumulative-wind-speed-probability-forecast_0a4f0645.jpg",
+      "md5": "0a4f064549c823244620128504e30bf8",
+      "updated_at": "2026-12-24T04:34:38Z"
+    },
     {
       "title": "National Wet Bulb Globe Temperature Forecast",
       "category": "map",
