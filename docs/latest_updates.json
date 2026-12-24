@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:29:09Z",
+  "updated_at": "2026-12-24T12:29:11Z",
   "items": [
+    {
+      "title": "GLERL Short-Term Ice Forecast (GLCFS) - Lake Superior - Ice Velocity",
+      "category": "map",
+      "image": "images/20261224_122911_glerl-short-term-ice-forecast-glcfs-lake-superior-ice-veloci_848eae74.jpg",
+      "md5": "848eae7440290574e8ec2f2bc9feb44c",
+      "updated_at": "2026-12-24T12:29:11Z"
+    },
     {
       "title": "GLERL CoastWatch Ice Concentration (2026 vs Past Years) - Great Lakes",
       "category": "discussion",
