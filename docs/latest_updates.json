@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:01:42Z",
+  "updated_at": "2026-12-24T13:01:45Z",
   "items": [
+    {
+      "title": "C3S Seasonal - ECCC SST indices",
+      "category": "map",
+      "image": "images/20261224_130145_c3s-seasonal-eccc-sst-indices_9122612e.jpg",
+      "md5": "9122612e9c2075c0c67c0f5b0d702674",
+      "updated_at": "2026-12-24T13:01:45Z"
+    },
     {
       "title": "C3S Seasonal - ECCC SST 1-month",
       "category": "map",
