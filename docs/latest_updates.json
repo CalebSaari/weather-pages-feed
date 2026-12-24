@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:26:30Z",
+  "updated_at": "2026-12-24T12:26:33Z",
   "items": [
+    {
+      "title": "NOHRSC 24-Hr Non-Snow Precip - Today (Dec 24)",
+      "category": "map",
+      "image": "images/20261224_122633_nohrsc-24-hr-non-snow-precip-today-dec-24_63141e85.jpg",
+      "md5": "63141e85652a0739c25edf8aca6925a7",
+      "updated_at": "2026-12-24T12:26:33Z"
+    },
     {
       "title": "NOHRSC 24-Hr Surface Sublimation - Today (Dec 24)",
       "category": "map",
