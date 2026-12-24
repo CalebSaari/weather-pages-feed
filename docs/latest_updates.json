@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:08:44Z",
+  "updated_at": "2026-12-24T12:08:47Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Observations) - Visible Satellite",
+      "category": "map",
+      "image": "images/20261224_120847_spc-mesoanalysis-0h-observations-visible-satellite_25fd574a.jpg",
+      "md5": "25fd574a907dceb3c9d36126dc76bd43",
+      "updated_at": "2026-12-24T12:08:47Z"
+    },
     {
       "title": "SPC Preliminary Storm Report Trend Graph",
       "category": "graph",
