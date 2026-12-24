@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:23:56Z",
+  "updated_at": "2026-12-24T13:23:59Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Temperature and Geopotential Height",
+      "category": "map",
+      "image": "images/20261224_132359_ecmwf-charts-temperature-and-geopotential-height_8627480b.jpg",
+      "md5": "8627480bd00a3f98e0842b6f66de55da",
+      "updated_at": "2026-12-24T13:23:59Z"
+    },
     {
       "title": "ECMWF Charts - Simulated Water Vapour Imagery",
       "category": "map",
