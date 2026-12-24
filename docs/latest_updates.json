@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T04:48:07Z",
+  "updated_at": "2026-12-24T04:48:09Z",
   "items": [
+    {
+      "title": "JMA AMeDAS Map - Sunshine Duration (1-Hour)",
+      "category": "map",
+      "image": "images/20261224_044809_jma-amedas-map-sunshine-duration-1-hour_f6f3cce5.jpg",
+      "md5": "f6f3cce5260cbebdc825ec4fdbd04fd8",
+      "updated_at": "2026-12-24T04:48:09Z"
+    },
     {
       "title": "JMA AMeDAS Map - Wind Speed & Direction",
       "category": "map",
