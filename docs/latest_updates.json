@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:11:17Z",
+  "updated_at": "2026-12-24T12:11:20Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Thermodynamics) - 3-Hour Surface-Based CAPE Change",
+      "category": "map",
+      "image": "images/20261224_121120_spc-mesoanalysis-0h-thermodynamics-3-hour-surface-based-cape_03c3d07e.jpg",
+      "md5": "03c3d07e276549625e692c2be4dd93e3",
+      "updated_at": "2026-12-24T12:11:20Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Thermodynamics) - LCL-LFC Mean RH",
       "category": "map",
