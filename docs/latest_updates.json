@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T04:26:47Z",
+  "updated_at": "2026-12-24T04:26:50Z",
   "items": [
+    {
+      "title": "Lower 48 (CONUS) Observed Rainfall (NOAA MRMS QPE)",
+      "category": "map",
+      "image": "images/20261224_042650_lower-48-conus-observed-rainfall-noaa-mrms-qpe_806bec96.jpg",
+      "md5": "806bec9603721f48428812188b7ab886",
+      "updated_at": "2026-12-24T04:26:50Z"
+    },
     {
       "title": "Alaska Observed Rainfall (NOAA MRMS QPE)",
       "category": "map",
