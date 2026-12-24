@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T19:55:46Z",
+  "updated_at": "2026-12-24T19:55:49Z",
   "items": [
+    {
+      "title": "Australia Observed 24-Hour Snowfall Map",
+      "category": "map",
+      "image": "images/20261224_195549_australia-observed-24-hour-snowfall-map_3f9df92d.jpg",
+      "md5": "3f9df92df827cf2c92842f6fc12d0192",
+      "updated_at": "2026-12-24T19:55:49Z"
+    },
     {
       "title": "Australia Observed 24-Hour Rainfall Map",
       "category": "map",
