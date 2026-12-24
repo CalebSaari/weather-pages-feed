@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T00:05:19Z",
+  "updated_at": "2026-12-24T00:05:22Z",
   "items": [
+    {
+      "title": "VolcanoTracker - Mount Etna (Italy)",
+      "category": "map",
+      "image": "images/20261224_000522_volcanotracker-mount-etna-italy_ea5b969b.jpg",
+      "md5": "ea5b969b3e20f06967f978d1d8283583",
+      "updated_at": "2026-12-24T00:05:22Z"
+    },
     {
       "title": "JMA Ash Fall Forecast Map",
       "category": "map",
