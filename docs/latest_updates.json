@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:29:17Z",
+  "updated_at": "2026-12-24T12:29:19Z",
   "items": [
+    {
+      "title": "GLERL Short-Term Ice Forecast (GLCFS) - Lake Superior - GLSEA",
+      "category": "map",
+      "image": "images/20261224_122919_glerl-short-term-ice-forecast-glcfs-lake-superior-glsea_9ed7306b.jpg",
+      "md5": "9ed7306bd38954ef53b56588d299fb22",
+      "updated_at": "2026-12-24T12:29:19Z"
+    },
     {
       "title": "GLERL Short-Term Ice Forecast (GLCFS) - Lake Superior - Ice Thickness (2)",
       "category": "map",
