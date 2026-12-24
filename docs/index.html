@@ -495,6 +495,19 @@
       return categoryAliases[String(c || "").toLowerCase().trim()] || "map";
     }
 
+    function isHiddenItem(item) {
+      const id = String(item.id || "").toLowerCase();
+      const title = String(item.title || item.name || "").toLowerCase();
+      const img = String(item.image || "").toLowerCase();
+      const src = String(item.source_url || "").toLowerCase();
+      return (
+        id === "weather-history-minnesota" ||
+        title.includes("weather history (minnesota)") ||
+        img.includes("weather-history-minnesota") ||
+        src.includes("/mpx/wxhistory")
+      );
+    }
+
     function escapeHtml(str) {
       return String(str || "")
         .replace(/&/g, "&amp;")
@@ -676,7 +689,7 @@
         if (!res.ok) throw new Error(res.status);
         const data = await res.json();
         const rawItems = Array.isArray(data) ? data : (data.items || []);
-        const items = rawItems.filter((i) => i && cleanRelPath(i.image).length > 0);
+        const items = rawItems.filter((i) => i && cleanRelPath(i.image).length > 0 && !isHiddenItem(i));
         const fingerprint = `${items.length}|${data.generated_at || data.updated_at || ""}|${items[0]?.image || ""}`;
 
         statusEl.textContent = `${items.length} images • Live`;
