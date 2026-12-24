@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T00:05:35Z",
+  "updated_at": "2026-12-24T00:08:24Z",
   "items": [
+    {
+      "title": "Compiled Global Weather Maps Hub (All Regions)",
+      "category": "map",
+      "image": "images/20261224_000824_compiled-global-weather-maps-hub-all-regions_e9b4bfd9.jpg",
+      "md5": "e9b4bfd9368045f4d0c6fdbfb9eaa05b",
+      "updated_at": "2026-12-24T00:08:24Z"
+    },
     {
       "title": "WMO Severe Weather Information Centre 3.0 - Global Warnings & TC Map",
       "category": "map",
