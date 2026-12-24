@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:28:18Z",
+  "updated_at": "2026-12-24T12:28:20Z",
   "items": [
+    {
+      "title": "National 24-Hour Snow Amount Exceedance (10%) Forecast",
+      "category": "map",
+      "image": "images/20261224_122820_national-24-hour-snow-amount-exceedance-10-forecast_db3f79ba.jpg",
+      "md5": "db3f79bae89dec61146708e6716d1a37",
+      "updated_at": "2026-12-24T12:28:20Z"
+    },
     {
       "title": "National 24-Hour Snow Amount Exceedance (90%) Forecast",
       "category": "map",
