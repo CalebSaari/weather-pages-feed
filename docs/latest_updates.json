@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:31:42Z",
+  "updated_at": "2026-12-24T12:31:45Z",
   "items": [
+    {
+      "title": "National 24-Hour Dry Lightning Probability Forecast",
+      "category": "map",
+      "image": "images/20261224_123145_national-24-hour-dry-lightning-probability-forecast_00e30347.jpg",
+      "md5": "00e303472b7382f3a12ed183d5e763b5",
+      "updated_at": "2026-12-24T12:31:45Z"
+    },
     {
       "title": "National Low-Level Wind Shear Distance Forecast",
       "category": "map",
