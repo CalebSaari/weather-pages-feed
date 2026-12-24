@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:26:05Z",
+  "updated_at": "2026-12-24T12:26:08Z",
   "items": [
+    {
+      "title": "Alaska Snowfall Analysis & Forecast (NOAA NDFD)",
+      "category": "map",
+      "image": "images/20261224_122608_alaska-snowfall-analysis-forecast-noaa-ndfd_643e819d.jpg",
+      "md5": "643e819dcc5490d202366c653de7f004",
+      "updated_at": "2026-12-24T12:26:08Z"
+    },
     {
       "title": "NWS Ice Accumulation Analysis (CRH)",
       "category": "map",
