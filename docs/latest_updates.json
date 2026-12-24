@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:03:17Z",
+  "updated_at": "2026-12-24T13:03:21Z",
   "items": [
+    {
+      "title": "C3S Seasonal - Meteo-France precipitation 3-month",
+      "category": "map",
+      "image": "images/20261224_130321_c3s-seasonal-meteo-france-precipitation-3-month_3cc512e3.jpg",
+      "md5": "3cc512e3d1b8c710f4ec83d1a063b87b",
+      "updated_at": "2026-12-24T13:03:21Z"
+    },
     {
       "title": "C3S Seasonal - Meteo-France U10hPa",
       "category": "map",
