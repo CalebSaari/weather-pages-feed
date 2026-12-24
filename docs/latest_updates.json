@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T00:05:13Z",
+  "updated_at": "2026-12-24T00:05:17Z",
   "items": [
+    {
+      "title": "JMA Hypocenter Distribution Map",
+      "category": "map",
+      "image": "images/20261224_000517_jma-hypocenter-distribution-map_6ac1d064.jpg",
+      "md5": "6ac1d064d2230dec01b462c364e048eb",
+      "updated_at": "2026-12-24T00:05:17Z"
+    },
     {
       "title": "Tertremo Live Earthquake Map",
       "category": "map",
