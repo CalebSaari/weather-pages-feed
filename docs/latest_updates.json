@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T19:51:38Z",
+  "updated_at": "2026-12-24T19:51:40Z",
   "items": [
+    {
+      "title": "VolcanoTracker - Stromboli (Italy)",
+      "category": "map",
+      "image": "images/20261224_195140_volcanotracker-stromboli-italy_045d26a8.jpg",
+      "md5": "045d26a8ab60078491b713867c2981e3",
+      "updated_at": "2026-12-24T19:51:40Z"
+    },
     {
       "title": "VolcanoTracker - Mount Vesuvius (Italy)",
       "category": "map",
