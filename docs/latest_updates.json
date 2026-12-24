@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T00:00:56Z",
+  "updated_at": "2026-12-24T00:01:07Z",
   "items": [
+    {
+      "title": "National Wave Height Forecast",
+      "category": "map",
+      "image": "images/20261224_000107_national-wave-height-forecast_9a7b39b7.jpg",
+      "md5": "9a7b39b74474d8e4629a16ad014cea02",
+      "updated_at": "2026-12-24T00:01:07Z"
+    },
     {
       "title": "AWC WAFS Grids",
       "category": "map",
