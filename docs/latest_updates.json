@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:36:08Z",
+  "updated_at": "2026-12-24T12:36:44Z",
   "items": [
+    {
+      "title": "Ocean Weather Arctic 24hr Surface",
+      "category": "map",
+      "image": "images/20261224_123644_ocean-weather-arctic-24hr-surface_f383c818.jpg",
+      "md5": "f383c8180ea34b59f4856d7785f8b90e",
+      "updated_at": "2026-12-24T12:36:44Z"
+    },
     {
       "title": "AWC WAFS Grids",
       "category": "map",
