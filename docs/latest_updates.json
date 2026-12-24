@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:28:46Z",
+  "updated_at": "2026-12-24T12:28:49Z",
   "items": [
+    {
+      "title": "NWS ASIP Sea Surface Temperature - Regional Analysis",
+      "category": "map",
+      "image": "images/20261224_122849_nws-asip-sea-surface-temperature-regional-analysis_f33c4672.jpg",
+      "md5": "f33c4672d95022bbf80eb93d10a7aece",
+      "updated_at": "2026-12-24T12:28:49Z"
+    },
     {
       "title": "NWS ASIP Cook Inlet - Ice Stage",
       "category": "map",
