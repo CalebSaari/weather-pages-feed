@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T04:20:43Z",
+  "updated_at": "2026-12-24T04:20:45Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Thermodynamics) - Max 2-6 km AGL Lapse Rate",
+      "category": "map",
+      "image": "images/20261224_042045_spc-mesoanalysis-0h-thermodynamics-max-2-6-km-agl-lapse-rate_7a1b5a36.jpg",
+      "md5": "7a1b5a36976e23cb6908123814e04cab",
+      "updated_at": "2026-12-24T04:20:45Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Thermodynamics) - Low-Level Lapse Rates",
       "category": "map",
