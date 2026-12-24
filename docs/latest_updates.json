@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:08:38Z",
+  "updated_at": "2026-12-24T13:08:41Z",
   "items": [
+    {
+      "title": "WMO Severe Weather Information Centre 3.0 - Global Warnings & TC Map",
+      "category": "map",
+      "image": "images/20261224_130841_wmo-severe-weather-information-centre-3-0-global-warnings-tc_5c7db9e0.jpg",
+      "md5": "5c7db9e0fff433e859c0c4edd93eb2ed",
+      "updated_at": "2026-12-24T13:08:41Z"
+    },
     {
       "title": "VolcanoTracker - Mount Nyiragongo (DR Congo)",
       "category": "map",
