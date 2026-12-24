@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:01:26Z",
+  "updated_at": "2026-12-24T13:01:28Z",
   "items": [
+    {
+      "title": "C3S Seasonal - DWD geopotential height 500hPa 3-month",
+      "category": "map",
+      "image": "images/20261224_130128_c3s-seasonal-dwd-geopotential-height-500hpa-3-month_d6b13efb.jpg",
+      "md5": "d6b13efbcac90911c1c2ed42876c4c48",
+      "updated_at": "2026-12-24T13:01:28Z"
+    },
     {
       "title": "C3S Seasonal - DWD T2m 1-month",
       "category": "map",
