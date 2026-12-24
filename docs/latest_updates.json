@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:03:36Z",
+  "updated_at": "2026-12-24T13:03:39Z",
   "items": [
+    {
+      "title": "C3S Seasonal - NCEP precipitation 1-month",
+      "category": "map",
+      "image": "images/20261224_130339_c3s-seasonal-ncep-precipitation-1-month_371f6612.jpg",
+      "md5": "371f6612c32bed38af57884ba82efc24",
+      "updated_at": "2026-12-24T13:03:39Z"
+    },
     {
       "title": "C3S Seasonal - NCEP geopotential height 500hPa 3-month",
       "category": "map",
