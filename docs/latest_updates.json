@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:26:27Z",
+  "updated_at": "2026-12-24T13:26:30Z",
   "items": [
+    {
+      "title": "SWFDP Ensemble Forecasts Stations - Viet Nam (BachLongVi)",
+      "category": "map",
+      "image": "images/20261224_132630_swfdp-ensemble-forecasts-stations-viet-nam-bachlongvi_bcc39a80.jpg",
+      "md5": "bcc39a8097329d2d273eebe9fec88f23",
+      "updated_at": "2026-12-24T13:26:30Z"
+    },
     {
       "title": "SWFDP Ensemble Forecasts Stations - Philippines (Guiuan)",
       "category": "map",
