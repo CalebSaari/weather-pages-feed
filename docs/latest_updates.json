@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T04:23:33Z",
+  "updated_at": "2026-12-24T04:23:35Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Heavy Rain) - 100mb Mean Mixing Ratio",
+      "category": "map",
+      "image": "images/20261224_042335_spc-mesoanalysis-0h-heavy-rain-100mb-mean-mixing-ratio_db7b490d.jpg",
+      "md5": "db7b490db7672f1b64f877d49c082f20",
+      "updated_at": "2026-12-24T04:23:35Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Heavy Rain) - Precipitation Potential Placement",
       "category": "map",
