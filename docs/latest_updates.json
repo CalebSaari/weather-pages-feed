@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:03:09Z",
+  "updated_at": "2026-12-24T13:03:12Z",
   "items": [
+    {
+      "title": "C3S Seasonal - Meteo-France SST indices",
+      "category": "map",
+      "image": "images/20261224_130312_c3s-seasonal-meteo-france-sst-indices_75f8f0d3.jpg",
+      "md5": "75f8f0d371faa88daee88efa65a3de36",
+      "updated_at": "2026-12-24T13:03:12Z"
+    },
     {
       "title": "C3S Seasonal - Meteo-France SST 3-month",
       "category": "map",
