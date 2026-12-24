@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:03:15Z",
+  "updated_at": "2026-12-24T13:03:17Z",
   "items": [
+    {
+      "title": "C3S Seasonal - Meteo-France U10hPa",
+      "category": "map",
+      "image": "images/20261224_130317_c3s-seasonal-meteo-france-u10hpa_1c383bb3.jpg",
+      "md5": "1c383bb37980a1284fb5700458beb1c4",
+      "updated_at": "2026-12-24T13:03:17Z"
+    },
     {
       "title": "C3S Seasonal - Meteo-France T2m 3-month",
       "category": "map",
