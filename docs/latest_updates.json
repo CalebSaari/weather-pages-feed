@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:24:08Z",
+  "updated_at": "2026-12-24T13:24:11Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Surface Characteristics (Soil Moisture / SST)",
+      "category": "map",
+      "image": "images/20261224_132411_ecmwf-charts-surface-characteristics-soil-moisture-sst_a72fdbcf.jpg",
+      "md5": "a72fdbcf8d7836a7ad0c748c2905dd14",
+      "updated_at": "2026-12-24T13:24:11Z"
+    },
     {
       "title": "ECMWF Charts - Significant Wave Height and Mean Wave Direction",
       "category": "map",
