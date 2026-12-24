@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:02:47Z",
+  "updated_at": "2026-12-24T13:02:50Z",
   "items": [
+    {
+      "title": "C3S Seasonal - Met Office MSLP 3-month",
+      "category": "map",
+      "image": "images/20261224_130250_c3s-seasonal-met-office-mslp-3-month_de5dd324.jpg",
+      "md5": "de5dd32447addddef79df02d68507b5e",
+      "updated_at": "2026-12-24T13:02:50Z"
+    },
     {
       "title": "C3S Seasonal - Met Office 10m wind speed 3-month",
       "category": "map",
