@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:03:04Z",
+  "updated_at": "2026-12-24T13:03:07Z",
   "items": [
+    {
+      "title": "C3S Seasonal - Meteo-France 10m wind speed 3-month",
+      "category": "map",
+      "image": "images/20261224_130307_c3s-seasonal-meteo-france-10m-wind-speed-3-month_86bebdd8.jpg",
+      "md5": "86bebdd89c18b58fe3ee25e46c51af9e",
+      "updated_at": "2026-12-24T13:03:07Z"
+    },
     {
       "title": "C3S Seasonal - Met Office geopotential height 500hPa 3-month",
       "category": "map",
