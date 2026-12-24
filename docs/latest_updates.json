@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T04:26:50Z",
+  "updated_at": "2026-12-24T04:26:52Z",
   "items": [
+    {
+      "title": "WPC 72-Hour QPF - Expected Amount",
+      "category": "map",
+      "image": "images/20261224_042652_wpc-72-hour-qpf-expected-amount_315d6936.jpg",
+      "md5": "315d6936d158788b36ccb27300d557c2",
+      "updated_at": "2026-12-24T04:26:52Z"
+    },
     {
       "title": "Lower 48 (CONUS) Observed Rainfall (NOAA MRMS QPE)",
       "category": "map",
