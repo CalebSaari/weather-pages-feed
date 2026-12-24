@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:29:30Z",
+  "updated_at": "2026-12-24T12:29:32Z",
   "items": [
+    {
+      "title": "GLERL Short-Term Ice Forecast (GLCFS) - Lake America (Ontario) - Ice Velocity",
+      "category": "map",
+      "image": "images/20261224_122932_glerl-short-term-ice-forecast-glcfs-lake-america-ontario-ice_492cf236.jpg",
+      "md5": "492cf23690987d69a7054e1748f33306",
+      "updated_at": "2026-12-24T12:29:32Z"
+    },
     {
       "title": "GLERL Short-Term Ice Forecast (GLCFS) - Lake Erie - Ice Velocity",
       "category": "map",
