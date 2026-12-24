@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:27:20Z",
+  "updated_at": "2026-12-24T13:27:23Z",
   "items": [
+    {
+      "title": "CPC Caribbean & CA GEFS - Week 1 Max Temp",
+      "category": "map",
+      "image": "images/20261224_132723_cpc-caribbean-ca-gefs-week-1-max-temp_7f4ff06d.jpg",
+      "md5": "7f4ff06d298c01263eeb530f0cadf228",
+      "updated_at": "2026-12-24T13:27:23Z"
+    },
     {
       "title": "CPC South America GFS - Week 1 200mb Divg Anom",
       "category": "map",
