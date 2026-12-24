@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:27:33Z",
+  "updated_at": "2026-12-24T13:27:36Z",
   "items": [
+    {
+      "title": "CPC Caribbean & CA GEFS - Week 1 850mb Wind Total",
+      "category": "map",
+      "image": "images/20261224_132736_cpc-caribbean-ca-gefs-week-1-850mb-wind-total_532e4aa4.jpg",
+      "md5": "532e4aa47c68600de67c456601806ae8",
+      "updated_at": "2026-12-24T13:27:36Z"
+    },
     {
       "title": "CPC Caribbean & CA GEFS - Week 1 Precip",
       "category": "map",
