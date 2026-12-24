@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:37:21Z",
+  "updated_at": "2026-12-24T12:37:36Z",
   "items": [
+    {
+      "title": "CPC Stratosphere GFS 0h Temperature - 1 hPa (NH)",
+      "category": "map",
+      "image": "images/20261224_123736_cpc-stratosphere-gfs-0h-temperature-1-hpa-nh_93c86f03.jpg",
+      "md5": "93c86f03e4d83be6d2b3d45c59a74375",
+      "updated_at": "2026-12-24T12:37:36Z"
+    },
     {
       "title": "OSPO SST Contour - Washington/Oregon Coast (Filled Contour)",
       "category": "map",
