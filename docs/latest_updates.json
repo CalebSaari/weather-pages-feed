@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T19:42:29Z",
+  "updated_at": "2026-12-24T19:42:31Z",
   "items": [
+    {
+      "title": "WPC NAM Surface 18wbg",
+      "category": "map",
+      "image": "images/20261224_194231_wpc-nam-surface-18wbg_5d9a11c8.jpg",
+      "md5": "5d9a11c84956580992f0e7f0475f6cee",
+      "updated_at": "2026-12-24T19:42:31Z"
+    },
     {
       "title": "WPC Short Range Forecast (94fndfd)",
       "category": "map",
