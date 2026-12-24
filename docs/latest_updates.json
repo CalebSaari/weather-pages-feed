@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:40:28Z",
+  "updated_at": "2026-12-24T12:40:31Z",
   "items": [
+    {
+      "title": "CPC Stratospheric Intrusion GFS 0h - PV on 320K (NA)",
+      "category": "map",
+      "image": "images/20261224_124031_cpc-stratospheric-intrusion-gfs-0h-pv-on-320k-na_2d708fbe.jpg",
+      "md5": "2d708fbe4eae29ec02eb144a76038bc6",
+      "updated_at": "2026-12-24T12:40:31Z"
+    },
     {
       "title": "CPC Stratospheric Intrusion GFS 0h - Height 2 PVU (NA)",
       "category": "map",
