@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:23:31Z",
+  "updated_at": "2026-12-24T13:23:34Z",
   "items": [
+    {
+      "title": "ECMWF Charts - 2 m Temperature and 10 m Wind",
+      "category": "map",
+      "image": "images/20261224_132334_ecmwf-charts-2-m-temperature-and-10-m-wind_4c307e0a.jpg",
+      "md5": "4c307e0a0f3ece8cef97817ebd717c76",
+      "updated_at": "2026-12-24T13:23:34Z"
+    },
     {
       "title": "ECMWF Charts - Rain and Mean Sea Level Pressure",
       "category": "map",
