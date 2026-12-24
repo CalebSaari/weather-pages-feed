@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:37:05Z",
+  "updated_at": "2026-12-24T12:37:07Z",
   "items": [
+    {
+      "title": "Puerto Rico Wave Height Forecast",
+      "category": "map",
+      "image": "images/20261224_123707_puerto-rico-wave-height-forecast_6f09bb7f.jpg",
+      "md5": "6f09bb7febf765bde03a0302b551ffe4",
+      "updated_at": "2026-12-24T12:37:07Z"
+    },
     {
       "title": "Guam Wave Height Forecast",
       "category": "map",
