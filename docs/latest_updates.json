@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:59:05Z",
+  "updated_at": "2026-12-24T12:59:08Z",
   "items": [
+    {
+      "title": "PSL ENSO - Current US Region Marine Heatwaves (detrended)",
+      "category": "graph",
+      "image": "images/20261224_125908_psl-enso-current-us-region-marine-heatwaves-detrended_031390ab.jpg",
+      "md5": "031390abda046b89a6285bad06132bb2",
+      "updated_at": "2026-12-24T12:59:08Z"
+    },
     {
       "title": "PSL ENSO - Current Global Marine Heatwaves (detrended)",
       "category": "graph",
