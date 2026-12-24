@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T04:39:20Z",
+  "updated_at": "2026-12-24T04:43:41Z",
   "items": [
+    {
+      "title": "JMA Earthquake Information (Seismic Intensity Map)",
+      "category": "map",
+      "image": "images/20261224_044341_jma-earthquake-information-seismic-intensity-map_6d1465de.jpg",
+      "md5": "6d1465de773e324ce20469344c01923c",
+      "updated_at": "2026-12-24T04:43:41Z"
+    },
     {
       "title": "Guam Wave Height Forecast",
       "category": "map",
