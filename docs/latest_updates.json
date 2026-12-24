@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:24:40Z",
+  "updated_at": "2026-12-24T13:24:43Z",
   "items": [
+    {
+      "title": "ECMWF Charts - AIFS Single: Total Accumulated Precipitation",
+      "category": "map",
+      "image": "images/20261224_132443_ecmwf-charts-aifs-single-total-accumulated-precipitation_5ed5fc54.jpg",
+      "md5": "5ed5fc541ae5694689fc9fcb629e7443",
+      "updated_at": "2026-12-24T13:24:43Z"
+    },
     {
       "title": "ECMWF Charts - AIFS Single: Wind and Geopotential Heights",
       "category": "map",
