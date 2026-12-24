@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:37:18Z",
+  "updated_at": "2026-12-24T12:37:21Z",
   "items": [
+    {
+      "title": "OSPO SST Contour - Washington/Oregon Coast (Filled Contour)",
+      "category": "map",
+      "image": "images/20261224_123721_ospo-sst-contour-washington-oregon-coast-filled-contour_30e57e13.jpg",
+      "md5": "30e57e133ec0aa94b145555b1d473559",
+      "updated_at": "2026-12-24T12:37:21Z"
+    },
     {
       "title": "GLERL Great Lakes Surface Water Temperature (GLSEA)",
       "category": "map",
