@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:25:14Z",
+  "updated_at": "2026-12-24T13:25:19Z",
   "items": [
+    {
+      "title": "NMC CMA Severe Weather - SWFDP-SeA (6)",
+      "category": "map",
+      "image": "images/20261224_132519_nmc-cma-severe-weather-swfdp-sea-6_2d96ff73.jpg",
+      "md5": "2d96ff7365dbfae76448aa0b0fc1d06d",
+      "updated_at": "2026-12-24T13:25:19Z"
+    },
     {
       "title": "NMC CMA Severe Weather - SWFDP-SeA (5)",
       "category": "map",
