@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:58:48Z",
+  "updated_at": "2026-12-24T12:58:51Z",
   "items": [
+    {
+      "title": "CPC ENSO - Equatorial Depth of the 20C Isotherm",
+      "category": "map",
+      "image": "images/20261224_125851_cpc-enso-equatorial-depth-of-the-20c-isotherm_b3ec93b3.jpg",
+      "md5": "b3ec93b352a9109fc2c6e63cd85d1603",
+      "updated_at": "2026-12-24T12:58:51Z"
+    },
     {
       "title": "CPC ENSO - 850-hPa Zonal Wind Time-Longitude (Anomalous)",
       "category": "map",
