@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:26:23Z",
+  "updated_at": "2026-12-24T13:26:27Z",
   "items": [
+    {
+      "title": "SWFDP Ensemble Forecasts Stations - Philippines (Guiuan)",
+      "category": "map",
+      "image": "images/20261224_132627_swfdp-ensemble-forecasts-stations-philippines-guiuan_6750f72d.jpg",
+      "md5": "6750f72dc6b2f2de914b0812f03bb2cc",
+      "updated_at": "2026-12-24T13:26:27Z"
+    },
     {
       "title": "SWFDP CMA-GEPS - h500 Spaghetti (Line 576 gpm)",
       "category": "map",
