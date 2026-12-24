@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T19:45:34Z",
+  "updated_at": "2026-12-24T19:46:38Z",
   "items": [
+    {
+      "title": "AWC Current Conditions Map",
+      "category": "map",
+      "image": "images/20261224_194638_awc-current-conditions-map_59f75480.jpg",
+      "md5": "59f754801f10c40da10be10a7edea846",
+      "updated_at": "2026-12-24T19:46:38Z"
+    },
     {
       "title": "OSPO SST Contour - Washington/Oregon Coast (Filled Contour)",
       "category": "map",
