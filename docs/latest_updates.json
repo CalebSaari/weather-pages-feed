@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:25:59Z",
+  "updated_at": "2026-12-24T13:26:02Z",
   "items": [
+    {
+      "title": "SWFDP CMA-GFS - Accumulated Precipitation + MSLP",
+      "category": "map",
+      "image": "images/20261224_132602_swfdp-cma-gfs-accumulated-precipitation-mslp_96a3995d.jpg",
+      "md5": "96a3995d77efd366d423549c1eb2c574",
+      "updated_at": "2026-12-24T13:26:02Z"
+    },
     {
       "title": "SWFDP CMA-GFS - Vorticity + HGT (500 hPa)",
       "category": "map",
