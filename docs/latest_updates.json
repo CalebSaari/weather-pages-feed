@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:01:17Z",
+  "updated_at": "2026-12-24T13:01:20Z",
   "items": [
+    {
+      "title": "C3S Seasonal - DWD MSLP 3-month",
+      "category": "map",
+      "image": "images/20261224_130120_c3s-seasonal-dwd-mslp-3-month_4bc608af.jpg",
+      "md5": "4bc608af910983a7b335be1cde506364",
+      "updated_at": "2026-12-24T13:01:20Z"
+    },
     {
       "title": "C3S Seasonal - CMCC precipitation 3-month",
       "category": "map",
