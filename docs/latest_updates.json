@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:01:59Z",
+  "updated_at": "2026-12-24T13:02:02Z",
   "items": [
+    {
+      "title": "C3S Seasonal - ECMWF MSLP 3-month",
+      "category": "map",
+      "image": "images/20261224_130202_c3s-seasonal-ecmwf-mslp-3-month_704763b3.jpg",
+      "md5": "704763b37a2005c3cea4b77fe505da76",
+      "updated_at": "2026-12-24T13:02:02Z"
+    },
     {
       "title": "C3S Seasonal - ECMWF MSLP 1-month",
       "category": "map",
