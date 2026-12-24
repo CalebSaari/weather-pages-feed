@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:22:44Z",
+  "updated_at": "2026-12-24T13:22:47Z",
   "items": [
+    {
+      "title": "JMA 1-Month Forecast - Temperature (Weeks 3-4)",
+      "category": "map",
+      "image": "images/20261224_132247_jma-1-month-forecast-temperature-weeks-3-4_afd88a74.jpg",
+      "md5": "afd88a7482038093344f84a14d4373c9",
+      "updated_at": "2026-12-24T13:22:47Z"
+    },
     {
       "title": "JMA 1-Month Forecast - Temperature (Week 1)",
       "category": "map",
