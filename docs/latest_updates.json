@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:36:59Z",
+  "updated_at": "2026-12-24T12:37:02Z",
   "items": [
+    {
+      "title": "Hawaii Wave Height Forecast",
+      "category": "map",
+      "image": "images/20261224_123702_hawaii-wave-height-forecast_ac316b60.jpg",
+      "md5": "ac316b6007b1a4f03d34aa8e2b0b9061",
+      "updated_at": "2026-12-24T12:37:02Z"
+    },
     {
       "title": "Alaska Trimmed Wave Height Forecast",
       "category": "map",
