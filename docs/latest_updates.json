@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:01:01Z",
+  "updated_at": "2026-12-24T13:01:04Z",
   "items": [
+    {
+      "title": "C3S Seasonal - BOM precipitation 1-month",
+      "category": "map",
+      "image": "images/20261224_130104_c3s-seasonal-bom-precipitation-1-month_5d5955da.jpg",
+      "md5": "5d5955da11b3b5fa77ced59aafc4c574",
+      "updated_at": "2026-12-24T13:01:04Z"
+    },
     {
       "title": "C3S Seasonal - BOM U10hPa",
       "category": "map",
