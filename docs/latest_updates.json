@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T00:01:11Z",
+  "updated_at": "2026-12-24T00:01:14Z",
   "items": [
+    {
+      "title": "Guam Wave Height Forecast",
+      "category": "map",
+      "image": "images/20261224_000114_guam-wave-height-forecast_15ff0566.jpg",
+      "md5": "15ff0566a42cdb34518624019e900ed4",
+      "updated_at": "2026-12-24T00:01:14Z"
+    },
     {
       "title": "Hawaii Wave Height Forecast",
       "category": "map",
