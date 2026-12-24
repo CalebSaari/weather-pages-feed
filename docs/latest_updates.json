@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:03:45Z",
+  "updated_at": "2026-12-24T13:03:48Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal Precip - CAM&Caribbean (3Category Prob)",
+      "category": "map",
+      "image": "images/20261224_130348_cpc-nmme-seasonal-precip-cam-caribbean-3category-prob_d4802e40.jpg",
+      "md5": "d4802e40695faa61f2ccd4a7b0f4040b",
+      "updated_at": "2026-12-24T13:03:48Z"
+    },
     {
       "title": "CPC NMME Seasonal SST - Atlantic (3Category Prob)",
       "category": "map",
