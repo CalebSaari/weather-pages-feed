@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:00:48Z",
+  "updated_at": "2026-12-24T13:00:51Z",
   "items": [
+    {
+      "title": "C3S Seasonal - BOM MSLP 3-month",
+      "category": "map",
+      "image": "images/20261224_130051_c3s-seasonal-bom-mslp-3-month_125e4ce4.jpg",
+      "md5": "125e4ce4369f37efbc9ba8bcc989f785",
+      "updated_at": "2026-12-24T13:00:51Z"
+    },
     {
       "title": "C3S Seasonal - BOM 10m wind speed 1-month",
       "category": "map",
