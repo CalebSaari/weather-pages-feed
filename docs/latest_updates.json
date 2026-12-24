@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:28:22Z",
+  "updated_at": "2026-12-24T13:28:25Z",
   "items": [
+    {
+      "title": "NHC Marine Mexico Pacific - Wind 10m (kt) - Image",
+      "category": "map",
+      "image": "images/20261224_132825_nhc-marine-mexico-pacific-wind-10m-kt-image_d66019fe.jpg",
+      "md5": "d66019fe03807dc8cc13c13848086257",
+      "updated_at": "2026-12-24T13:28:25Z"
+    },
     {
       "title": "CPC Caribbean & CA CMORPH - Dec2026 % Normal",
       "category": "map",
