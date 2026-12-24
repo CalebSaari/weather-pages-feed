@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:02:50Z",
+  "updated_at": "2026-12-24T13:02:53Z",
   "items": [
+    {
+      "title": "C3S Seasonal - Met Office SST 3-month",
+      "category": "map",
+      "image": "images/20261224_130253_c3s-seasonal-met-office-sst-3-month_97647354.jpg",
+      "md5": "9764735457e99c6c3598450c5a695ab4",
+      "updated_at": "2026-12-24T13:02:53Z"
+    },
     {
       "title": "C3S Seasonal - Met Office MSLP 3-month",
       "category": "map",
