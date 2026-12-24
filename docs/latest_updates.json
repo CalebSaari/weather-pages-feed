@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:30:42Z",
+  "updated_at": "2026-12-24T12:30:45Z",
   "items": [
+    {
+      "title": "WPC Short Range Forecast (94fndfd)",
+      "category": "map",
+      "image": "images/20261224_123045_wpc-short-range-forecast-94fndfd_8603e11f.jpg",
+      "md5": "8603e11f18e482a17c82a4390dfe9c6e",
+      "updated_at": "2026-12-24T12:30:45Z"
+    },
     {
       "title": "Entire Unified Analysis",
       "category": "map",
