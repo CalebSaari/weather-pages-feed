@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:26:30Z",
+  "updated_at": "2026-12-24T13:26:33Z",
   "items": [
+    {
+      "title": "SWFDP Ensemble Forecasts Stations - Lao People's Democratic Republic (Louangphbang)",
+      "category": "map",
+      "image": "images/20261224_132633_swfdp-ensemble-forecasts-stations-lao-people-s-democratic-re_22b53ae9.jpg",
+      "md5": "22b53ae906100c3310a7ea714b6e370b",
+      "updated_at": "2026-12-24T13:26:33Z"
+    },
     {
       "title": "SWFDP Ensemble Forecasts Stations - Viet Nam (BachLongVi)",
       "category": "map",
