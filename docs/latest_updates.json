@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:28:36Z",
+  "updated_at": "2026-12-24T12:28:39Z",
   "items": [
+    {
+      "title": "NWS ASIP Regional - Ice Concentration",
+      "category": "graph",
+      "image": "images/20261224_122839_nws-asip-regional-ice-concentration_e5db5579.jpg",
+      "md5": "e5db5579eab52d7fb4219119956360de",
+      "updated_at": "2026-12-24T12:28:39Z"
+    },
     {
       "title": "NWS ASIP Zoomable Map - Ice Forecast (FCST)",
       "category": "map",
