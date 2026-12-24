@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T19:34:48Z",
+  "updated_at": "2026-12-24T19:34:50Z",
   "items": [
+    {
+      "title": "Hawaii Past 24-Hour Rainfall Map",
+      "category": "map",
+      "image": "images/20261224_193450_hawaii-past-24-hour-rainfall-map_7ccfb525.jpg",
+      "md5": "7ccfb52529a98d247956e4396f2b975c",
+      "updated_at": "2026-12-24T19:34:50Z"
+    },
     {
       "title": "NWS GIS Viewer - Alaska Observed RFC QPE",
       "category": "map",
