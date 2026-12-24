@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:00:42Z",
+  "updated_at": "2026-12-24T13:00:45Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal Probability SST Forecast for USAPI - sst1",
+      "category": "map",
+      "image": "images/20261224_130045_cpc-nmme-seasonal-probability-sst-forecast-for-usapi-sst1_891f7ccf.jpg",
+      "md5": "891f7ccfb7738284949c3b175005b046",
+      "updated_at": "2026-12-24T13:00:45Z"
+    },
     {
       "title": "CPC CFSv2 3-Month-Mean SST Relative Anomaly (Tropical Pacific) (E3)",
       "category": "map",
