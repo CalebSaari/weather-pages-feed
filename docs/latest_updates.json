@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:02:17Z",
+  "updated_at": "2026-12-24T13:02:20Z",
   "items": [
+    {
+      "title": "C3S Seasonal - ECMWF precipitation 3-month",
+      "category": "map",
+      "image": "images/20261224_130220_c3s-seasonal-ecmwf-precipitation-3-month_6cd83bd9.jpg",
+      "md5": "6cd83bd990a2dd355579212872cccc67",
+      "updated_at": "2026-12-24T13:02:20Z"
+    },
     {
       "title": "C3S Seasonal - ECMWF geopotential height 500hPa 3-month",
       "category": "map",
