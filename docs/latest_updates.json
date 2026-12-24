@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:35:18Z",
+  "updated_at": "2026-12-24T12:35:22Z",
   "items": [
+    {
+      "title": "AWC GFA Forecast - Clouds",
+      "category": "map",
+      "image": "images/20261224_123522_awc-gfa-forecast-clouds_4a76e9af.jpg",
+      "md5": "4a76e9af420478015ee6333336170bfc",
+      "updated_at": "2026-12-24T12:35:22Z"
+    },
     {
       "title": "AWC GFA Forecast - Ceiling & Visibility",
       "category": "map",
