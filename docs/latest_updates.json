@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:01:06Z",
+  "updated_at": "2026-12-24T13:01:09Z",
   "items": [
+    {
+      "title": "C3S Seasonal - CMCC MSLP 1-month",
+      "category": "map",
+      "image": "images/20261224_130109_c3s-seasonal-cmcc-mslp-1-month_70e45023.jpg",
+      "md5": "70e45023c44c309b10491a8e68d3184c",
+      "updated_at": "2026-12-24T13:01:09Z"
+    },
     {
       "title": "C3S Seasonal - CMCC 10m wind speed 3-month",
       "category": "map",
