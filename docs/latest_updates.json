@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:01:53Z",
+  "updated_at": "2026-12-24T13:01:57Z",
   "items": [
+    {
+      "title": "C3S Seasonal - ECMWF 10m wind speed 1-month",
+      "category": "map",
+      "image": "images/20261224_130157_c3s-seasonal-ecmwf-10m-wind-speed-1-month_b52c95ca.jpg",
+      "md5": "b52c95ca1cd9335042bb30b94fd1f486",
+      "updated_at": "2026-12-24T13:01:57Z"
+    },
     {
       "title": "C3S Seasonal - ECCC T850 3-month",
       "category": "map",
