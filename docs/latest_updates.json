@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:03:07Z",
+  "updated_at": "2026-12-24T13:03:09Z",
   "items": [
+    {
+      "title": "C3S Seasonal - Meteo-France SST 3-month",
+      "category": "map",
+      "image": "images/20261224_130309_c3s-seasonal-meteo-france-sst-3-month_843d581c.jpg",
+      "md5": "843d581c417ea003cb7ca21f6008a40b",
+      "updated_at": "2026-12-24T13:03:09Z"
+    },
     {
       "title": "C3S Seasonal - Meteo-France 10m wind speed 3-month",
       "category": "map",
