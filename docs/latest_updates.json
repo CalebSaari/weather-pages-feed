@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:58:51Z",
+  "updated_at": "2026-12-24T12:58:54Z",
   "items": [
+    {
+      "title": "CPC ENSO - Anomalous Equatorial Depth of the 20C Isotherm",
+      "category": "map",
+      "image": "images/20261224_125854_cpc-enso-anomalous-equatorial-depth-of-the-20c-isotherm_e018045e.jpg",
+      "md5": "e018045e79c804bf9c6d3d5ba7f36df7",
+      "updated_at": "2026-12-24T12:58:54Z"
+    },
     {
       "title": "CPC ENSO - Equatorial Depth of the 20C Isotherm",
       "category": "map",
