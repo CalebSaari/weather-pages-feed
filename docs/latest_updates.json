@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:06:33Z",
+  "updated_at": "2026-12-24T12:06:37Z",
   "items": [
+    {
+      "title": "OPC North Atlantic High Seas Forecast (HSFAT1)",
+      "category": "discussion",
+      "image": "images/20261224_120637_opc-north-atlantic-high-seas-forecast-hsfat1_30b4e33e.jpg",
+      "md5": "30b4e33e7ed27af6050867f9b7c677b4",
+      "updated_at": "2026-12-24T12:06:37Z"
+    },
     {
       "title": "WPC Heavy Snow and Icing Discussion",
       "category": "discussion",
