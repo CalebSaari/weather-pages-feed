@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:21:00Z",
+  "updated_at": "2026-12-24T13:21:04Z",
   "items": [
+    {
+      "title": "ECCC Snow Depth Analysis",
+      "category": "map",
+      "image": "images/20261224_132104_eccc-snow-depth-analysis_4cb215c1.jpg",
+      "md5": "4cb215c11d889729e608bb4b5987d52f",
+      "updated_at": "2026-12-24T13:21:04Z"
+    },
     {
       "title": "ECCC Surface Analysis MSLP (Complete - Northern Hemisphere 06z)",
       "category": "map",
