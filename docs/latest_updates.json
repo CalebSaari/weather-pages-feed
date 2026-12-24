@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:40:48Z",
+  "updated_at": "2026-12-24T12:40:50Z",
   "items": [
+    {
+      "title": "CPC Stratospheric Intrusion GFS 0h - O3MR 300 hPa (NA)",
+      "category": "map",
+      "image": "images/20261224_124050_cpc-stratospheric-intrusion-gfs-0h-o3mr-300-hpa-na_901fd603.jpg",
+      "md5": "901fd6031020c7d4b6305d4e5cded815",
+      "updated_at": "2026-12-24T12:40:50Z"
+    },
     {
       "title": "CPC Stratospheric Intrusion GFS 0h - O3MR 250 hPa (NA)",
       "category": "map",
