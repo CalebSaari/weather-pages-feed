@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T00:08:43Z",
+  "updated_at": "2026-12-24T00:08:45Z",
   "items": [
+    {
+      "title": "Central America Observed 24-Hour Rainfall Map",
+      "category": "map",
+      "image": "images/20261224_000845_central-america-observed-24-hour-rainfall-map_3c9a0656.jpg",
+      "md5": "3c9a0656edcf6da1a059afc784b5f3f8",
+      "updated_at": "2026-12-24T00:08:45Z"
+    },
     {
       "title": "Mexico Observed 24-Hour Snowfall Map",
       "category": "map",
