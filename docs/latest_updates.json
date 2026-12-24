@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:01:14Z",
+  "updated_at": "2026-12-24T13:01:17Z",
   "items": [
+    {
+      "title": "C3S Seasonal - CMCC precipitation 3-month",
+      "category": "map",
+      "image": "images/20261224_130117_c3s-seasonal-cmcc-precipitation-3-month_747b1bdb.jpg",
+      "md5": "747b1bdb96554caf8f00a129f1e46352",
+      "updated_at": "2026-12-24T13:01:17Z"
+    },
     {
       "title": "C3S Seasonal - CMCC T850 1-month",
       "category": "map",
