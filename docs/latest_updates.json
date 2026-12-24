@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T19:41:14Z",
+  "updated_at": "2026-12-24T19:41:17Z",
   "items": [
+    {
+      "title": "National Total Snow Amount Forecast",
+      "category": "map",
+      "image": "images/20261224_194117_national-total-snow-amount-forecast_869dee73.jpg",
+      "md5": "869dee73aae115b037ff6f0b7a578538",
+      "updated_at": "2026-12-24T19:41:17Z"
+    },
     {
       "title": "National Snow Amount Forecast",
       "category": "map",
