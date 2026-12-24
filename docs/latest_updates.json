@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T19:27:10Z",
+  "updated_at": "2026-12-24T19:27:12Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Upper Air) - 925mb Analysis",
+      "category": "map",
+      "image": "images/20261224_192712_spc-mesoanalysis-0h-upper-air-925mb-analysis_c644b855.jpg",
+      "md5": "c644b855ff2163e23c8bf39a9fa110b5",
+      "updated_at": "2026-12-24T19:27:12Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Surface) - 3-Hour Theta-E Change",
       "category": "map",
