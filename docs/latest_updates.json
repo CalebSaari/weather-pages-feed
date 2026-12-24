@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:23:17Z",
+  "updated_at": "2026-12-24T13:23:20Z",
   "items": [
+    {
+      "title": "JMA 3-Month Forecast - Snowfall (Month 1)",
+      "category": "map",
+      "image": "images/20261224_132320_jma-3-month-forecast-snowfall-month-1_bb377052.jpg",
+      "md5": "bb377052f8c0819897949e0d56ed82d2",
+      "updated_at": "2026-12-24T13:23:20Z"
+    },
     {
       "title": "JMA 3-Month Forecast - Snowfall (3-Month)",
       "category": "map",
