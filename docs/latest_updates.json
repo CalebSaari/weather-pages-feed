@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T04:19:46Z",
+  "updated_at": "2026-12-24T04:19:48Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Upper Air) - Sfc Frontogenesis",
+      "category": "map",
+      "image": "images/20261224_041948_spc-mesoanalysis-0h-upper-air-sfc-frontogenesis_c1836ab8.jpg",
+      "md5": "c1836ab88cf0b9304c0758792065bfef",
+      "updated_at": "2026-12-24T04:19:48Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Upper Air) - 700mb Temp Advection",
       "category": "map",
