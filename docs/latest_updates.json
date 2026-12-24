@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:58:57Z",
+  "updated_at": "2026-12-24T12:58:59Z",
   "items": [
+    {
+      "title": "CPC ENSO - Equatorial 105m Depth Temperature Anomalies",
+      "category": "map",
+      "image": "images/20261224_125859_cpc-enso-equatorial-105m-depth-temperature-anomalies_68169225.jpg",
+      "md5": "68169225524c6e1212589a775a23f967",
+      "updated_at": "2026-12-24T12:58:59Z"
+    },
     {
       "title": "CPC ENSO - Equatorial 55m Depth Temperature Anomalies",
       "category": "map",
