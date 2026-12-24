@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T19:56:18Z",
+  "updated_at": "2026-12-24T19:56:20Z",
   "items": [
+    {
+      "title": "JMA AMeDAS Map - Precipitation (1-Hour)",
+      "category": "map",
+      "image": "images/20261224_195620_jma-amedas-map-precipitation-1-hour_b9e3fb81.jpg",
+      "md5": "b9e3fb81c2ba450516c2dda334f64251",
+      "updated_at": "2026-12-24T19:56:20Z"
+    },
     {
       "title": "JMA AMeDAS Map - Temperature",
       "category": "map",
