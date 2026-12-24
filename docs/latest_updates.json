@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:01:28Z",
+  "updated_at": "2026-12-24T13:01:31Z",
   "items": [
+    {
+      "title": "C3S Seasonal - DWD precipitation 1-month",
+      "category": "map",
+      "image": "images/20261224_130131_c3s-seasonal-dwd-precipitation-1-month_0e7b01a6.jpg",
+      "md5": "0e7b01a6962e6116104a0c135d8953e2",
+      "updated_at": "2026-12-24T13:01:31Z"
+    },
     {
       "title": "C3S Seasonal - DWD geopotential height 500hPa 3-month",
       "category": "map",
