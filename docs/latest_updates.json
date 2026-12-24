@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T19:36:37Z",
+  "updated_at": "2026-12-24T19:36:39Z",
   "items": [
+    {
+      "title": "Puerto Rico Total Quantitative Precipitation Forecast",
+      "category": "map",
+      "image": "images/20261224_193639_puerto-rico-total-quantitative-precipitation-forecast_402fa1c2.jpg",
+      "md5": "402fa1c24d1da91ff32d749172dc3e0a",
+      "updated_at": "2026-12-24T19:36:39Z"
+    },
     {
       "title": "Puerto Rico Quantitative Precipitation Forecast",
       "category": "map",
