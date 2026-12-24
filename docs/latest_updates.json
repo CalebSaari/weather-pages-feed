@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T19:30:44Z",
+  "updated_at": "2026-12-24T19:30:46Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Composite Indices) - EHI - Sfc-1km",
+      "category": "map",
+      "image": "images/20261224_193046_spc-mesoanalysis-0h-composite-indices-ehi-sfc-1km_751bdabf.jpg",
+      "md5": "751bdabf999e26f364ca35d078e940de",
+      "updated_at": "2026-12-24T19:30:46Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Composite Indices) - Enhanced Stretching Potential",
       "category": "map",
