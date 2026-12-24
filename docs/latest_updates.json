@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:01:34Z",
+  "updated_at": "2026-12-24T13:01:37Z",
   "items": [
+    {
+      "title": "C3S Seasonal - ECCC 10m wind speed 1-month",
+      "category": "map",
+      "image": "images/20261224_130137_c3s-seasonal-eccc-10m-wind-speed-1-month_e87b4f72.jpg",
+      "md5": "e87b4f72f2aa6cf8759f4a15e6c95594",
+      "updated_at": "2026-12-24T13:01:37Z"
+    },
     {
       "title": "C3S Seasonal - DWD sea ice concentration 1-month",
       "category": "graph",
