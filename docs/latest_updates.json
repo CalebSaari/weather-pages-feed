@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:58:34Z",
+  "updated_at": "2026-12-24T12:58:40Z",
   "items": [
+    {
+      "title": "CPC ENSO - 850-hPa Wind Anomalies (Last 30 Days)",
+      "category": "map",
+      "image": "images/20261224_125840_cpc-enso-850-hpa-wind-anomalies-last-30-days_b637ea4f.jpg",
+      "md5": "b637ea4f49ba6de84242bd27e8f4f7ef",
+      "updated_at": "2026-12-24T12:58:40Z"
+    },
     {
       "title": "CPC ENSO - Equatorial Pacific T-Depth Anomalies Animation",
       "category": "map",
