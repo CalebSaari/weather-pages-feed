@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:03:48Z",
+  "updated_at": "2026-12-24T13:03:51Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal 2m Temp - CAM&Caribbean (3Category Prob)",
+      "category": "map",
+      "image": "images/20261224_130351_cpc-nmme-seasonal-2m-temp-cam-caribbean-3category-prob_0b06b602.jpg",
+      "md5": "0b06b602df942dead184d7ce2c38a74b",
+      "updated_at": "2026-12-24T13:03:51Z"
+    },
     {
       "title": "CPC NMME Seasonal Precip - CAM&Caribbean (3Category Prob)",
       "category": "map",
