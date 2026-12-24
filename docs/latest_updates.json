@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:59:02Z",
+  "updated_at": "2026-12-24T12:59:05Z",
   "items": [
+    {
+      "title": "PSL ENSO - Current Global Marine Heatwaves (detrended)",
+      "category": "graph",
+      "image": "images/20261224_125905_psl-enso-current-global-marine-heatwaves-detrended_c17319bf.jpg",
+      "md5": "c17319bfb1236acab5f7efbcf165e3c9",
+      "updated_at": "2026-12-24T12:59:05Z"
+    },
     {
       "title": "CPC ENSO - Equatorial 155m Depth Temperature Anomalies",
       "category": "map",
