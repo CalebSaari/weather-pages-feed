@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:22:09Z",
+  "updated_at": "2026-12-24T12:26:02Z",
   "items": [
+    {
+      "title": "NWS Snowfall Analysis (24-Hour)",
+      "category": "map",
+      "image": "images/20261224_122602_nws-snowfall-analysis-24-hour_1e15db1f.jpg",
+      "md5": "1e15db1fef446f2f05dcb58788e222be",
+      "updated_at": "2026-12-24T12:26:02Z"
+    },
     {
       "title": "Puerto Rico Total Quantitative Precipitation Forecast",
       "category": "map",
