@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:58:42Z",
+  "updated_at": "2026-12-24T12:58:46Z",
   "items": [
+    {
+      "title": "CPC ENSO - 850-hPa Zonal Wind Time-Longitude (CORE Data)",
+      "category": "map",
+      "image": "images/20261224_125846_cpc-enso-850-hpa-zonal-wind-time-longitude-core-data_5c9bc5c8.jpg",
+      "md5": "5c9bc5c80952030f2901ac0109a559ba",
+      "updated_at": "2026-12-24T12:58:46Z"
+    },
     {
       "title": "CPC ENSO - 200-hPa Wind Anomalies (Last 30 Days)",
       "category": "map",
