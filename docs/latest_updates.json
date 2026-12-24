@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:29:19Z",
+  "updated_at": "2026-12-24T12:29:22Z",
   "items": [
+    {
+      "title": "GLERL Short-Term Ice Forecast (GLCFS) - Lakes Michigan & Huron - Ice Velocity",
+      "category": "map",
+      "image": "images/20261224_122922_glerl-short-term-ice-forecast-glcfs-lakes-michigan-huron-ice_40223226.jpg",
+      "md5": "40223226a878f2c7ad97d2e4be22c539",
+      "updated_at": "2026-12-24T12:29:22Z"
+    },
     {
       "title": "GLERL Short-Term Ice Forecast (GLCFS) - Lake Superior - GLSEA",
       "category": "map",
