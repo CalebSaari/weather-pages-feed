@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:28:36Z",
+  "updated_at": "2026-12-24T13:28:38Z",
   "items": [
+    {
+      "title": "NHC Marine Mexico Pacific - Max 10m Wind (kt) - Image",
+      "category": "map",
+      "image": "images/20261224_132838_nhc-marine-mexico-pacific-max-10m-wind-kt-image_a7b52085.jpg",
+      "md5": "a7b5208546c3e260adfd1ae2fd14b1fb",
+      "updated_at": "2026-12-24T13:28:38Z"
+    },
     {
       "title": "NHC Marine Mexico Pacific - Wind 50m (kt) - Image",
       "category": "map",
