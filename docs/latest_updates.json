@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:23:34Z",
+  "updated_at": "2026-12-24T13:23:37Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Total Accumulated Precipitation",
+      "category": "map",
+      "image": "images/20261224_132337_ecmwf-charts-total-accumulated-precipitation_488a0c76.jpg",
+      "md5": "488a0c76d773fdc9c307f92ef0e570ac",
+      "updated_at": "2026-12-24T13:23:37Z"
+    },
     {
       "title": "ECMWF Charts - 2 m Temperature and 10 m Wind",
       "category": "map",
