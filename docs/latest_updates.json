@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:03:29Z",
+  "updated_at": "2026-12-24T13:03:31Z",
   "items": [
+    {
+      "title": "C3S Seasonal - NCEP T850 1-month",
+      "category": "map",
+      "image": "images/20261224_130331_c3s-seasonal-ncep-t850-1-month_8cdc4eb8.jpg",
+      "md5": "8cdc4eb8603daebab59541b27bf36f02",
+      "updated_at": "2026-12-24T13:03:31Z"
+    },
     {
       "title": "C3S Seasonal - NCEP T2m 1-month",
       "category": "map",
