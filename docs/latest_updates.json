@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:24:43Z",
+  "updated_at": "2026-12-24T13:24:45Z",
   "items": [
+    {
+      "title": "ECMWF Charts - AIFS Single: Rain and Mean Sea Level Pressure",
+      "category": "map",
+      "image": "images/20261224_132445_ecmwf-charts-aifs-single-rain-and-mean-sea-level-pressure_acb79b55.jpg",
+      "md5": "acb79b55780663dd15a31bf0dee468a6",
+      "updated_at": "2026-12-24T13:24:45Z"
+    },
     {
       "title": "ECMWF Charts - AIFS Single: Total Accumulated Precipitation",
       "category": "map",
