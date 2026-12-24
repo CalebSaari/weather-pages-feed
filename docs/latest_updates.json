@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:20:45Z",
+  "updated_at": "2026-12-24T12:20:48Z",
   "items": [
+    {
+      "title": "Hawaii Past 24-Hour Rainfall Map",
+      "category": "map",
+      "image": "images/20261224_122048_hawaii-past-24-hour-rainfall-map_4a4dc4d5.jpg",
+      "md5": "4a4dc4d5996ef9c54b452c13cc5f5fe4",
+      "updated_at": "2026-12-24T12:20:48Z"
+    },
     {
       "title": "Final FOP No Bounds",
       "category": "map",
