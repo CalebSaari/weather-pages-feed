@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:21:36Z",
+  "updated_at": "2026-12-24T12:21:38Z",
   "items": [
+    {
+      "title": "National 12-Hour Probability of Precipitation Forecast",
+      "category": "map",
+      "image": "images/20261224_122138_national-12-hour-probability-of-precipitation-forecast_18a4e1a0.jpg",
+      "md5": "18a4e1a058e6384ecb16043ba480ad26",
+      "updated_at": "2026-12-24T12:21:38Z"
+    },
     {
       "title": "WPC 72-Hour QPF - At least 12 inches",
       "category": "map",
