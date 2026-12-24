@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T04:17:57Z",
+  "updated_at": "2026-12-24T04:17:59Z",
   "items": [
+    {
+      "title": "SPC Tornado Prob",
+      "category": "map",
+      "image": "images/20261224_041759_spc-tornado-prob_ba2f5d53.jpg",
+      "md5": "ba2f5d5398385f4d0837c4e1dcc99d6c",
+      "updated_at": "2026-12-24T04:17:59Z"
+    },
     {
       "title": "SPC MD 2592 Detail",
       "category": "discussion",
