@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:24:19Z",
+  "updated_at": "2026-12-24T13:24:22Z",
   "items": [
+    {
+      "title": "ECMWF Charts - EFI Snowfall and Shift of Tails",
+      "category": "map",
+      "image": "images/20261224_132422_ecmwf-charts-efi-snowfall-and-shift-of-tails_febfc2bb.jpg",
+      "md5": "febfc2bb21b97bea479da9f728114de0",
+      "updated_at": "2026-12-24T13:24:22Z"
+    },
     {
       "title": "ECMWF Charts - EFI Total Precipitation and Shift of Tails",
       "category": "map",
