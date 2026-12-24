@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T00:05:31Z",
+  "updated_at": "2026-12-24T00:05:33Z",
   "items": [
+    {
+      "title": "VolcanoTracker - Mount Nyiragongo (DR Congo)",
+      "category": "map",
+      "image": "images/20261224_000533_volcanotracker-mount-nyiragongo-dr-congo_aaebef80.jpg",
+      "md5": "aaebef80533a5c9b6bcdec2abfbc48ed",
+      "updated_at": "2026-12-24T00:05:33Z"
+    },
     {
       "title": "VolcanoTracker - Taal Volcano (Philippines)",
       "category": "map",
