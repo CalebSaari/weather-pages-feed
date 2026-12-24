@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:27:56Z",
+  "updated_at": "2026-12-24T13:27:59Z",
   "items": [
+    {
+      "title": "CPC Caribbean & CA CMORPH - Dec-Apr Total Precip",
+      "category": "map",
+      "image": "images/20261224_132759_cpc-caribbean-ca-cmorph-dec-apr-total-precip_c51fd209.jpg",
+      "md5": "c51fd2092f17cd99d8eaf653563ae1a8",
+      "updated_at": "2026-12-24T13:27:59Z"
+    },
     {
       "title": "CPC Caribbean & CA GEFS - Week 1 200mb Divg Anom",
       "category": "map",
