@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:00:51Z",
+  "updated_at": "2026-12-24T13:00:54Z",
   "items": [
+    {
+      "title": "C3S Seasonal - BOM T2m 3-month",
+      "category": "map",
+      "image": "images/20261224_130054_c3s-seasonal-bom-t2m-3-month_3e427f5e.jpg",
+      "md5": "3e427f5edc193edd0a098df15f9d5c7a",
+      "updated_at": "2026-12-24T13:00:54Z"
+    },
     {
       "title": "C3S Seasonal - BOM MSLP 3-month",
       "category": "map",
