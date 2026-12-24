@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:03:39Z",
+  "updated_at": "2026-12-24T13:03:42Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal SST - Pacific (StdAnom)",
+      "category": "map",
+      "image": "images/20261224_130342_cpc-nmme-seasonal-sst-pacific-stdanom_55baccc8.jpg",
+      "md5": "55baccc8aee166afc35b42598fbb114c",
+      "updated_at": "2026-12-24T13:03:42Z"
+    },
     {
       "title": "C3S Seasonal - NCEP precipitation 1-month",
       "category": "map",
