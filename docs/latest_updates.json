@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T19:33:25Z",
+  "updated_at": "2026-12-24T19:34:45Z",
   "items": [
+    {
+      "title": "WPC Excessive Rainfall 94E/WBG",
+      "category": "map",
+      "image": "images/20261224_193445_wpc-excessive-rainfall-94e-wbg_ef32f3fd.jpg",
+      "md5": "ef32f3fd8e3bc11d6fa84c1cb723cf65",
+      "updated_at": "2026-12-24T19:34:45Z"
+    },
     {
       "title": "Cyclocane Spaghetti Model Intensity Graph - 08SH",
       "category": "graph",
