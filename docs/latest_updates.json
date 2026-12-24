@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T04:20:36Z",
+  "updated_at": "2026-12-24T04:20:38Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Thermodynamics) - Surface-Based Lifted Index",
+      "category": "map",
+      "image": "images/20261224_042038_spc-mesoanalysis-0h-thermodynamics-surface-based-lifted-inde_83616f2a.jpg",
+      "md5": "83616f2a1318a9ad6cf3bbd4f66b0515",
+      "updated_at": "2026-12-24T04:20:38Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Thermodynamics) - CAPE - Downdraft",
       "category": "map",
