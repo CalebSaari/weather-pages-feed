@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T19:28:59Z",
+  "updated_at": "2026-12-24T19:29:02Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Thermodynamics) - 3-Hour Low-Level LR Change",
+      "category": "map",
+      "image": "images/20261224_192902_spc-mesoanalysis-0h-thermodynamics-3-hour-low-level-lr-chang_71041594.jpg",
+      "md5": "710415940ad4fd25452163d29c7d55f0",
+      "updated_at": "2026-12-24T19:29:02Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Thermodynamics) - 3-Hour Most-Unstable CAPE Change",
       "category": "map",
