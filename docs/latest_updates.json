@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T19:36:39Z",
+  "updated_at": "2026-12-24T19:36:42Z",
   "items": [
+    {
+      "title": "NOAA National Water Prediction Service (NWPS) - River Gauge Map",
+      "category": "map",
+      "image": "images/20261224_193642_noaa-national-water-prediction-service-nwps-river-gauge-map_3a349879.jpg",
+      "md5": "3a349879991f1e6a7548987afdc2033e",
+      "updated_at": "2026-12-24T19:36:42Z"
+    },
     {
       "title": "Puerto Rico Total Quantitative Precipitation Forecast",
       "category": "map",
