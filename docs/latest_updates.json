@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T19:31:20Z",
+  "updated_at": "2026-12-24T19:31:23Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Multi-Parameter) - Lowest 3km Max Theta-e Diff, MLCAPE & 0-3km Shear",
+      "category": "map",
+      "image": "images/20261224_193123_spc-mesoanalysis-0h-multi-parameter-lowest-3km-max-theta-e-d_f84e931f.jpg",
+      "md5": "f84e931f37eae87bfc873e009a20896f",
+      "updated_at": "2026-12-24T19:31:23Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Multi-Parameter) - Lowest 3km Max Theta-e Diff, MUCAPE & 0-3km Shear",
       "category": "map",
