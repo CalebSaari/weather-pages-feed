@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:02:05Z",
+  "updated_at": "2026-12-24T13:02:08Z",
   "items": [
+    {
+      "title": "C3S Seasonal - ECMWF T2m 1-month",
+      "category": "map",
+      "image": "images/20261224_130208_c3s-seasonal-ecmwf-t2m-1-month_d7f1826d.jpg",
+      "md5": "d7f1826d3bc319e0da88792f34ae40cb",
+      "updated_at": "2026-12-24T13:02:08Z"
+    },
     {
       "title": "C3S Seasonal - ECMWF SST indices",
       "category": "map",
