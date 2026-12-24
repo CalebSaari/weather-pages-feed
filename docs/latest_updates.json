@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:03:23Z",
+  "updated_at": "2026-12-24T13:03:26Z",
   "items": [
+    {
+      "title": "C3S Seasonal - NCEP MSLP 1-month",
+      "category": "map",
+      "image": "images/20261224_130326_c3s-seasonal-ncep-mslp-1-month_cedda144.jpg",
+      "md5": "cedda14438dbde66ab7dc97ff1708bb3",
+      "updated_at": "2026-12-24T13:03:26Z"
+    },
     {
       "title": "C3S Seasonal - Meteo-France sea ice concentration 1-month",
       "category": "graph",
