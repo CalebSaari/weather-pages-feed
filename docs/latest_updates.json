@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:06:44Z",
+  "updated_at": "2026-12-24T12:08:03Z",
   "items": [
+    {
+      "title": "SPC Day 1 Outlook",
+      "category": "map",
+      "image": "images/20261224_120803_spc-day-1-outlook_9f930b94.jpg",
+      "md5": "9f930b94765e5244f8628e4ab22f160b",
+      "updated_at": "2026-12-24T12:08:03Z"
+    },
     {
       "title": "OPC East and Central North Pacific High Seas Forecast (HSFEPI)",
       "category": "discussion",
