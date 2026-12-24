@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:25:28Z",
+  "updated_at": "2026-12-24T13:25:31Z",
   "items": [
+    {
+      "title": "NMC CMA Severe Weather - SWFDP-CA (3)",
+      "category": "map",
+      "image": "images/20261224_132531_nmc-cma-severe-weather-swfdp-ca-3_c0dd2129.jpg",
+      "md5": "c0dd212926864cd646427bc8df617aae",
+      "updated_at": "2026-12-24T13:25:31Z"
+    },
     {
       "title": "NMC CMA Severe Weather - SWFDP-CA (2)",
       "category": "map",
