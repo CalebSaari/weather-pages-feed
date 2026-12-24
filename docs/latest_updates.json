@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:40:56Z",
+  "updated_at": "2026-12-24T12:40:58Z",
   "items": [
+    {
+      "title": "CPC Polar Stratosphere - OMPS S.H. Total Ozone Analysis",
+      "category": "map",
+      "image": "images/20261224_124058_cpc-polar-stratosphere-omps-s-h-total-ozone-analysis_121ee1fb.jpg",
+      "md5": "121ee1fb0d2940cb008304b9dd27a17b",
+      "updated_at": "2026-12-24T12:40:58Z"
+    },
     {
       "title": "CPC Stratospheric Intrusion GFS 0h - O3MR 400 hPa (NA)",
       "category": "map",
