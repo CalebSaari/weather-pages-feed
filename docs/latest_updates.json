@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:26:18Z",
+  "updated_at": "2026-12-24T12:26:20Z",
   "items": [
+    {
+      "title": "NOHRSC 24-Hr SWE Change - Today (Dec 24)",
+      "category": "map",
+      "image": "images/20261224_122620_nohrsc-24-hr-swe-change-today-dec-24_35aa2d30.jpg",
+      "md5": "35aa2d3016be0be08e7d35c740491a8e",
+      "updated_at": "2026-12-24T12:26:20Z"
+    },
     {
       "title": "NOHRSC 24-Hr Average Temp - Today (Dec 24)",
       "category": "map",
