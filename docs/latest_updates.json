@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:28:51Z",
+  "updated_at": "2026-12-24T12:28:54Z",
   "items": [
+    {
+      "title": "GLERL Latest Daily Great Lakes Ice Cover Map",
+      "category": "map",
+      "image": "images/20261224_122854_glerl-latest-daily-great-lakes-ice-cover-map_6b867e21.jpg",
+      "md5": "6b867e21d1bcfb9c8cb0eff684646ee1",
+      "updated_at": "2026-12-24T12:28:54Z"
+    },
     {
       "title": "NWS ASIP Sea Surface Temperature - Cook Inlet",
       "category": "map",
