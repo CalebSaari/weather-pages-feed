@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:31:09Z",
+  "updated_at": "2026-12-24T12:31:11Z",
   "items": [
+    {
+      "title": "National Wet Bulb Globe Temperature Forecast",
+      "category": "map",
+      "image": "images/20261224_123111_national-wet-bulb-globe-temperature-forecast_01e1c5e3.jpg",
+      "md5": "01e1c5e365d21943fabd6f0e9a030659",
+      "updated_at": "2026-12-24T12:31:11Z"
+    },
     {
       "title": "National HeatRisk Forecast",
       "category": "map",
