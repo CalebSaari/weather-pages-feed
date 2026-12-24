@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T04:19:36Z",
+  "updated_at": "2026-12-24T04:19:38Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Upper Air) - Deep Moist Convergence",
+      "category": "map",
+      "image": "images/20261224_041938_spc-mesoanalysis-0h-upper-air-deep-moist-convergence_8b470ab7.jpg",
+      "md5": "8b470ab79ed0bfdca40b3421a10a6701",
+      "updated_at": "2026-12-24T04:19:38Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Upper Air) - 300mb Analysis",
       "category": "map",
