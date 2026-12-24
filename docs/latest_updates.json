@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:24:37Z",
+  "updated_at": "2026-12-24T13:24:40Z",
   "items": [
+    {
+      "title": "ECMWF Charts - AIFS Single: Wind and Geopotential Heights",
+      "category": "map",
+      "image": "images/20261224_132440_ecmwf-charts-aifs-single-wind-and-geopotential-heights_b75dce20.jpg",
+      "md5": "b75dce20f9205e12ab1cc7dcb9758b76",
+      "updated_at": "2026-12-24T13:24:40Z"
+    },
     {
       "title": "ECMWF Charts - AIFS Single: 2 m Temperature and 10 m Wind",
       "category": "map",
