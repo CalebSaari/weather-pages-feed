@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:02:20Z",
+  "updated_at": "2026-12-24T13:02:22Z",
   "items": [
+    {
+      "title": "C3S Seasonal - ECMWF sea ice concentration 1-month",
+      "category": "graph",
+      "image": "images/20261224_130222_c3s-seasonal-ecmwf-sea-ice-concentration-1-month_42fe594c.jpg",
+      "md5": "42fe594cca8e2651b4274fe54f44d785",
+      "updated_at": "2026-12-24T13:02:22Z"
+    },
     {
       "title": "C3S Seasonal - ECMWF precipitation 3-month",
       "category": "map",
