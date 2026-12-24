@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:25:39Z",
+  "updated_at": "2026-12-24T13:25:42Z",
   "items": [
+    {
+      "title": "NMC CMA Sand & Dust (ASDF-Beijing) (1)",
+      "category": "map",
+      "image": "images/20261224_132542_nmc-cma-sand-dust-asdf-beijing-1_d3186f7a.jpg",
+      "md5": "d3186f7a644e88213bd10c463a21b599",
+      "updated_at": "2026-12-24T13:25:42Z"
+    },
     {
       "title": "NMC CMA Severe Weather - SWFDP-CA (6)",
       "category": "map",
