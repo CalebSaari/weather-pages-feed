@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:37:12Z",
+  "updated_at": "2026-12-24T12:37:15Z",
   "items": [
+    {
+      "title": "OSPO CRW Satellite Bleaching Alerts",
+      "category": "map",
+      "image": "images/20261224_123715_ospo-crw-satellite-bleaching-alerts_b4f2f44d.jpg",
+      "md5": "b4f2f44def1a82a47a2cdb4b2717d22a",
+      "updated_at": "2026-12-24T12:37:15Z"
+    },
     {
       "title": "OSPO 5 km Geo-Polar Blended SST (bdn)",
       "category": "map",
