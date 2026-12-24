@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:03:42Z",
+  "updated_at": "2026-12-24T13:03:45Z",
   "items": [
+    {
+      "title": "CPC NMME Seasonal SST - Atlantic (3Category Prob)",
+      "category": "map",
+      "image": "images/20261224_130345_cpc-nmme-seasonal-sst-atlantic-3category-prob_3812eb8f.jpg",
+      "md5": "3812eb8f4499b21c2cc5d9919a6c9ad6",
+      "updated_at": "2026-12-24T13:03:45Z"
+    },
     {
       "title": "CPC NMME Seasonal SST - Pacific (StdAnom)",
       "category": "map",
