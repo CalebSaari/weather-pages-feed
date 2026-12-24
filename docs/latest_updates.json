@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:26:33Z",
+  "updated_at": "2026-12-24T13:26:37Z",
   "items": [
+    {
+      "title": "SWFDP Ensemble Forecasts Stations - Cambodia (Takeo)",
+      "category": "map",
+      "image": "images/20261224_132637_swfdp-ensemble-forecasts-stations-cambodia-takeo_6c9105cf.jpg",
+      "md5": "6c9105cf567d17872985e281fd6e5379",
+      "updated_at": "2026-12-24T13:26:37Z"
+    },
     {
       "title": "SWFDP Ensemble Forecasts Stations - Lao People's Democratic Republic (Louangphbang)",
       "category": "map",
