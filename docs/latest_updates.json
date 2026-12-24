@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T00:08:41Z",
+  "updated_at": "2026-12-24T00:08:43Z",
   "items": [
+    {
+      "title": "Mexico Observed 24-Hour Snowfall Map",
+      "category": "map",
+      "image": "images/20261224_000843_mexico-observed-24-hour-snowfall-map_177d32ee.jpg",
+      "md5": "177d32ee8d1ff34acfb516c5b0c5b7f5",
+      "updated_at": "2026-12-24T00:08:43Z"
+    },
     {
       "title": "Mexico Observed 24-Hour Rainfall Map",
       "category": "map",
