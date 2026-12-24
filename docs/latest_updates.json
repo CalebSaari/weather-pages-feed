@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:23:25Z",
+  "updated_at": "2026-12-24T13:23:28Z",
   "items": [
+    {
+      "title": "JMA Warm/Cold Season Forecast - Snowfall (Season)",
+      "category": "map",
+      "image": "images/20261224_132328_jma-warm-cold-season-forecast-snowfall-season_50cc85a2.jpg",
+      "md5": "50cc85a2f36ab741ab98abc188368940",
+      "updated_at": "2026-12-24T13:23:28Z"
+    },
     {
       "title": "JMA Warm/Cold Season Forecast - Precipitation (Season)",
       "category": "map",
