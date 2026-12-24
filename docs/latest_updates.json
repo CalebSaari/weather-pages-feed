@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:00:57Z",
+  "updated_at": "2026-12-24T13:01:01Z",
   "items": [
+    {
+      "title": "C3S Seasonal - BOM U10hPa",
+      "category": "map",
+      "image": "images/20261224_130101_c3s-seasonal-bom-u10hpa_4e71f0d9.jpg",
+      "md5": "4e71f0d98004846241e6dec981397fe4",
+      "updated_at": "2026-12-24T13:01:01Z"
+    },
     {
       "title": "C3S Seasonal - BOM T850 1-month",
       "category": "map",
