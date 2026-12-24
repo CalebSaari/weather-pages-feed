@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T04:23:50Z",
+  "updated_at": "2026-12-24T04:23:52Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Winter Weather) - 650-500mb EPVg",
+      "category": "map",
+      "image": "images/20261224_042352_spc-mesoanalysis-0h-winter-weather-650-500mb-epvg_e0acf983.jpg",
+      "md5": "e0acf983f3970c560efe715ac590e544",
+      "updated_at": "2026-12-24T04:23:52Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Winter Weather) - 800-750mb EPVg",
       "category": "map",
