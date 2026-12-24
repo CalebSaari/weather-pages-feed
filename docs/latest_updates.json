@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:10:32Z",
+  "updated_at": "2026-12-24T12:10:34Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Upper Air) - 300mb Jet Circulation",
+      "category": "map",
+      "image": "images/20261224_121034_spc-mesoanalysis-0h-upper-air-300mb-jet-circulation_deab5d1b.jpg",
+      "md5": "deab5d1bba61a803dcb5ed6475746872",
+      "updated_at": "2026-12-24T12:10:34Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Upper Air) - 850-250mb Diff. Divergence",
       "category": "map",
