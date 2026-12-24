@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:38:15Z",
+  "updated_at": "2026-12-24T12:38:18Z",
   "items": [
+    {
+      "title": "CPC Stratosphere GFS 0h Heights - 1 hPa (NH)",
+      "category": "map",
+      "image": "images/20261224_123818_cpc-stratosphere-gfs-0h-heights-1-hpa-nh_94cdcf8e.jpg",
+      "md5": "94cdcf8edc49972a551be752e5dc805d",
+      "updated_at": "2026-12-24T12:38:18Z"
+    },
     {
       "title": "CPC Stratosphere GFS 0h Temperature - 100 hPa (SH)",
       "category": "map",
