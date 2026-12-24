@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:02:11Z",
+  "updated_at": "2026-12-24T13:02:14Z",
   "items": [
+    {
+      "title": "C3S Seasonal - ECMWF U10hPa",
+      "category": "map",
+      "image": "images/20261224_130214_c3s-seasonal-ecmwf-u10hpa_f30730c4.jpg",
+      "md5": "f30730c4f5e4deeb967e72563a823915",
+      "updated_at": "2026-12-24T13:02:14Z"
+    },
     {
       "title": "C3S Seasonal - ECMWF T850 3-month",
       "category": "map",
