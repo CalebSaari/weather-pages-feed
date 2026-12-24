@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:24:11Z",
+  "updated_at": "2026-12-24T13:24:14Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Multi-Parameter EFI (Last 24 Hours)",
+      "category": "map",
+      "image": "images/20261224_132414_ecmwf-charts-multi-parameter-efi-last-24-hours_527c600f.jpg",
+      "md5": "527c600fe2c0b0d2508d8daf9acefb60",
+      "updated_at": "2026-12-24T13:24:14Z"
+    },
     {
       "title": "ECMWF Charts - Surface Characteristics (Soil Moisture / SST)",
       "category": "map",
