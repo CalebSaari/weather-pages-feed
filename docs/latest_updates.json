@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:36:51Z",
+  "updated_at": "2026-12-24T12:36:54Z",
   "items": [
+    {
+      "title": "Ocean Weather Atlantic West 00hr Surface",
+      "category": "map",
+      "image": "images/20261224_123654_ocean-weather-atlantic-west-00hr-surface_d308b184.jpg",
+      "md5": "d308b184634f9442044312aa92d6744e",
+      "updated_at": "2026-12-24T12:36:54Z"
+    },
     {
       "title": "Ocean Weather Pacific Full 00hr Surface",
       "category": "map",
