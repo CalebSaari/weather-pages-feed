@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:24:05Z",
+  "updated_at": "2026-12-24T13:24:08Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Significant Wave Height and Mean Wave Direction",
+      "category": "map",
+      "image": "images/20261224_132408_ecmwf-charts-significant-wave-height-and-mean-wave-direction_40f8cca1.jpg",
+      "md5": "40f8cca179733a13e513e971ba11deee",
+      "updated_at": "2026-12-24T13:24:08Z"
+    },
     {
       "title": "ECMWF Charts - Thermal Comfort Parameters (UTCI)",
       "category": "map",
