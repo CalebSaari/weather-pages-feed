@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:41:04Z",
+  "updated_at": "2026-12-24T12:41:07Z",
   "items": [
+    {
+      "title": "CPC OMPS Total Ozone - Northern Hemisphere (NH)",
+      "category": "map",
+      "image": "images/20261224_124107_cpc-omps-total-ozone-northern-hemisphere-nh_b3413054.jpg",
+      "md5": "b34130541121d985d501e96dc3e6d0d7",
+      "updated_at": "2026-12-24T12:41:07Z"
+    },
     {
       "title": "CPC Polar Stratosphere - North Poleward Eddy Heat Flux (100 hPa)",
       "category": "map",
