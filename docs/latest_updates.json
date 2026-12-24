@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:41:09Z",
+  "updated_at": "2026-12-24T12:58:34Z",
   "items": [
+    {
+      "title": "CPC ENSO - Equatorial Pacific T-Depth Anomalies Animation",
+      "category": "map",
+      "image": "images/20261224_125834_cpc-enso-equatorial-pacific-t-depth-anomalies-animation_c57e38d4.gif",
+      "md5": "c57e38d4c456f2ae8770aafcc31a316f",
+      "updated_at": "2026-12-24T12:58:34Z"
+    },
     {
       "title": "CPC OMPS Total Ozone - Global",
       "category": "map",
