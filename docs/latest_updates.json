@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T19:47:52Z",
+  "updated_at": "2026-12-24T19:51:28Z",
   "items": [
+    {
+      "title": "JMA Hypocenter Distribution Map",
+      "category": "map",
+      "image": "images/20261224_195128_jma-hypocenter-distribution-map_590b6c4b.jpg",
+      "md5": "590b6c4bb98eff9b2234da27ad192d78",
+      "updated_at": "2026-12-24T19:51:28Z"
+    },
     {
       "title": "Guam Wave Height Forecast",
       "category": "map",
