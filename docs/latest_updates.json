@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:23:37Z",
+  "updated_at": "2026-12-24T13:23:39Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Precipitation Type",
+      "category": "map",
+      "image": "images/20261224_132339_ecmwf-charts-precipitation-type_223cbc1a.jpg",
+      "md5": "223cbc1affa92739c9bdb0d913d66b5d",
+      "updated_at": "2026-12-24T13:23:39Z"
+    },
     {
       "title": "ECMWF Charts - Total Accumulated Precipitation",
       "category": "map",
