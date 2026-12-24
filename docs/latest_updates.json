@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:15:42Z",
+  "updated_at": "2026-12-24T12:16:25Z",
   "items": [
+    {
+      "title": "JTWC Western Pacific Significant Tropical Weather Advisory",
+      "category": "map",
+      "image": "images/20261224_121625_jtwc-western-pacific-significant-tropical-weather-advisory_7d0e4eca.jpg",
+      "md5": "7d0e4eca9e302b4612b71219142cf4ed",
+      "updated_at": "2026-12-24T12:16:25Z"
+    },
     {
       "title": "SWFDP Ensemble Forecasts Stations - Thailand (NakhonRatchasima)",
       "category": "map",
