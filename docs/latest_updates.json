@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:24:22Z",
+  "updated_at": "2026-12-24T13:24:25Z",
   "items": [
+    {
+      "title": "ECMWF Charts - EFI CAPE and Shift of Tails",
+      "category": "map",
+      "image": "images/20261224_132425_ecmwf-charts-efi-cape-and-shift-of-tails_95b85d36.jpg",
+      "md5": "95b85d3676da3ddb184a74ad33359981",
+      "updated_at": "2026-12-24T13:24:25Z"
+    },
     {
       "title": "ECMWF Charts - EFI Snowfall and Shift of Tails",
       "category": "map",
