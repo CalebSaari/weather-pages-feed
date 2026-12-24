@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:29:11Z",
+  "updated_at": "2026-12-24T12:29:14Z",
   "items": [
+    {
+      "title": "GLERL Short-Term Ice Forecast (GLCFS) - Lake Superior - USNIC Observed Ice",
+      "category": "map",
+      "image": "images/20261224_122914_glerl-short-term-ice-forecast-glcfs-lake-superior-usnic-obse_09ee9786.jpg",
+      "md5": "09ee9786cec4fccc75ce522b5c917dc2",
+      "updated_at": "2026-12-24T12:29:14Z"
+    },
     {
       "title": "GLERL Short-Term Ice Forecast (GLCFS) - Lake Superior - Ice Velocity",
       "category": "map",
