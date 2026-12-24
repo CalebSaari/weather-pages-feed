@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:20:53Z",
+  "updated_at": "2026-12-24T13:20:57Z",
   "items": [
+    {
+      "title": "ECCC Surface Analysis MSLP (Preliminary - Canada 12z)",
+      "category": "map",
+      "image": "images/20261224_132057_eccc-surface-analysis-mslp-preliminary-canada-12z_a83e2fc6.jpg",
+      "md5": "a83e2fc61ae494c58db9fbe557fc9b19",
+      "updated_at": "2026-12-24T13:20:57Z"
+    },
     {
       "title": "ECCC Surface Analysis MSLP (Preliminary - Canada 06z)",
       "category": "map",
