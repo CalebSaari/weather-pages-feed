@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:15:39Z",
+  "updated_at": "2026-12-24T12:15:42Z",
   "items": [
+    {
+      "title": "SWFDP Ensemble Forecasts Stations - Thailand (NakhonRatchasima)",
+      "category": "map",
+      "image": "images/20261224_121542_swfdp-ensemble-forecasts-stations-thailand-nakhonratchasima_b466dbc1.jpg",
+      "md5": "b466dbc1564aeaed6b745669933e3428",
+      "updated_at": "2026-12-24T12:15:42Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Beta) - PW * 3kmRH",
       "category": "map",
