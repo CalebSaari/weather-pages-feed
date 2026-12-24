@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T19:30:30Z",
+  "updated_at": "2026-12-24T19:30:33Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Composite Indices) - Craven/Brooks Sgfnt Severe",
+      "category": "map",
+      "image": "images/20261224_193033_spc-mesoanalysis-0h-composite-indices-craven-brooks-sgfnt-se_760e4585.jpg",
+      "md5": "760e4585444ddda5dcab89f6c0acb181",
+      "updated_at": "2026-12-24T19:30:33Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Composite Indices) - Derecho Composite",
       "category": "map",
