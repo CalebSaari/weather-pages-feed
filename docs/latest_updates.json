@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:03:51Z",
+  "updated_at": "2026-12-24T13:08:15Z",
   "items": [
+    {
+      "title": "JMA Earthquake Information (Seismic Intensity Map)",
+      "category": "map",
+      "image": "images/20261224_130815_jma-earthquake-information-seismic-intensity-map_ef9d46ed.jpg",
+      "md5": "ef9d46ed868635b48c9dcba60a095b94",
+      "updated_at": "2026-12-24T13:08:15Z"
+    },
     {
       "title": "CPC NMME Seasonal 2m Temp - CAM&Caribbean (3Category Prob)",
       "category": "map",
