@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:01:04Z",
+  "updated_at": "2026-12-24T13:01:06Z",
   "items": [
+    {
+      "title": "C3S Seasonal - CMCC 10m wind speed 3-month",
+      "category": "map",
+      "image": "images/20261224_130106_c3s-seasonal-cmcc-10m-wind-speed-3-month_92e94c07.jpg",
+      "md5": "92e94c07a1142f0dec37d8c8ef69576f",
+      "updated_at": "2026-12-24T13:01:06Z"
+    },
     {
       "title": "C3S Seasonal - BOM precipitation 1-month",
       "category": "map",
