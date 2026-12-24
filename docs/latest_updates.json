@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:22:21Z",
+  "updated_at": "2026-12-24T13:22:24Z",
   "items": [
+    {
+      "title": "JMA AMeDAS Map - Temperature",
+      "category": "map",
+      "image": "images/20261224_132224_jma-amedas-map-temperature_025a149b.jpg",
+      "md5": "025a149beabbae99d3441d65b6fcb213",
+      "updated_at": "2026-12-24T13:22:24Z"
+    },
     {
       "title": "JMA UV Index Forecast Map",
       "category": "map",
