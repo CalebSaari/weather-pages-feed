@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:26:53Z",
+  "updated_at": "2026-12-24T12:26:56Z",
   "items": [
+    {
+      "title": "WPC 72-Hour Ice Forecast - Expected Amount",
+      "category": "map",
+      "image": "images/20261224_122656_wpc-72-hour-ice-forecast-expected-amount_3052e583.jpg",
+      "md5": "3052e58365705f3ee9244bd34861c524",
+      "updated_at": "2026-12-24T12:26:56Z"
+    },
     {
       "title": "NOHRSC 24-Hr Non-Snow Precip - Yesterday (Dec 23)",
       "category": "map",
