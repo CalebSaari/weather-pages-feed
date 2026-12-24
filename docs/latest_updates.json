@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:37:07Z",
+  "updated_at": "2026-12-24T12:37:10Z",
   "items": [
+    {
+      "title": "OSPO Coral Bleaching 5km Portal",
+      "category": "map",
+      "image": "images/20261224_123710_ospo-coral-bleaching-5km-portal_411a7982.jpg",
+      "md5": "411a79828dc7281f48e9e12f4fe3a9da",
+      "updated_at": "2026-12-24T12:37:10Z"
+    },
     {
       "title": "Puerto Rico Wave Height Forecast",
       "category": "map",
