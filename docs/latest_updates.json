@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:28:39Z",
+  "updated_at": "2026-12-24T12:28:41Z",
   "items": [
+    {
+      "title": "NWS ASIP Regional - Ice Stage",
+      "category": "map",
+      "image": "images/20261224_122841_nws-asip-regional-ice-stage_25b9e2cc.jpg",
+      "md5": "25b9e2cca61d43ca9c50d32e31c2232b",
+      "updated_at": "2026-12-24T12:28:41Z"
+    },
     {
       "title": "NWS ASIP Regional - Ice Concentration",
       "category": "graph",
