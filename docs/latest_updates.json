@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T19:43:20Z",
+  "updated_at": "2026-12-24T19:43:22Z",
   "items": [
+    {
+      "title": "National Low-Level Wind Shear Distance Forecast",
+      "category": "map",
+      "image": "images/20261224_194322_national-low-level-wind-shear-distance-forecast_5697cb9d.jpg",
+      "md5": "5697cb9d0360d8257e9d269b5765abd4",
+      "updated_at": "2026-12-24T19:43:22Z"
+    },
     {
       "title": "National Low-Level Wind Shear Wind Direction Forecast",
       "category": "map",
