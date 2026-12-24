@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:28:28Z",
+  "updated_at": "2026-12-24T12:28:30Z",
   "items": [
+    {
+      "title": "NWS ASIP Zoomable Map - Ice Concentration (CT)",
+      "category": "graph",
+      "image": "images/20261224_122830_nws-asip-zoomable-map-ice-concentration-ct_33436fbc.jpg",
+      "md5": "33436fbc926a265d41cd323d4717ce67",
+      "updated_at": "2026-12-24T12:28:30Z"
+    },
     {
       "title": "Alaska Trimmed Total Snow Amount Forecast",
       "category": "map",
