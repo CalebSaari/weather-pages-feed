@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:29:27Z",
+  "updated_at": "2026-12-24T12:29:30Z",
   "items": [
+    {
+      "title": "GLERL Short-Term Ice Forecast (GLCFS) - Lake Erie - Ice Velocity",
+      "category": "map",
+      "image": "images/20261224_122930_glerl-short-term-ice-forecast-glcfs-lake-erie-ice-velocity_1dac40af.jpg",
+      "md5": "1dac40afb234f6f1135a07a7cde737d8",
+      "updated_at": "2026-12-24T12:29:30Z"
+    },
     {
       "title": "GLERL Short-Term Ice Forecast (GLCFS) - Lakes Michigan & Huron - Ice Thickness (3)",
       "category": "map",
