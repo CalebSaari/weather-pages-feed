@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:28:33Z",
+  "updated_at": "2026-12-24T13:28:36Z",
   "items": [
+    {
+      "title": "NHC Marine Mexico Pacific - Wind 50m (kt) - Image",
+      "category": "map",
+      "image": "images/20261224_132836_nhc-marine-mexico-pacific-wind-50m-kt-image_b7cb3a86.jpg",
+      "md5": "b7cb3a86e994a8afe0d622ff7d95c751",
+      "updated_at": "2026-12-24T13:28:36Z"
+    },
     {
       "title": "NHC Marine Mexico Pacific - Wind 30m (kt) - Barbs",
       "category": "map",
