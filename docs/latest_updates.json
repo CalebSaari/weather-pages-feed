@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:22:39Z",
+  "updated_at": "2026-12-24T13:22:42Z",
   "items": [
+    {
+      "title": "JMA 1-Month Forecast - Temperature (1-Month)",
+      "category": "map",
+      "image": "images/20261224_132242_jma-1-month-forecast-temperature-1-month_291b9058.jpg",
+      "md5": "291b9058def89c3732f18a0bc3969f31",
+      "updated_at": "2026-12-24T13:22:42Z"
+    },
     {
       "title": "JMA AMeDAS Map - Humidity",
       "category": "map",
