@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T19:32:26Z",
+  "updated_at": "2026-12-24T19:32:29Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Classic) - Total Totals",
+      "category": "map",
+      "image": "images/20261224_193229_spc-mesoanalysis-0h-classic-total-totals_d14b6d1b.jpg",
+      "md5": "d14b6d1b5383b7f5f6d2d3b00e30499b",
+      "updated_at": "2026-12-24T19:32:29Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Fire Weather) - LCL-LFC Mean RH (Fire Wx Version)",
       "category": "map",
