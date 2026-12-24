@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:28:48Z",
+  "updated_at": "2026-12-24T13:28:51Z",
   "items": [
+    {
+      "title": "NHC Marine Mexico Pacific - Hazards - Image",
+      "category": "map",
+      "image": "images/20261224_132851_nhc-marine-mexico-pacific-hazards-image_3d955ab9.jpg",
+      "md5": "3d955ab9e3798a7b6bbead1ac751e5e5",
+      "updated_at": "2026-12-24T13:28:51Z"
+    },
     {
       "title": "NHC Marine Mexico Pacific - Wave Height (m) - Contour",
       "category": "map",
