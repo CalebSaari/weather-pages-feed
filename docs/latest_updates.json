@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T19:30:20Z",
+  "updated_at": "2026-12-24T19:30:23Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Composite Indices) - SARS Hail Size",
+      "category": "map",
+      "image": "images/20261224_193023_spc-mesoanalysis-0h-composite-indices-sars-hail-size_6ddf9d47.jpg",
+      "md5": "6ddf9d47dba4c0efa74b0aaf212dfb8b",
+      "updated_at": "2026-12-24T19:30:23Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Composite Indices) - Sgfnt Hail",
       "category": "map",
