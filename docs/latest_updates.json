@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:40:58Z",
+  "updated_at": "2026-12-24T12:41:01Z",
   "items": [
+    {
+      "title": "CPC Polar Stratosphere - South Poleward Eddy Heat Flux (100 hPa)",
+      "category": "map",
+      "image": "images/20261224_124101_cpc-polar-stratosphere-south-poleward-eddy-heat-flux-100-hpa_5cc34c97.jpg",
+      "md5": "5cc34c972377ef9904d6ee731b21caf7",
+      "updated_at": "2026-12-24T12:41:01Z"
+    },
     {
       "title": "CPC Polar Stratosphere - OMPS S.H. Total Ozone Analysis",
       "category": "map",
