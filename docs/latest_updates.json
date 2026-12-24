@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:00:45Z",
+  "updated_at": "2026-12-24T13:00:48Z",
   "items": [
+    {
+      "title": "C3S Seasonal - BOM 10m wind speed 1-month",
+      "category": "map",
+      "image": "images/20261224_130048_c3s-seasonal-bom-10m-wind-speed-1-month_c73d9765.jpg",
+      "md5": "c73d97654651cf3bfd6d923f40740127",
+      "updated_at": "2026-12-24T13:00:48Z"
+    },
     {
       "title": "CPC NMME Seasonal Probability SST Forecast for USAPI - sst1",
       "category": "map",
