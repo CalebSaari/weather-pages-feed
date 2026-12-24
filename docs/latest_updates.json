@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:26:02Z",
+  "updated_at": "2026-12-24T13:26:05Z",
   "items": [
+    {
+      "title": "SWFDP CMA-GFS - 2m Temp + MSLP",
+      "category": "map",
+      "image": "images/20261224_132605_swfdp-cma-gfs-2m-temp-mslp_e99a495b.jpg",
+      "md5": "e99a495b099fb82a62ef7fbafd9c8b6e",
+      "updated_at": "2026-12-24T13:26:05Z"
+    },
     {
       "title": "SWFDP CMA-GFS - Accumulated Precipitation + MSLP",
       "category": "map",
