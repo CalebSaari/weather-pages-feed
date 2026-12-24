@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T12:31:31Z",
+  "updated_at": "2026-12-24T12:31:34Z",
   "items": [
+    {
+      "title": "National Visibility Forecast",
+      "category": "map",
+      "image": "images/20261224_123134_national-visibility-forecast_c747be87.jpg",
+      "md5": "c747be873dad8e550f339761cb096ad5",
+      "updated_at": "2026-12-24T12:31:34Z"
+    },
     {
       "title": "National Ceiling Height Forecast",
       "category": "map",
