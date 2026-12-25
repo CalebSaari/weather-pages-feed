@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T12:17:00Z",
+  "updated_at": "2026-12-25T12:17:03Z",
   "items": [
+    {
+      "title": "VolcanoTracker - Santorini / Thera (Greece)",
+      "category": "map",
+      "image": "images/20261225_121703_volcanotracker-santorini-thera-greece_ae6a8e8e.jpg",
+      "md5": "ae6a8e8e53668497a41a24f3aeb674de",
+      "updated_at": "2026-12-25T12:17:03Z"
+    },
     {
       "title": "VolcanoTracker - Stromboli (Italy)",
       "category": "map",
