@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T11:49:48Z",
+  "updated_at": "2026-12-25T11:49:51Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Wind Shear) - Bulk Shear - Sfc-1km",
+      "category": "map",
+      "image": "images/20261225_114951_spc-mesoanalysis-0h-wind-shear-bulk-shear-sfc-1km_98aecb85.jpg",
+      "md5": "98aecb8525a139d702fa745e97d6421e",
+      "updated_at": "2026-12-25T11:49:51Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Wind Shear) - Bulk Shear - Effective",
       "category": "map",
