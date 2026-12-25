@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T23:36:23Z",
+  "updated_at": "2026-12-25T23:36:25Z",
   "items": [
+    {
+      "title": "Hawaii Minimum Relative Humidity Forecast",
+      "category": "map",
+      "image": "images/20261225_233625_hawaii-minimum-relative-humidity-forecast_dd84f25c.jpg",
+      "md5": "dd84f25c9bf815a901e3cc2966871767",
+      "updated_at": "2026-12-25T23:36:25Z"
+    },
     {
       "title": "Hawaii Minimum Temperature Forecast",
       "category": "map",
