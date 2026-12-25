@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T00:37:33Z",
+  "updated_at": "2026-12-25T00:38:40Z",
   "items": [
+    {
+      "title": "National 24-Hour Fire Weather Probability Forecast",
+      "category": "map",
+      "image": "images/20261225_003840_national-24-hour-fire-weather-probability-forecast_788ab766.jpg",
+      "md5": "788ab7665c485d5a8b68a54707032f42",
+      "updated_at": "2026-12-25T00:38:40Z"
+    },
     {
       "title": "NWS Watch, Warning, Advisory Display Map (US)",
       "category": "map",
