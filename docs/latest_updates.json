@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T23:23:12Z",
+  "updated_at": "2026-12-25T23:23:14Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Thermodynamics) - LCL-LFC Mean RH",
+      "category": "map",
+      "image": "images/20261225_232314_spc-mesoanalysis-0h-thermodynamics-lcl-lfc-mean-rh_217571ad.jpg",
+      "md5": "217571ada0be8ed1ba933887e6ee3db4",
+      "updated_at": "2026-12-25T23:23:14Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Thermodynamics) - LFC Height",
       "category": "map",
