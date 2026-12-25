@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T12:16:40Z",
+  "updated_at": "2026-12-25T12:16:43Z",
   "items": [
+    {
+      "title": "JMA Earthquake Information (Seismic Intensity Map)",
+      "category": "map",
+      "image": "images/20261225_121643_jma-earthquake-information-seismic-intensity-map_70f89cd5.jpg",
+      "md5": "70f89cd510c0b70a7acdf84aeec84d70",
+      "updated_at": "2026-12-25T12:16:43Z"
+    },
     {
       "title": "Tertremo Live Earthquake Map",
       "category": "map",
