@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T11:52:31Z",
+  "updated_at": "2026-12-25T11:52:34Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Heavy Rain) - 925-850mb Moisture Transport",
+      "category": "map",
+      "image": "images/20261225_115234_spc-mesoanalysis-0h-heavy-rain-925-850mb-moisture-transport_2dd0dd06.jpg",
+      "md5": "2dd0dd06d917e840c3c4dbf8bcf378af",
+      "updated_at": "2026-12-25T11:52:34Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Heavy Rain) - 925mb Moisture Transport",
       "category": "map",
