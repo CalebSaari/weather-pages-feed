@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T23:20:37Z",
+  "updated_at": "2026-12-25T23:20:39Z",
   "items": [
+    {
+      "title": "SPC Wind Prob",
+      "category": "map",
+      "image": "images/20261225_232039_spc-wind-prob_22406329.jpg",
+      "md5": "22406329641d69af96e2c58d01e01f52",
+      "updated_at": "2026-12-25T23:20:39Z"
+    },
     {
       "title": "SPC Tornado Prob",
       "category": "map",
