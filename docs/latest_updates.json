@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T00:23:09Z",
+  "updated_at": "2026-12-25T00:23:12Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Composite Indices) - Critical Angle",
+      "category": "map",
+      "image": "images/20261225_002312_spc-mesoanalysis-0h-composite-indices-critical-angle_64fe31f0.jpg",
+      "md5": "64fe31f021047cecbeb13bfe30cf7a25",
+      "updated_at": "2026-12-25T00:23:12Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Composite Indices) - VGP - Sfc-3km",
       "category": "map",
