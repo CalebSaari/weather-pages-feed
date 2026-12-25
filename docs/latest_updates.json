@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T18:43:55Z",
+  "updated_at": "2026-12-25T23:19:24Z",
   "items": [
+    {
+      "title": "SPC Day 1 Text Outlook",
+      "category": "discussion",
+      "image": "images/20261225_231924_spc-day-1-text-outlook_e563b083.jpg",
+      "md5": "e563b083fb3a364d30595345f30572ac",
+      "updated_at": "2026-12-25T23:19:24Z"
+    },
     {
       "title": "JMA Volcanic Warnings Map",
       "category": "map",
