@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T23:37:57Z",
+  "updated_at": "2026-12-25T23:37:59Z",
   "items": [
+    {
+      "title": "OSPO SST Contour - Washington/Oregon Coast (Filled Contour)",
+      "category": "map",
+      "image": "images/20261225_233759_ospo-sst-contour-washington-oregon-coast-filled-contour_33887cc0.jpg",
+      "md5": "33887cc0e92f9af38fd5053c7190cfaa",
+      "updated_at": "2026-12-25T23:37:59Z"
+    },
     {
       "title": "National 24-Hour Evapotranspiration Departure Forecast",
       "category": "map",
