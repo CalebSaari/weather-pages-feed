@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T23:19:33Z",
+  "updated_at": "2026-12-25T23:19:36Z",
   "items": [
+    {
+      "title": "WPC Alaska Extended Forecast Discussion",
+      "category": "discussion",
+      "image": "images/20261225_231936_wpc-alaska-extended-forecast-discussion_97b5cd7f.jpg",
+      "md5": "97b5cd7f82fa230bf1a15439a2ebff0f",
+      "updated_at": "2026-12-25T23:19:36Z"
+    },
     {
       "title": "WPC Extended Forecast Discussion",
       "category": "discussion",
