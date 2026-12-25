@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T00:45:55Z",
+  "updated_at": "2026-12-25T00:48:57Z",
   "items": [
+    {
+      "title": "ECCC Surface Analysis MSLP (Complete - Northern Hemisphere 18z)",
+      "category": "map",
+      "image": "images/20261225_004857_eccc-surface-analysis-mslp-complete-northern-hemisphere-18z_4ffc188b.jpg",
+      "md5": "4ffc188bec9f6aa781733be115b6d374",
+      "updated_at": "2026-12-25T00:48:57Z"
+    },
     {
       "title": "WMO Severe Weather Information Centre 3.0 - Global Warnings & TC Map",
       "category": "map",
