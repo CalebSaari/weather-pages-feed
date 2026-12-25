@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T11:48:34Z",
+  "updated_at": "2026-12-25T11:48:37Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Upper Air) - 850-250mb Diff. Divergence",
+      "category": "map",
+      "image": "images/20261225_114837_spc-mesoanalysis-0h-upper-air-850-250mb-diff-divergence_545d8090.jpg",
+      "md5": "545d80902892f090e950bd6021ce3daf",
+      "updated_at": "2026-12-25T11:48:37Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Upper Air) - 400-250mb Pot. Vorticity Advection",
       "category": "map",
