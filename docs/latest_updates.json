@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T04:14:30Z",
+  "updated_at": "2026-12-25T04:14:32Z",
   "items": [
+    {
+      "title": "WPC 72-Hour Ice Forecast - 75th Percentile",
+      "category": "map",
+      "image": "images/20261225_041432_wpc-72-hour-ice-forecast-75th-percentile_6e0b29fa.jpg",
+      "md5": "6e0b29fae17fbf49025d748aa48ac8e9",
+      "updated_at": "2026-12-25T04:14:32Z"
+    },
     {
       "title": "WPC 72-Hour Ice Forecast - 50th Percentile",
       "category": "map",
