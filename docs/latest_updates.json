@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T04:10:20Z",
+  "updated_at": "2026-12-25T04:10:22Z",
   "items": [
+    {
+      "title": "WPC Hawaii 72-Hour QPF - At least 0.01 inches",
+      "category": "map",
+      "image": "images/20261225_041022_wpc-hawaii-72-hour-qpf-at-least-0-01-inches_f2e70fa2.jpg",
+      "md5": "f2e70fa257065a9cfc0e7f7c8a7670f5",
+      "updated_at": "2026-12-25T04:10:22Z"
+    },
     {
       "title": "WPC Hawaii 72-Hour QPF - 75th Percentile",
       "category": "map",
