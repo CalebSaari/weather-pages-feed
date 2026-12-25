@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T18:11:51Z",
+  "updated_at": "2026-12-25T18:11:53Z",
   "items": [
+    {
+      "title": "Cyclocane Tropical Weather Outlook - Eastern Pacific",
+      "category": "map",
+      "image": "images/20261225_181153_cyclocane-tropical-weather-outlook-eastern-pacific_4acddd0d.jpg",
+      "md5": "4acddd0d7c2f96d8c7188c85582c7af2",
+      "updated_at": "2026-12-25T18:11:53Z"
+    },
     {
       "title": "WPC ERO Discussion",
       "category": "discussion",
