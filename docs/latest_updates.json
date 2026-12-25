@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T11:59:25Z",
+  "updated_at": "2026-12-25T11:59:28Z",
   "items": [
+    {
+      "title": "WPC 72-Hour QPF - At least 0.1 inches",
+      "category": "map",
+      "image": "images/20261225_115928_wpc-72-hour-qpf-at-least-0-1-inches_3f600b31.jpg",
+      "md5": "3f600b315cd14be14f928a11d80b3d25",
+      "updated_at": "2026-12-25T11:59:28Z"
+    },
     {
       "title": "WPC 72-Hour QPF - At least 0.01 inches",
       "category": "map",
