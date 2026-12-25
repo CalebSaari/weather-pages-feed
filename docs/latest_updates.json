@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T04:07:22Z",
+  "updated_at": "2026-12-25T04:07:25Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Beta) - SHERBE",
+      "category": "map",
+      "image": "images/20261225_040725_spc-mesoanalysis-0h-beta-sherbe_1bcba87d.jpg",
+      "md5": "1bcba87dfeb0027eb75d2fe74de5b3ca",
+      "updated_at": "2026-12-25T04:07:25Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Classic) - Showalter Index",
       "category": "map",
