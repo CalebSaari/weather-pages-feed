@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T04:03:20Z",
+  "updated_at": "2026-12-25T04:03:22Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Upper Air) - 12-Hour 500mb Height Change",
+      "category": "map",
+      "image": "images/20261225_040322_spc-mesoanalysis-0h-upper-air-12-hour-500mb-height-change_4db8c5a0.jpg",
+      "md5": "4db8c5a05184d7a1e479c3639e443f4d",
+      "updated_at": "2026-12-25T04:03:22Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Upper Air) - 300mb Jet Circulation",
       "category": "map",
