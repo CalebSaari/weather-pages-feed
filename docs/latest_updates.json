@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T00:18:57Z",
+  "updated_at": "2026-12-25T00:19:00Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Surface) - 3-Hour 100mb Mixing Ratio Change",
+      "category": "map",
+      "image": "images/20261225_001900_spc-mesoanalysis-0h-surface-3-hour-100mb-mixing-ratio-change_eabfb1cb.jpg",
+      "md5": "eabfb1cbee4a3145f3cfaec53df79fe0",
+      "updated_at": "2026-12-25T00:19:00Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Surface) - 3-Hour Dwpt Change",
       "category": "map",
