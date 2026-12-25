@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T18:15:39Z",
+  "updated_at": "2026-12-25T18:15:41Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Thermodynamics) - CAPE - Most-Unstable / LPL Height",
+      "category": "map",
+      "image": "images/20261225_181541_spc-mesoanalysis-0h-thermodynamics-cape-most-unstable-lpl-he_9b021d65.jpg",
+      "md5": "9b021d65dba50f929f6f56714851b2d5",
+      "updated_at": "2026-12-25T18:15:41Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Thermodynamics) - CAPE - 100mb Mixed-Layer",
       "category": "map",
