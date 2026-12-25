@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T04:01:48Z",
+  "updated_at": "2026-12-25T04:01:51Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Surface) - MSL Pressure/Wind",
+      "category": "map",
+      "image": "images/20261225_040151_spc-mesoanalysis-0h-surface-msl-pressure-wind_d261277b.jpg",
+      "md5": "d261277b20043bd15a41ab915b92d113",
+      "updated_at": "2026-12-25T04:01:51Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Observations) - Radar Base Reflectivity",
       "category": "map",
