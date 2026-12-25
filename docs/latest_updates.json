@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T23:35:49Z",
+  "updated_at": "2026-12-25T23:35:51Z",
   "items": [
+    {
+      "title": "National Sky Cover Forecast",
+      "category": "map",
+      "image": "images/20261225_233551_national-sky-cover-forecast_2352b219.jpg",
+      "md5": "2352b21945b6ca5e25bd85fab3e458ad",
+      "updated_at": "2026-12-25T23:35:51Z"
+    },
     {
       "title": "National Wet Bulb Globe Temperature Forecast",
       "category": "map",
