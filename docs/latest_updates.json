@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T12:20:07Z",
+  "updated_at": "2026-12-25T12:20:10Z",
   "items": [
+    {
+      "title": "Compiled Global Weather Maps Hub (All Regions)",
+      "category": "map",
+      "image": "images/20261225_122010_compiled-global-weather-maps-hub-all-regions_c66f4977.jpg",
+      "md5": "c66f49774a0100924b405fc62fbc2c9a",
+      "updated_at": "2026-12-25T12:20:10Z"
+    },
     {
       "title": "ECCC Sea Ice Cover Analysis",
       "category": "map",
