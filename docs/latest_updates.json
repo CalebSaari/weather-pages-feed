@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T23:20:57Z",
+  "updated_at": "2026-12-25T23:20:59Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Observations) - Surface Observations",
+      "category": "map",
+      "image": "images/20261225_232059_spc-mesoanalysis-0h-observations-surface-observations_01829131.jpg",
+      "md5": "018291310ed038582acbd2122c88cc24",
+      "updated_at": "2026-12-25T23:20:59Z"
+    },
     {
       "title": "National Extreme Tornado Probability Forecast",
       "category": "map",
