@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T12:05:34Z",
+  "updated_at": "2026-12-25T12:06:29Z",
   "items": [
+    {
+      "title": "WPC Short Range Forecast (94fndfd)",
+      "category": "map",
+      "image": "images/20261225_120629_wpc-short-range-forecast-94fndfd_2aed6201.jpg",
+      "md5": "2aed62014812c9a074d15cdc5c0ec813",
+      "updated_at": "2026-12-25T12:06:29Z"
+    },
     {
       "title": "Hawaii Snow Amount Forecast",
       "category": "map",
