@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T23:24:56Z",
+  "updated_at": "2026-12-25T23:24:58Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Composite Indices) - Enhanced Stretching Potential",
+      "category": "map",
+      "image": "images/20261225_232458_spc-mesoanalysis-0h-composite-indices-enhanced-stretching-po_608a191e.jpg",
+      "md5": "608a191e141b647b9e5c792a2071ee35",
+      "updated_at": "2026-12-25T23:24:58Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Composite Indices) - Microburst Composite",
       "category": "map",
