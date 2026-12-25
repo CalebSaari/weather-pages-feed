@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T00:49:23Z",
+  "updated_at": "2026-12-25T00:49:25Z",
   "items": [
+    {
+      "title": "Japan Observed 24-Hour Rainfall Map",
+      "category": "map",
+      "image": "images/20261225_004925_japan-observed-24-hour-rainfall-map_b2459a65.jpg",
+      "md5": "b2459a653e4395f8d13f301e8eb7bfbd",
+      "updated_at": "2026-12-25T00:49:25Z"
+    },
     {
       "title": "Mexico Observed 24-Hour Snowfall Map",
       "category": "map",
