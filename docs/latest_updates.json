@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T00:19:59Z",
+  "updated_at": "2026-12-25T00:20:02Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Upper Air) - 400-250mb Pot. Vorticity Advection",
+      "category": "map",
+      "image": "images/20261225_002002_spc-mesoanalysis-0h-upper-air-400-250mb-pot-vorticity-advect_0f1367ea.jpg",
+      "md5": "0f1367ea65ec87db8a2d46e241259938",
+      "updated_at": "2026-12-25T00:20:02Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Upper Air) - 700-400mb Diff. Vorticity Advection",
       "category": "map",
