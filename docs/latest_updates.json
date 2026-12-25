@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T00:36:52Z",
+  "updated_at": "2026-12-25T00:36:55Z",
   "items": [
+    {
+      "title": "Alaska Trimmed Minimum Temperature Forecast",
+      "category": "map",
+      "image": "images/20261225_003655_alaska-trimmed-minimum-temperature-forecast_9847abae.jpg",
+      "md5": "9847abaea30bf330743c214184483acf",
+      "updated_at": "2026-12-25T00:36:55Z"
+    },
     {
       "title": "Alaska Trimmed Maximum Temperature Forecast",
       "category": "map",
