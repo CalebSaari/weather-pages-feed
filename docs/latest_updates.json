@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T18:20:06Z",
+  "updated_at": "2026-12-25T18:20:09Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Beta) - PW * 3kmRH",
+      "category": "map",
+      "image": "images/20261225_182009_spc-mesoanalysis-0h-beta-pw-3kmrh_0623c4db.jpg",
+      "md5": "0623c4db7f7899ae640c03ab7224d660",
+      "updated_at": "2026-12-25T18:20:09Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Beta) - Prob EF4+ (Conditional on RM Supercell)",
       "category": "map",
