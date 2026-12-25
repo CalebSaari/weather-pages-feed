@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T12:06:56Z",
+  "updated_at": "2026-12-25T12:06:58Z",
   "items": [
+    {
+      "title": "National 50-Knot Cumulative Wind Speed Probability Forecast",
+      "category": "map",
+      "image": "images/20261225_120658_national-50-knot-cumulative-wind-speed-probability-forecast_0ce179a2.jpg",
+      "md5": "0ce179a2182d6bc150eb6a584a325332",
+      "updated_at": "2026-12-25T12:06:58Z"
+    },
     {
       "title": "National 34-Knot Cumulative Wind Speed Probability Forecast",
       "category": "map",
