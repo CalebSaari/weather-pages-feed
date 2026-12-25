@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T00:23:14Z",
+  "updated_at": "2026-12-25T00:23:17Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Multi-Parameter) - Most-Unstable CAPE / Effective Bulk Shear",
+      "category": "map",
+      "image": "images/20261225_002317_spc-mesoanalysis-0h-multi-parameter-most-unstable-cape-effec_d029f28f.jpg",
+      "md5": "d029f28fae093ed7079b2613cd515952",
+      "updated_at": "2026-12-25T00:23:17Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Multi-Parameter) - 100mb Mixed-Layer CAPE / Effective Bulk Shear",
       "category": "map",
