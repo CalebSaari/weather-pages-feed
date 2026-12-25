@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T04:28:05Z",
+  "updated_at": "2026-12-25T04:28:07Z",
   "items": [
+    {
+      "title": "JMA Weather Warnings / Advisories Map",
+      "category": "map",
+      "image": "images/20261225_042807_jma-weather-warnings-advisories-map_d151e980.jpg",
+      "md5": "d151e9803c480a0c79b4056acae85b5c",
+      "updated_at": "2026-12-25T04:28:07Z"
+    },
     {
       "title": "Canada Observed 24-Hour Rainfall Map",
       "category": "map",
