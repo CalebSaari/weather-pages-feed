@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T00:49:33Z",
+  "updated_at": "2026-12-25T00:49:36Z",
   "items": [
+    {
+      "title": "Canada Observed 24-Hour Snowfall Map",
+      "category": "map",
+      "image": "images/20261225_004936_canada-observed-24-hour-snowfall-map_ae46853a.jpg",
+      "md5": "ae46853a4d6ca05a3f5a5d348359b4b0",
+      "updated_at": "2026-12-25T00:49:36Z"
+    },
     {
       "title": "Canada Observed 24-Hour Rainfall Map",
       "category": "map",
