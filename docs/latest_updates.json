@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T18:42:32Z",
+  "updated_at": "2026-12-25T18:42:34Z",
   "items": [
+    {
+      "title": "ECCC Snow Depth Analysis",
+      "category": "map",
+      "image": "images/20261225_184234_eccc-snow-depth-analysis_e7ec31d4.jpg",
+      "md5": "e7ec31d45ec1a27e77b0e601e3efdff4",
+      "updated_at": "2026-12-25T18:42:34Z"
+    },
     {
       "title": "ECCC RDPA 24-Hr Accumulation Prelim (Western Canada 12z)",
       "category": "map",
