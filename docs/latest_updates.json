@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T04:28:00Z",
+  "updated_at": "2026-12-25T04:28:03Z",
   "items": [
+    {
+      "title": "Australia Observed 24-Hour Snowfall Map",
+      "category": "map",
+      "image": "images/20261225_042803_australia-observed-24-hour-snowfall-map_88318822.jpg",
+      "md5": "88318822853dff0432b271f503251641",
+      "updated_at": "2026-12-25T04:28:03Z"
+    },
     {
       "title": "China Observed 24-Hour Rainfall Map",
       "category": "map",
