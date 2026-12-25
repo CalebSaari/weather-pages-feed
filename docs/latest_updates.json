@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T23:19:41Z",
+  "updated_at": "2026-12-25T23:19:43Z",
   "items": [
+    {
+      "title": "Cyclocane Tropical Weather Outlook - South Pacific Ocean",
+      "category": "map",
+      "image": "images/20261225_231943_cyclocane-tropical-weather-outlook-south-pacific-ocean_15dc1d32.jpg",
+      "md5": "15dc1d3262fe73e90b8323624dee0599",
+      "updated_at": "2026-12-25T23:19:43Z"
+    },
     {
       "title": "CPC US Hazards Outlook Discussion",
       "category": "discussion",
