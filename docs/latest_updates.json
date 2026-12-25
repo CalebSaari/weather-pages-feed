@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T11:53:20Z",
+  "updated_at": "2026-12-25T11:53:23Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Winter Weather) - Max Wet Bulb Temperature",
+      "category": "map",
+      "image": "images/20261225_115323_spc-mesoanalysis-0h-winter-weather-max-wet-bulb-temperature_d6b6c704.jpg",
+      "md5": "d6b6c704ef928484aff6aee420751af7",
+      "updated_at": "2026-12-25T11:53:23Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Winter Weather) - Dendritic Growth Layer Depth & RH",
       "category": "map",
