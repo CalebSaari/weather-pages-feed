@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T04:20:27Z",
+  "updated_at": "2026-12-25T04:20:30Z",
   "items": [
+    {
+      "title": "AWC GFA Forecast - Turbulence",
+      "category": "map",
+      "image": "images/20261225_042030_awc-gfa-forecast-turbulence_482d8ba9.jpg",
+      "md5": "482d8ba95274327ee88da1826ff54f1c",
+      "updated_at": "2026-12-25T04:20:30Z"
+    },
     {
       "title": "AWC GFA Forecast - Winds",
       "category": "map",
