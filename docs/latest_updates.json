@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T00:34:03Z",
+  "updated_at": "2026-12-25T00:34:06Z",
   "items": [
+    {
+      "title": "WPC 72-Hour Snowfall Forecast - At least 0.1 inches",
+      "category": "map",
+      "image": "images/20261225_003406_wpc-72-hour-snowfall-forecast-at-least-0-1-inches_a9a26a68.jpg",
+      "md5": "a9a26a68dc96e2058efec67f56b88650",
+      "updated_at": "2026-12-25T00:34:06Z"
+    },
     {
       "title": "WPC 72-Hour Snowfall Forecast - 75th Percentile",
       "category": "map",
