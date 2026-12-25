@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T23:38:01Z",
+  "updated_at": "2026-12-25T23:38:03Z",
   "items": [
+    {
+      "title": "OSPO SST Contour - Washington/Oregon Coast (Filled Contour)",
+      "category": "map",
+      "image": "images/20261225_233803_ospo-sst-contour-washington-oregon-coast-filled-contour_a9a0a9e3.jpg",
+      "md5": "a9a0a9e3f668af4c58a7578b5f25793f",
+      "updated_at": "2026-12-25T23:38:03Z"
+    },
     {
       "title": "OSPO SST Contour - Washington/Oregon Coast (Filled Contour)",
       "category": "map",
