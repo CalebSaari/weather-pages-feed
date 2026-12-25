@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T00:19:18Z",
+  "updated_at": "2026-12-25T00:19:20Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Upper Air) - 300mb Analysis",
+      "category": "map",
+      "image": "images/20261225_001920_spc-mesoanalysis-0h-upper-air-300mb-analysis_42a8ad39.jpg",
+      "md5": "42a8ad39fff9db4b805c5c11482de1ce",
+      "updated_at": "2026-12-25T00:19:20Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Upper Air) - 500mb Analysis",
       "category": "map",
