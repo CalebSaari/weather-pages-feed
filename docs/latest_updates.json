@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T11:47:27Z",
+  "updated_at": "2026-12-25T11:47:30Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Surface) - 3-Hour Dwpt Change",
+      "category": "map",
+      "image": "images/20261225_114730_spc-mesoanalysis-0h-surface-3-hour-dwpt-change_638fe335.jpg",
+      "md5": "638fe335dc859ff7218ccbf7666e4397",
+      "updated_at": "2026-12-25T11:47:30Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Surface) - 3-Hour Temp Change",
       "category": "map",
