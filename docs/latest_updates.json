@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T18:29:52Z",
+  "updated_at": "2026-12-25T18:29:55Z",
   "items": [
+    {
+      "title": "WPC NAM Alaska Surface 1",
+      "category": "map",
+      "image": "images/20261225_182955_wpc-nam-alaska-surface-1_a1451963.jpg",
+      "md5": "a14519631dcc0faf42ddee505d41e65e",
+      "updated_at": "2026-12-25T18:29:55Z"
+    },
     {
       "title": "WPC Surface 90fwbg",
       "category": "map",
