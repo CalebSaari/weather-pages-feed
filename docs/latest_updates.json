@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T18:39:35Z",
+  "updated_at": "2026-12-25T18:39:38Z",
   "items": [
+    {
+      "title": "VolcanoTracker - Mount Merapi (Indonesia)",
+      "category": "map",
+      "image": "images/20261225_183938_volcanotracker-mount-merapi-indonesia_ef923df2.jpg",
+      "md5": "ef923df2aae875c143808a72bec2e004",
+      "updated_at": "2026-12-25T18:39:38Z"
+    },
     {
       "title": "VolcanoTracker - Santorini / Thera (Greece)",
       "category": "map",
