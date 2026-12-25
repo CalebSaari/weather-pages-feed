@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T00:41:06Z",
+  "updated_at": "2026-12-25T00:41:08Z",
   "items": [
+    {
+      "title": "Alaska Trimmed Wave Height Forecast",
+      "category": "map",
+      "image": "images/20261225_004108_alaska-trimmed-wave-height-forecast_28c889a5.jpg",
+      "md5": "28c889a5372f840e30172f4076e9ba9d",
+      "updated_at": "2026-12-25T00:41:08Z"
+    },
     {
       "title": "National Wave Height Forecast",
       "category": "map",
