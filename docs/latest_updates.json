@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T00:34:50Z",
+  "updated_at": "2026-12-25T00:34:53Z",
   "items": [
+    {
+      "title": "Hawaii Snow Amount Forecast",
+      "category": "map",
+      "image": "images/20261225_003453_hawaii-snow-amount-forecast_7f547de7.jpg",
+      "md5": "7f547de7aabbdaf04f90ca1748d06e2f",
+      "updated_at": "2026-12-25T00:34:53Z"
+    },
     {
       "title": "Alaska Trimmed Total Snow Amount Forecast",
       "category": "map",
