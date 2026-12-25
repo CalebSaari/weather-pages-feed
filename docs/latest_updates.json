@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T12:08:00Z",
+  "updated_at": "2026-12-25T12:08:03Z",
   "items": [
+    {
+      "title": "Guam Minimum Temperature Forecast",
+      "category": "map",
+      "image": "images/20261225_120803_guam-minimum-temperature-forecast_d321513c.jpg",
+      "md5": "d321513c3f60d1c7e3b7480448937175",
+      "updated_at": "2026-12-25T12:08:03Z"
+    },
     {
       "title": "Guam Maximum Temperature Forecast",
       "category": "map",
