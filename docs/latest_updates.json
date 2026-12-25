@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T04:01:20Z",
+  "updated_at": "2026-12-25T04:01:22Z",
   "items": [
+    {
+      "title": "National Extreme Hail Probability Forecast",
+      "category": "map",
+      "image": "images/20261225_040122_national-extreme-hail-probability-forecast_1405fdc9.jpg",
+      "md5": "1405fdc9b85af02d13054f00d69256fc",
+      "updated_at": "2026-12-25T04:01:22Z"
+    },
     {
       "title": "National Hail Probability Forecast",
       "category": "map",
