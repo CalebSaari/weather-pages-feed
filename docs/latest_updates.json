@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T00:20:16Z",
+  "updated_at": "2026-12-25T00:20:19Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Thermodynamics) - CAPE - Surface-Based",
+      "category": "map",
+      "image": "images/20261225_002019_spc-mesoanalysis-0h-thermodynamics-cape-surface-based_7cb89a48.jpg",
+      "md5": "7cb89a48e1d8a95e370487b46c352f61",
+      "updated_at": "2026-12-25T00:20:19Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Upper Air) - Fluid Trapping (250mb)",
       "category": "map",
