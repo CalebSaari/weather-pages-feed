@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T18:30:21Z",
+  "updated_at": "2026-12-25T18:30:24Z",
   "items": [
+    {
+      "title": "National 50-Knot Individual Wind Speed Probability Forecast",
+      "category": "map",
+      "image": "images/20261225_183024_national-50-knot-individual-wind-speed-probability-forecast_36f2370e.jpg",
+      "md5": "36f2370e33fd415b92f31d5ca51d8f50",
+      "updated_at": "2026-12-25T18:30:24Z"
+    },
     {
       "title": "National 34-Knot Individual Wind Speed Probability Forecast",
       "category": "map",
