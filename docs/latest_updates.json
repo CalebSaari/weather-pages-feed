@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T23:30:24Z",
+  "updated_at": "2026-12-25T23:30:26Z",
   "items": [
+    {
+      "title": "Hawaii Total Quantitative Precipitation Forecast",
+      "category": "map",
+      "image": "images/20261225_233026_hawaii-total-quantitative-precipitation-forecast_f4c86622.jpg",
+      "md5": "f4c866226f4c99ccccdf65ea0ede23be",
+      "updated_at": "2026-12-25T23:30:26Z"
+    },
     {
       "title": "Hawaii 12-Hour Probability of Precipitation Forecast",
       "category": "map",
