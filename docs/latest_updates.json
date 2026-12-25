@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T04:28:10Z",
+  "updated_at": "2026-12-25T04:28:12Z",
   "items": [
+    {
+      "title": "JMA Kikikuru Risk Map - Inundation",
+      "category": "map",
+      "image": "images/20261225_042812_jma-kikikuru-risk-map-inundation_6710acf9.jpg",
+      "md5": "6710acf905c283753377aadcae081444",
+      "updated_at": "2026-12-25T04:28:12Z"
+    },
     {
       "title": "JMA Kikikuru Risk Map - Landslide",
       "category": "map",
