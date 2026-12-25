@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T18:28:27Z",
+  "updated_at": "2026-12-25T18:28:30Z",
   "items": [
+    {
+      "title": "National Ice Accumulation Forecast",
+      "category": "map",
+      "image": "images/20261225_182830_national-ice-accumulation-forecast_0d7c2d15.jpg",
+      "md5": "0d7c2d155647ea14d961c92a933d0152",
+      "updated_at": "2026-12-25T18:28:30Z"
+    },
     {
       "title": "WPC 72-Hour Snowfall Forecast - At least 18 inches",
       "category": "map",
