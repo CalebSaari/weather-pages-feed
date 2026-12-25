@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T12:05:29Z",
+  "updated_at": "2026-12-25T12:05:31Z",
   "items": [
+    {
+      "title": "Alaska Trimmed Total Snow Amount Forecast",
+      "category": "map",
+      "image": "images/20261225_120531_alaska-trimmed-total-snow-amount-forecast_1081cf5f.jpg",
+      "md5": "1081cf5fa42bdfb0d02bcefe82d0a963",
+      "updated_at": "2026-12-25T12:05:31Z"
+    },
     {
       "title": "Alaska Trimmed Snow Amount Forecast",
       "category": "map",
