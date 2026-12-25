@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T18:27:28Z",
+  "updated_at": "2026-12-25T18:27:30Z",
   "items": [
+    {
+      "title": "Lower 48 (CONUS) Observed 24-Hour Snowfall (NOAA NOHRSC)",
+      "category": "map",
+      "image": "images/20261225_182730_lower-48-conus-observed-24-hour-snowfall-noaa-nohrsc_661ad802.jpg",
+      "md5": "661ad802281db481c803aadebbf070ae",
+      "updated_at": "2026-12-25T18:27:30Z"
+    },
     {
       "title": "Alaska Snowfall Analysis & Forecast (NOAA NDFD)",
       "category": "map",
