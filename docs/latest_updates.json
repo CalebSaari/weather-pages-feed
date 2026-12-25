@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T04:05:22Z",
+  "updated_at": "2026-12-25T04:05:25Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Composite Indices) - SARS Sig. Hail Percentage",
+      "category": "map",
+      "image": "images/20261225_040525_spc-mesoanalysis-0h-composite-indices-sars-sig-hail-percenta_2958d9c0.jpg",
+      "md5": "2958d9c095dd157e230a94feed11e057",
+      "updated_at": "2026-12-25T04:05:25Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Composite Indices) - SARS Hail Size",
       "category": "map",
