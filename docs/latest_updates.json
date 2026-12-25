@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T12:12:17Z",
+  "updated_at": "2026-12-25T12:16:40Z",
   "items": [
+    {
+      "title": "Tertremo Live Earthquake Map",
+      "category": "map",
+      "image": "images/20261225_121640_tertremo-live-earthquake-map_79482d85.jpg",
+      "md5": "79482d8528a3b75dd3537eaef397bc8d",
+      "updated_at": "2026-12-25T12:16:40Z"
+    },
     {
       "title": "Puerto Rico Wave Height Forecast",
       "category": "map",
