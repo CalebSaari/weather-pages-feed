@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T00:50:19Z",
+  "updated_at": "2026-12-25T03:59:37Z",
   "items": [
+    {
+      "title": "SPC Day 1 Text Outlook",
+      "category": "discussion",
+      "image": "images/20261225_035937_spc-day-1-text-outlook_89f53a00.jpg",
+      "md5": "89f53a00c43f5fc56efb021203dd374e",
+      "updated_at": "2026-12-25T03:59:37Z"
+    },
     {
       "title": "JMA AMeDAS Map - Humidity",
       "category": "map",
