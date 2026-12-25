@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T18:13:20Z",
+  "updated_at": "2026-12-25T18:13:23Z",
   "items": [
+    {
+      "title": "National Total Extreme Probability Forecast",
+      "category": "map",
+      "image": "images/20261225_181323_national-total-extreme-probability-forecast_bd0677fb.jpg",
+      "md5": "bd0677fb1db6f4068b57d19111fa384d",
+      "updated_at": "2026-12-25T18:13:23Z"
+    },
     {
       "title": "National Total Severe Probability Forecast",
       "category": "map",
