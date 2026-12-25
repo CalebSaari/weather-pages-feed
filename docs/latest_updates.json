@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T18:22:36Z",
+  "updated_at": "2026-12-25T18:22:38Z",
   "items": [
+    {
+      "title": "WPC 72-Hour QPF - At least 0.01 inches",
+      "category": "map",
+      "image": "images/20261225_182238_wpc-72-hour-qpf-at-least-0-01-inches_34f3a1dd.jpg",
+      "md5": "34f3a1ddc4e02ac18cf68e55be0e080a",
+      "updated_at": "2026-12-25T18:22:38Z"
+    },
     {
       "title": "WPC 72-Hour QPF - 75th Percentile",
       "category": "map",
