@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T04:02:05Z",
+  "updated_at": "2026-12-25T04:02:07Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Surface) - Fluid Trapping (Sfc)",
+      "category": "map",
+      "image": "images/20261225_040207_spc-mesoanalysis-0h-surface-fluid-trapping-sfc_0e97f90a.jpg",
+      "md5": "0e97f90a35b9e28c7acae1d81d037e94",
+      "updated_at": "2026-12-25T04:02:07Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Surface) - Instantaneous Contraction Rate (Sfc)",
       "category": "map",
