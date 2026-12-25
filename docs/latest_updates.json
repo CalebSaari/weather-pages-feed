@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T00:37:00Z",
+  "updated_at": "2026-12-25T00:37:03Z",
   "items": [
+    {
+      "title": "Hawaii Maximum Temperature Forecast",
+      "category": "map",
+      "image": "images/20261225_003703_hawaii-maximum-temperature-forecast_070cb7c1.jpg",
+      "md5": "070cb7c1c5ab1c3fe8cfef161ffda6ca",
+      "updated_at": "2026-12-25T00:37:03Z"
+    },
     {
       "title": "Alaska Trimmed Maximum Relative Humidity Forecast",
       "category": "map",
