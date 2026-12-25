@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T00:18:30Z",
+  "updated_at": "2026-12-25T00:18:33Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Surface) - Mixing Ratio / Theta",
+      "category": "map",
+      "image": "images/20261225_001833_spc-mesoanalysis-0h-surface-mixing-ratio-theta_15c20a3a.jpg",
+      "md5": "15c20a3a1b9c2e494419f9ad1900dca2",
+      "updated_at": "2026-12-25T00:18:33Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Surface) - Theta-E Advection",
       "category": "map",
