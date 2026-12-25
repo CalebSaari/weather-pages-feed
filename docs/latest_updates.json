@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T00:24:32Z",
+  "updated_at": "2026-12-25T00:24:35Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Winter Weather) - Snow Squall Parameter",
+      "category": "map",
+      "image": "images/20261225_002435_spc-mesoanalysis-0h-winter-weather-snow-squall-parameter_b8169206.jpg",
+      "md5": "b816920612a2d26cddf9d59bc77c602a",
+      "updated_at": "2026-12-25T00:24:35Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Winter Weather) - Lake Effect Snow 2",
       "category": "map",
