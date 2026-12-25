@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T23:30:36Z",
+  "updated_at": "2026-12-25T23:33:15Z",
   "items": [
+    {
+      "title": "Alaska Snowfall Analysis & Forecast (NOAA NDFD)",
+      "category": "map",
+      "image": "images/20261225_233315_alaska-snowfall-analysis-forecast-noaa-ndfd_0d8e3145.jpg",
+      "md5": "0d8e3145247529fd5bd2f13949d21a11",
+      "updated_at": "2026-12-25T23:33:15Z"
+    },
     {
       "title": "NOAA National Water Prediction Service (NWPS) - River Gauge Map",
       "category": "map",
