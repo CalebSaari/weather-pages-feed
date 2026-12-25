@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T04:27:34Z",
+  "updated_at": "2026-12-25T04:27:37Z",
   "items": [
+    {
+      "title": "Compiled Global Weather Maps Hub (All Regions)",
+      "category": "map",
+      "image": "images/20261225_042737_compiled-global-weather-maps-hub-all-regions_0cb05c2b.jpg",
+      "md5": "0cb05c2b88b32263dc08c2547fdb6248",
+      "updated_at": "2026-12-25T04:27:37Z"
+    },
     {
       "title": "ECCC Surface Analysis MSLP (Complete - Northern Hemisphere 00z)",
       "category": "map",
