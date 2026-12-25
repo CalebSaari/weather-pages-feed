@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T04:17:25Z",
+  "updated_at": "2026-12-25T04:17:27Z",
   "items": [
+    {
+      "title": "National Wind Probability Forecast",
+      "category": "map",
+      "image": "images/20261225_041727_national-wind-probability-forecast_c2449c60.jpg",
+      "md5": "c2449c6085daadaf1633ad96a6a31652",
+      "updated_at": "2026-12-25T04:17:27Z"
+    },
     {
       "title": "National Low-Level Wind Shear Distance Forecast",
       "category": "map",
