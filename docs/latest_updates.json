@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T00:36:46Z",
+  "updated_at": "2026-12-25T00:36:49Z",
   "items": [
+    {
+      "title": "National Extreme Wind Probability Forecast",
+      "category": "map",
+      "image": "images/20261225_003649_national-extreme-wind-probability-forecast_e19e7bfb.jpg",
+      "md5": "e19e7bfb34ff9c4d1cddece27b020e21",
+      "updated_at": "2026-12-25T00:36:49Z"
+    },
     {
       "title": "National Wind Probability Forecast",
       "category": "map",
