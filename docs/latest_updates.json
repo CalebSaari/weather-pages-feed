@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T18:19:48Z",
+  "updated_at": "2026-12-25T18:19:51Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Beta) - CWASP",
+      "category": "map",
+      "image": "images/20261225_181951_spc-mesoanalysis-0h-beta-cwasp_f61f6a2f.jpg",
+      "md5": "f61f6a2f71fd3b18c2c08bd6fd2bf5fc",
+      "updated_at": "2026-12-25T18:19:51Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Beta) - Modified SHERBE",
       "category": "map",
