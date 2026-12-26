@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T10:57:19Z",
+  "updated_at": "2026-12-26T10:57:22Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Winter Weather) - Critical Thicknesses",
+      "category": "map",
+      "image": "images/20261226_105722_spc-mesoanalysis-0h-winter-weather-critical-thicknesses_4ee95605.jpg",
+      "md5": "4ee95605d5f7a08536d9b0dd9625cc68",
+      "updated_at": "2026-12-26T10:57:22Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Winter Weather) - Freezing Level",
       "category": "map",
