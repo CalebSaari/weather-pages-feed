@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T04:17:03Z",
+  "updated_at": "2026-12-26T04:18:05Z",
   "items": [
+    {
+      "title": "National 24-Hour Evapotranspiration Forecast",
+      "category": "map",
+      "image": "images/20261226_041805_national-24-hour-evapotranspiration-forecast_6e79a30e.jpg",
+      "md5": "6e79a30eb07ca35f4b5ced836ef7cd26",
+      "updated_at": "2026-12-26T04:18:05Z"
+    },
     {
       "title": "NWS Watch, Warning, Advisory Display Map (US)",
       "category": "map",
