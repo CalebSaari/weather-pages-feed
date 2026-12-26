@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T16:49:51Z",
+  "updated_at": "2026-12-26T16:49:54Z",
   "items": [
+    {
+      "title": "SPC Upper Air 1-Day Loop - Surface",
+      "category": "map",
+      "image": "images/20261226_164954_spc-upper-air-1-day-loop-surface_19179036.jpg",
+      "md5": "1917903679b8bb1e85ff8e74f9c44698",
+      "updated_at": "2026-12-26T16:49:54Z"
+    },
     {
       "title": "National Total Extreme Probability Forecast",
       "category": "map",
