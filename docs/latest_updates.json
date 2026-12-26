@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T04:24:17Z",
+  "updated_at": "2026-12-26T04:24:20Z",
   "items": [
+    {
+      "title": "VolcanoTracker - Mount Nyiragongo (DR Congo)",
+      "category": "map",
+      "image": "images/20261226_042420_volcanotracker-mount-nyiragongo-dr-congo_5312eeda.jpg",
+      "md5": "5312eeda24484947ddb10e910d81dacc",
+      "updated_at": "2026-12-26T04:24:20Z"
+    },
     {
       "title": "VolcanoTracker - Mount Merapi (Indonesia)",
       "category": "map",
