@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T17:19:25Z",
+  "updated_at": "2026-12-26T17:19:28Z",
   "items": [
+    {
+      "title": "Europe Observed 24-Hour Rainfall Map",
+      "category": "map",
+      "image": "images/20261226_171928_europe-observed-24-hour-rainfall-map_b358b667.jpg",
+      "md5": "b358b667e133fa7d557306f661babeec",
+      "updated_at": "2026-12-26T17:19:28Z"
+    },
     {
       "title": "Compiled Global Weather Maps Hub (All Regions)",
       "category": "map",
