@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T20:48:00Z",
+  "updated_at": "2026-12-26T20:48:04Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Fire Weather) - LCL-LFC Mean RH (Fire Wx Version)",
+      "category": "map",
+      "image": "images/20261226_204804_spc-mesoanalysis-0h-fire-weather-lcl-lfc-mean-rh-fire-wx-ver_0981b42c.jpg",
+      "md5": "0981b42c4a8bded7daa6e2c910075e37",
+      "updated_at": "2026-12-26T20:48:04Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Fire Weather) - Sfc RH / Temp / Wind",
       "category": "map",
