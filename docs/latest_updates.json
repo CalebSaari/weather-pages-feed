@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T20:43:38Z",
+  "updated_at": "2026-12-26T20:43:41Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Thermodynamics) - Low-Level Lapse Rates",
+      "category": "map",
+      "image": "images/20261226_204341_spc-mesoanalysis-0h-thermodynamics-low-level-lapse-rates_77bdb48b.jpg",
+      "md5": "77bdb48bdd941a0cb04b8fec0042a4d4",
+      "updated_at": "2026-12-26T20:43:41Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Thermodynamics) - Mid-Level Lapse Rates",
       "category": "map",
