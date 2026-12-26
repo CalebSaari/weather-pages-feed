@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T17:06:10Z",
+  "updated_at": "2026-12-26T17:06:13Z",
   "items": [
+    {
+      "title": "National Snow Level Forecast",
+      "category": "map",
+      "image": "images/20261226_170613_national-snow-level-forecast_a5a946d6.jpg",
+      "md5": "a5a946d600d7a64c9ac648b869a1be9f",
+      "updated_at": "2026-12-26T17:06:13Z"
+    },
     {
       "title": "National Total Snow Amount Forecast",
       "category": "map",
