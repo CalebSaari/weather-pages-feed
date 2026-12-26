@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T04:16:58Z",
+  "updated_at": "2026-12-26T04:17:00Z",
   "items": [
+    {
+      "title": "Puerto Rico Maximum Relative Humidity Forecast",
+      "category": "map",
+      "image": "images/20261226_041700_puerto-rico-maximum-relative-humidity-forecast_189634cb.jpg",
+      "md5": "189634cb83afe52192f911866afd57dc",
+      "updated_at": "2026-12-26T04:17:00Z"
+    },
     {
       "title": "Puerto Rico Minimum Relative Humidity Forecast",
       "category": "map",
