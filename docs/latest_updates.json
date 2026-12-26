@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T21:06:31Z",
+  "updated_at": "2026-12-26T21:06:34Z",
   "items": [
+    {
+      "title": "JMA Ash Fall Forecast Map",
+      "category": "map",
+      "image": "images/20261226_210634_jma-ash-fall-forecast-map_9889783d.jpg",
+      "md5": "9889783dfe271101443bd28b7b256c53",
+      "updated_at": "2026-12-26T21:06:34Z"
+    },
     {
       "title": "JMA Hypocenter Distribution Map",
       "category": "map",
