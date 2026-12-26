@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T04:24:22Z",
+  "updated_at": "2026-12-26T04:26:49Z",
   "items": [
+    {
+      "title": "ECCC Surface Analysis MSLP (Preliminary - Canada 00z)",
+      "category": "map",
+      "image": "images/20261226_042649_eccc-surface-analysis-mslp-preliminary-canada-00z_29e868e6.jpg",
+      "md5": "29e868e6f3613cdfc123bd4c351433ed",
+      "updated_at": "2026-12-26T04:26:49Z"
+    },
     {
       "title": "WMO Severe Weather Information Centre 3.0 - Global Warnings & TC Map",
       "category": "map",
