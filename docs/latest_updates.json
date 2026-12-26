@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T17:13:03Z",
+  "updated_at": "2026-12-26T17:16:12Z",
   "items": [
+    {
+      "title": "JMA Hypocenter Distribution Map",
+      "category": "map",
+      "image": "images/20261226_171612_jma-hypocenter-distribution-map_d95b1c33.jpg",
+      "md5": "d95b1c339f39c1813988f9d06894a21f",
+      "updated_at": "2026-12-26T17:16:12Z"
+    },
     {
       "title": "Puerto Rico Wave Height Forecast",
       "category": "map",
