@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T04:27:22Z",
+  "updated_at": "2026-12-26T04:27:25Z",
   "items": [
+    {
+      "title": "South America Observed 24-Hour Snowfall Map",
+      "category": "map",
+      "image": "images/20261226_042725_south-america-observed-24-hour-snowfall-map_eb97cafa.jpg",
+      "md5": "eb97cafa7c4ec3c739653cc21912848f",
+      "updated_at": "2026-12-26T04:27:25Z"
+    },
     {
       "title": "South America Observed 24-Hour Rainfall Map",
       "category": "map",
