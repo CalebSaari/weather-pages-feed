@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T20:57:10Z",
+  "updated_at": "2026-12-26T20:58:05Z",
   "items": [
+    {
+      "title": "WPC Short Range Forecast (94fndfd)",
+      "category": "map",
+      "image": "images/20261226_205805_wpc-short-range-forecast-94fndfd_100f4355.jpg",
+      "md5": "100f4355cf6175077cdd35f3a33c33f7",
+      "updated_at": "2026-12-26T20:58:05Z"
+    },
     {
       "title": "Alaska Trimmed Total Snow Amount Forecast",
       "category": "map",
