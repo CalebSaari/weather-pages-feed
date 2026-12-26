@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T03:57:39Z",
+  "updated_at": "2026-12-26T03:58:29Z",
   "items": [
+    {
+      "title": "SPC Day 1 Outlook",
+      "category": "map",
+      "image": "images/20261226_035829_spc-day-1-outlook_0bd3a0c9.jpg",
+      "md5": "0bd3a0c9a770a89fece7f63d30eedda0",
+      "updated_at": "2026-12-26T03:58:29Z"
+    },
     {
       "title": "WPC ERO Discussion",
       "category": "discussion",
