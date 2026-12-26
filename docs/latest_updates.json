@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T04:13:39Z",
+  "updated_at": "2026-12-26T04:13:41Z",
   "items": [
+    {
+      "title": "WPC 72-Hour Snowfall Forecast - High End Amount",
+      "category": "map",
+      "image": "images/20261226_041341_wpc-72-hour-snowfall-forecast-high-end-amount_97dc6c91.jpg",
+      "md5": "97dc6c91468202e3f2b06fe27aeb8d11",
+      "updated_at": "2026-12-26T04:13:41Z"
+    },
     {
       "title": "WPC 72-Hour Snowfall Forecast - Expected Amount",
       "category": "map",
