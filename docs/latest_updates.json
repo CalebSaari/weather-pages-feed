@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T20:55:51Z",
+  "updated_at": "2026-12-26T20:55:54Z",
   "items": [
+    {
+      "title": "WPC 72-Hour Ice Forecast - At least 0.1 inches",
+      "category": "map",
+      "image": "images/20261226_205554_wpc-72-hour-ice-forecast-at-least-0-1-inches_4ed6976a.jpg",
+      "md5": "4ed6976a8d8e09abe37f5a68aac70d8e",
+      "updated_at": "2026-12-26T20:55:54Z"
+    },
     {
       "title": "WPC 72-Hour Ice Forecast - At least 0.01 inches",
       "category": "map",
