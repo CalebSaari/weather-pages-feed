@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T20:46:16Z",
+  "updated_at": "2026-12-26T20:46:19Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Multi-Parameter) - 100mb Mixed-Layer CAPE / Effective Bulk Shear",
+      "category": "map",
+      "image": "images/20261226_204619_spc-mesoanalysis-0h-multi-parameter-100mb-mixed-layer-cape-e_50493785.jpg",
+      "md5": "50493785f3d81026b3da382482162a48",
+      "updated_at": "2026-12-26T20:46:19Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Composite Indices) - Critical Angle",
       "category": "map",
