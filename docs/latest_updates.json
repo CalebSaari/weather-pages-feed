@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T03:59:57Z",
+  "updated_at": "2026-12-26T03:59:59Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Surface) - 3-Hour Theta-E Change",
+      "category": "map",
+      "image": "images/20261226_035959_spc-mesoanalysis-0h-surface-3-hour-theta-e-change_ceebf6b7.jpg",
+      "md5": "ceebf6b79f4c13aeed1e749514db0204",
+      "updated_at": "2026-12-26T03:59:59Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Surface) - 3-Hour 100mb Mixing Ratio Change",
       "category": "map",
