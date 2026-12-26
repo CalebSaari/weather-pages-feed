@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T11:21:28Z",
+  "updated_at": "2026-12-26T11:21:31Z",
   "items": [
+    {
+      "title": "Africa Observed 24-Hour Snowfall Map",
+      "category": "map",
+      "image": "images/20261226_112131_africa-observed-24-hour-snowfall-map_1d87d774.jpg",
+      "md5": "1d87d77406a012b8640c5e4d3c38b4ec",
+      "updated_at": "2026-12-26T11:21:31Z"
+    },
     {
       "title": "Africa Observed 24-Hour Rainfall Map",
       "category": "map",
