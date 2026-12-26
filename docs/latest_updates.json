@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T16:49:32Z",
+  "updated_at": "2026-12-26T16:49:35Z",
   "items": [
+    {
+      "title": "SPC Watch ww0742",
+      "category": "discussion",
+      "image": "images/20261226_164935_spc-watch-ww0742_a4fcaf7e.jpg",
+      "md5": "a4fcaf7e94994ab52b7832c041e8b3e8",
+      "updated_at": "2026-12-26T16:49:35Z"
+    },
     {
       "title": "JMA High-Resolution Precipitation Nowcasts (Rain, Lightning, Tornado)",
       "category": "map",
