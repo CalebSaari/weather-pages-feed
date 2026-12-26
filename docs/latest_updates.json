@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T21:09:30Z",
+  "updated_at": "2026-12-26T21:09:33Z",
   "items": [
+    {
+      "title": "Compiled Global Weather Maps Hub (All Regions)",
+      "category": "map",
+      "image": "images/20261226_210933_compiled-global-weather-maps-hub-all-regions_717b4b15.jpg",
+      "md5": "717b4b1546351617b5dff9b0f446e525",
+      "updated_at": "2026-12-26T21:09:33Z"
+    },
     {
       "title": "ECCC RDPA 24-Hr Accumulation Final (Western Canada 12z)",
       "category": "map",
