@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T11:13:29Z",
+  "updated_at": "2026-12-26T11:13:32Z",
   "items": [
+    {
+      "title": "AWC Center Weather Advisories (CWA) Map",
+      "category": "map",
+      "image": "images/20261226_111332_awc-center-weather-advisories-cwa-map_ea4244a1.jpg",
+      "md5": "ea4244a1a85cebd253ed7cfad165dda4",
+      "updated_at": "2026-12-26T11:13:32Z"
+    },
     {
       "title": "AWC G-AIRMET Map",
       "category": "map",
