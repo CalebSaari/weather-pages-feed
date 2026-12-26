@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T17:20:32Z",
+  "updated_at": "2026-12-26T17:20:35Z",
   "items": [
+    {
+      "title": "JMA Volcanic Warnings Map",
+      "category": "map",
+      "image": "images/20261226_172035_jma-volcanic-warnings-map_344667e2.jpg",
+      "md5": "344667e2ee2c789507c7dca38afd85e9",
+      "updated_at": "2026-12-26T17:20:35Z"
+    },
     {
       "title": "JMA AMeDAS Map - Humidity",
       "category": "map",
