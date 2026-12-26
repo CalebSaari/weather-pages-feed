@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T17:12:05Z",
+  "updated_at": "2026-12-26T17:12:09Z",
   "items": [
+    {
+      "title": "AWC GFA Forecast - Icing",
+      "category": "map",
+      "image": "images/20261226_171209_awc-gfa-forecast-icing_397a83da.jpg",
+      "md5": "397a83da13c4a04c693ebd9f5faa9e4a",
+      "updated_at": "2026-12-26T17:12:09Z"
+    },
     {
       "title": "AWC GFA Forecast - Turbulence",
       "category": "map",
