@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T11:13:09Z",
+  "updated_at": "2026-12-26T11:13:12Z",
   "items": [
+    {
+      "title": "AWC GFA Forecast - Temperature",
+      "category": "map",
+      "image": "images/20261226_111312_awc-gfa-forecast-temperature_ac8beed1.jpg",
+      "md5": "ac8beed1dd40b9fcb660ba120b6e2a9a",
+      "updated_at": "2026-12-26T11:13:12Z"
+    },
     {
       "title": "AWC GFA Forecast - Thunderstorms",
       "category": "map",
