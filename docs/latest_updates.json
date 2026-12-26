@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T17:12:34Z",
+  "updated_at": "2026-12-26T17:12:39Z",
   "items": [
+    {
+      "title": "AWC WAFS Grids",
+      "category": "map",
+      "image": "images/20261226_171239_awc-wafs-grids_30161f3f.jpg",
+      "md5": "30161f3f8710065857902223c3197edf",
+      "updated_at": "2026-12-26T17:12:39Z"
+    },
     {
       "title": "AWC SigWx Charts",
       "category": "map",
