@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T11:10:22Z",
+  "updated_at": "2026-12-26T11:11:28Z",
   "items": [
+    {
+      "title": "SPC Day 1 Fire Weather Outlook",
+      "category": "map",
+      "image": "images/20261226_111128_spc-day-1-fire-weather-outlook_0fabbb0f.jpg",
+      "md5": "0fabbb0f6cd2d857d5d8ca4f51cd96d6",
+      "updated_at": "2026-12-26T11:11:28Z"
+    },
     {
       "title": "NWS Watch, Warning, Advisory Display Map (US)",
       "category": "map",
