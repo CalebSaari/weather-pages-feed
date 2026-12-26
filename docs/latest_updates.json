@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T16:59:15Z",
+  "updated_at": "2026-12-26T16:59:17Z",
   "items": [
+    {
+      "title": "Alaska Observed Rainfall (NOAA MRMS QPE)",
+      "category": "map",
+      "image": "images/20261226_165917_alaska-observed-rainfall-noaa-mrms-qpe_df0ff5fb.jpg",
+      "md5": "df0ff5fbfa4452b653455a79b624daa6",
+      "updated_at": "2026-12-26T16:59:17Z"
+    },
     {
       "title": "NWS GIS Viewer - Alaska Observed RFC QPE",
       "category": "map",
