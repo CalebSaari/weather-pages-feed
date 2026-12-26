@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T17:12:09Z",
+  "updated_at": "2026-12-26T17:12:12Z",
   "items": [
+    {
+      "title": "AWC GFA Extended Range - Graphical Wind & Temp",
+      "category": "graph",
+      "image": "images/20261226_171212_awc-gfa-extended-range-graphical-wind-temp_9d4d7e0e.jpg",
+      "md5": "9d4d7e0e094ab805cf2c4b8a517dce8d",
+      "updated_at": "2026-12-26T17:12:12Z"
+    },
     {
       "title": "AWC GFA Forecast - Icing",
       "category": "map",
