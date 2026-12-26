@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T04:16:35Z",
+  "updated_at": "2026-12-26T04:16:38Z",
   "items": [
+    {
+      "title": "Hawaii Minimum Temperature Forecast",
+      "category": "map",
+      "image": "images/20261226_041638_hawaii-minimum-temperature-forecast_3fc60a46.jpg",
+      "md5": "3fc60a46ffa6264ccfa11f7d6166f932",
+      "updated_at": "2026-12-26T04:16:38Z"
+    },
     {
       "title": "Hawaii Maximum Temperature Forecast",
       "category": "map",
