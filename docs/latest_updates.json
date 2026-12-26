@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T20:58:28Z",
+  "updated_at": "2026-12-26T20:58:30Z",
   "items": [
+    {
+      "title": "National HeatRisk Forecast",
+      "category": "map",
+      "image": "images/20261226_205830_national-heatrisk-forecast_c36298d6.jpg",
+      "md5": "c36298d61e7457f2851ccf1db0a7a918",
+      "updated_at": "2026-12-26T20:58:30Z"
+    },
     {
       "title": "National Maximum Relative Humidity Forecast",
       "category": "map",
