@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T16:56:05Z",
+  "updated_at": "2026-12-26T16:56:08Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Winter Weather) - Precipitation Type",
+      "category": "map",
+      "image": "images/20261226_165608_spc-mesoanalysis-0h-winter-weather-precipitation-type_f9e1e238.jpg",
+      "md5": "f9e1e23874e07584c8a126ed5e802417",
+      "updated_at": "2026-12-26T16:56:08Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Heavy Rain) - 100mb Mean Mixing Ratio",
       "category": "map",
