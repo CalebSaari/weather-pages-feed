@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T11:18:07Z",
+  "updated_at": "2026-12-26T11:18:10Z",
   "items": [
+    {
+      "title": "JMA Hypocenter Distribution Map",
+      "category": "map",
+      "image": "images/20261226_111810_jma-hypocenter-distribution-map_af688161.jpg",
+      "md5": "af688161d0d0636c19be361e2741ca5a",
+      "updated_at": "2026-12-26T11:18:10Z"
+    },
     {
       "title": "JMA Earthquake Information (Seismic Intensity Map)",
       "category": "map",
