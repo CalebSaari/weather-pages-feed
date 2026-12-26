@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T17:10:25Z",
+  "updated_at": "2026-12-26T17:10:27Z",
   "items": [
+    {
+      "title": "National 24-Hour Evapotranspiration Departure Forecast",
+      "category": "map",
+      "image": "images/20261226_171027_national-24-hour-evapotranspiration-departure-forecast_5c02f39d.jpg",
+      "md5": "5c02f39d4b481615322733df68915bcb",
+      "updated_at": "2026-12-26T17:10:27Z"
+    },
     {
       "title": "National 24-Hour Evapotranspiration Forecast",
       "category": "map",
