@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T21:09:20Z",
+  "updated_at": "2026-12-26T21:09:23Z",
   "items": [
+    {
+      "title": "ECCC RDPA 24-Hr Accumulation Final (Canada 12z)",
+      "category": "map",
+      "image": "images/20261226_210923_eccc-rdpa-24-hr-accumulation-final-canada-12z_1d9eb7b8.jpg",
+      "md5": "1d9eb7b8d710fd755c464463182bcf89",
+      "updated_at": "2026-12-26T21:09:23Z"
+    },
     {
       "title": "ECCC Surface Analysis MSLP (Complete - Northern Hemisphere 18z)",
       "category": "map",
