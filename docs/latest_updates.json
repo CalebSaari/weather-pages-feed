@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T21:06:45Z",
+  "updated_at": "2026-12-26T21:06:47Z",
   "items": [
+    {
+      "title": "VolcanoTracker - Krakatoa / Anak Krakatau (Indonesia)",
+      "category": "map",
+      "image": "images/20261226_210647_volcanotracker-krakatoa-anak-krakatau-indonesia_cb9e86bf.jpg",
+      "md5": "cb9e86bf0b99210ea1504a13415e3a04",
+      "updated_at": "2026-12-26T21:06:47Z"
+    },
     {
       "title": "VolcanoTracker - Stromboli (Italy)",
       "category": "map",
