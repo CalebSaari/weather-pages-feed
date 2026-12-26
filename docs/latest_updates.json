@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T17:05:34Z",
+  "updated_at": "2026-12-26T17:05:39Z",
   "items": [
+    {
+      "title": "WPC 72-Hour Snowfall Forecast - 75th Percentile",
+      "category": "map",
+      "image": "images/20261226_170539_wpc-72-hour-snowfall-forecast-75th-percentile_7b8b2c1a.jpg",
+      "md5": "7b8b2c1a30cae965f8cf89314325df8a",
+      "updated_at": "2026-12-26T17:05:39Z"
+    },
     {
       "title": "WPC 72-Hour Snowfall Forecast - 50th Percentile",
       "category": "map",
