@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T16:55:45Z",
+  "updated_at": "2026-12-26T16:55:48Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Heavy Rain) - Precipitable Water (w/ 850mb Moisture Transport Vector)",
+      "category": "map",
+      "image": "images/20261226_165548_spc-mesoanalysis-0h-heavy-rain-precipitable-water-w-850mb-mo_8443aaaa.jpg",
+      "md5": "8443aaaa8873355797bf2034e163e458",
+      "updated_at": "2026-12-26T16:55:48Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Heavy Rain) - Precipitable Water",
       "category": "map",
