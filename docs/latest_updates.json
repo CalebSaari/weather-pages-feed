@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T20:59:32Z",
+  "updated_at": "2026-12-26T20:59:35Z",
   "items": [
+    {
+      "title": "Puerto Rico Minimum Temperature Forecast",
+      "category": "map",
+      "image": "images/20261226_205935_puerto-rico-minimum-temperature-forecast_47a67e3b.jpg",
+      "md5": "47a67e3b566ce9a7c014e30d079e28db",
+      "updated_at": "2026-12-26T20:59:35Z"
+    },
     {
       "title": "Puerto Rico Maximum Temperature Forecast",
       "category": "map",
