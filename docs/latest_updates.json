@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T11:21:04Z",
+  "updated_at": "2026-12-26T11:21:07Z",
   "items": [
+    {
+      "title": "ECCC Sea Surface Temperature Analysis",
+      "category": "map",
+      "image": "images/20261226_112107_eccc-sea-surface-temperature-analysis_60421f88.jpg",
+      "md5": "60421f8849493c356d49ac162c90e19e",
+      "updated_at": "2026-12-26T11:21:07Z"
+    },
     {
       "title": "ECCC Surface Analysis MSLP (Complete - Northern Hemisphere 06z)",
       "category": "map",
