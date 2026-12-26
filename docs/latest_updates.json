@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T11:11:31Z",
+  "updated_at": "2026-12-26T11:11:34Z",
   "items": [
+    {
+      "title": "National 24-Hour Evapotranspiration Forecast",
+      "category": "map",
+      "image": "images/20261226_111134_national-24-hour-evapotranspiration-forecast_542684cf.jpg",
+      "md5": "542684cfdcefc4d2168c8c57d1531823",
+      "updated_at": "2026-12-26T11:11:34Z"
+    },
     {
       "title": "National 24-Hour Fire Weather Probability Forecast",
       "category": "map",
