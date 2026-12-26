@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T20:46:36Z",
+  "updated_at": "2026-12-26T20:46:38Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Multi-Parameter) - Sfc Dwpt / 700-500mb Lapse Rates",
+      "category": "map",
+      "image": "images/20261226_204638_spc-mesoanalysis-0h-multi-parameter-sfc-dwpt-700-500mb-lapse_c939378b.jpg",
+      "md5": "c939378bb95dac2994e3578db2f3d526",
+      "updated_at": "2026-12-26T20:46:38Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Multi-Parameter) - Sfc Vorticity / Sfc-3km MLCAPE",
       "category": "map",
