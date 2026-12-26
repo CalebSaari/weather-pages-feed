@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T17:19:57Z",
+  "updated_at": "2026-12-26T17:20:02Z",
   "items": [
+    {
+      "title": "JMA Future Rain (Precipitation Forecast Map)",
+      "category": "map",
+      "image": "images/20261226_172002_jma-future-rain-precipitation-forecast-map_9c53f9ba.jpg",
+      "md5": "9c53f9bab60899c955cc355e031be47f",
+      "updated_at": "2026-12-26T17:20:02Z"
+    },
     {
       "title": "JMA Kikikuru Risk Map - Flood",
       "category": "map",
