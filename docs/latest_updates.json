@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T20:39:44Z",
+  "updated_at": "2026-12-26T20:39:46Z",
   "items": [
+    {
+      "title": "WPC ERO Discussion",
+      "category": "discussion",
+      "image": "images/20261226_203946_wpc-ero-discussion_24bf7017.jpg",
+      "md5": "24bf7017b7b94a142f2ae590a098cfc6",
+      "updated_at": "2026-12-26T20:39:46Z"
+    },
     {
       "title": "WPC Extended Forecast Discussion",
       "category": "discussion",
