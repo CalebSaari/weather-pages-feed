@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T20:45:30Z",
+  "updated_at": "2026-12-26T20:45:33Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Composite Indices) - Non-Supercell Tornado",
+      "category": "map",
+      "image": "images/20261226_204533_spc-mesoanalysis-0h-composite-indices-non-supercell-tornado_c7ed6170.jpg",
+      "md5": "c7ed617043247b230b9a63f34f3f00c4",
+      "updated_at": "2026-12-26T20:45:33Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Composite Indices) - Cond. Prob. Sigtor (Eqn 2)",
       "category": "map",
