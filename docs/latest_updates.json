@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T04:09:36Z",
+  "updated_at": "2026-12-26T04:09:38Z",
   "items": [
+    {
+      "title": "Guam 12-Hour Probability of Precipitation Forecast",
+      "category": "map",
+      "image": "images/20261226_040938_guam-12-hour-probability-of-precipitation-forecast_4b6b4410.jpg",
+      "md5": "4b6b441002ea1de6a0bbee94226eba76",
+      "updated_at": "2026-12-26T04:09:38Z"
+    },
     {
       "title": "Hawaii Total Quantitative Precipitation Forecast",
       "category": "map",
