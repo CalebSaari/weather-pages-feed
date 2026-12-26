@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T20:39:50Z",
+  "updated_at": "2026-12-26T20:40:40Z",
   "items": [
+    {
+      "title": "SPC Day 1 Outlook",
+      "category": "map",
+      "image": "images/20261226_204040_spc-day-1-outlook_88eeff73.jpg",
+      "md5": "88eeff736b0184192e129f47c10d215f",
+      "updated_at": "2026-12-26T20:40:40Z"
+    },
     {
       "title": "CPC US Hazards Outlook Discussion",
       "category": "discussion",
