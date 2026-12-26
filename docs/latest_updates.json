@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T21:06:39Z",
+  "updated_at": "2026-12-26T21:06:42Z",
   "items": [
+    {
+      "title": "VolcanoTracker - Mount Vesuvius (Italy)",
+      "category": "map",
+      "image": "images/20261226_210642_volcanotracker-mount-vesuvius-italy_21fe848a.jpg",
+      "md5": "21fe848a0ff1902a487ed252ee2d9dc8",
+      "updated_at": "2026-12-26T21:06:42Z"
+    },
     {
       "title": "VolcanoTracker - Mount Etna (Italy)",
       "category": "map",
