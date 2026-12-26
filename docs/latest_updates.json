@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T21:09:23Z",
+  "updated_at": "2026-12-26T21:09:27Z",
   "items": [
+    {
+      "title": "ECCC RDPA 24-Hr Accumulation Final (Eastern Canada 12z)",
+      "category": "map",
+      "image": "images/20261226_210927_eccc-rdpa-24-hr-accumulation-final-eastern-canada-12z_b922a079.jpg",
+      "md5": "b922a0792e80d2232b2271013441ab2e",
+      "updated_at": "2026-12-26T21:09:27Z"
+    },
     {
       "title": "ECCC RDPA 24-Hr Accumulation Final (Canada 12z)",
       "category": "map",
