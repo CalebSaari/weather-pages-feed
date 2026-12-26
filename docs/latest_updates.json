@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T16:52:55Z",
+  "updated_at": "2026-12-26T16:52:58Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Thermodynamics) - 3-Hour Surface-Based CIN Change",
+      "category": "map",
+      "image": "images/20261226_165258_spc-mesoanalysis-0h-thermodynamics-3-hour-surface-based-cin-_d30d213b.jpg",
+      "md5": "d30d213b3e687e0440983f31f7556c72",
+      "updated_at": "2026-12-26T16:52:58Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Thermodynamics) - 3-Hour Surface-Based CAPE Change",
       "category": "map",
