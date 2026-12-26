@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T21:02:47Z",
+  "updated_at": "2026-12-26T21:02:50Z",
   "items": [
+    {
+      "title": "AWC Prog Charts",
+      "category": "map",
+      "image": "images/20261226_210250_awc-prog-charts_dbeef351.jpg",
+      "md5": "dbeef351653d149d8178825e8ec0475f",
+      "updated_at": "2026-12-26T21:02:50Z"
+    },
     {
       "title": "AWC Center Weather Advisories (CWA) Map",
       "category": "map",
