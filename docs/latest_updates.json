@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T04:07:57Z",
+  "updated_at": "2026-12-26T04:07:59Z",
   "items": [
+    {
+      "title": "Hawaii Past 24-Hour Rainfall Map",
+      "category": "map",
+      "image": "images/20261226_040759_hawaii-past-24-hour-rainfall-map_ee5a3b1e.jpg",
+      "md5": "ee5a3b1ed870b2334c14022e0eb13fd5",
+      "updated_at": "2026-12-26T04:07:59Z"
+    },
     {
       "title": "WPC Excessive Rainfall 94E/WBG",
       "category": "map",
