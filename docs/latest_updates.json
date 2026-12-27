@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T23:37:56Z",
+  "updated_at": "2026-12-27T23:39:14Z",
   "items": [
+    {
+      "title": "NWS GIS Viewer - Alaska Observed RFC QPE",
+      "category": "map",
+      "image": "images/20261227_233914_nws-gis-viewer-alaska-observed-rfc-qpe_71206599.jpg",
+      "md5": "71206599780a36ab760c3ad7d2ffdc06",
+      "updated_at": "2026-12-27T23:39:14Z"
+    },
     {
       "title": "Cyclocane Spaghetti Model Intensity Graph - 96SH",
       "category": "graph",
