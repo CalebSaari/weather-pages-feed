@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T00:24:39Z",
+  "updated_at": "2026-12-27T00:24:41Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Composite Indices) - Derecho Composite",
+      "category": "map",
+      "image": "images/20261227_002441_spc-mesoanalysis-0h-composite-indices-derecho-composite_cdc2e9e9.jpg",
+      "md5": "cdc2e9e97642097b876495cd9bd0b441",
+      "updated_at": "2026-12-27T00:24:41Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Composite Indices) - Large Hail Parameter",
       "category": "map",
