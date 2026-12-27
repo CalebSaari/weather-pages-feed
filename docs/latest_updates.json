@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T07:20:28Z",
+  "updated_at": "2026-12-27T07:20:32Z",
   "items": [
+    {
+      "title": "VolcanoTracker - Mount Merapi (Indonesia)",
+      "category": "map",
+      "image": "images/20261227_072032_volcanotracker-mount-merapi-indonesia_e43c9b07.jpg",
+      "md5": "e43c9b07d65ae2e051aa935a1ca23029",
+      "updated_at": "2026-12-27T07:20:32Z"
+    },
     {
       "title": "VolcanoTracker - Krakatoa / Anak Krakatau (Indonesia)",
       "category": "map",
