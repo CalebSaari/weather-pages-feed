@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T23:35:08Z",
+  "updated_at": "2026-12-27T23:35:12Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Multi-Parameter) - Bulk Shear - Sfc-3km / Sfc-3km MLCAPE",
+      "category": "map",
+      "image": "images/20261227_233512_spc-mesoanalysis-0h-multi-parameter-bulk-shear-sfc-3km-sfc-3_414d3e45.jpg",
+      "md5": "414d3e451ff1d673f7bfaa94c2dd6386",
+      "updated_at": "2026-12-27T23:35:12Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Multi-Parameter) - Sfc-3km Lapse Rate / Sfc-3km MLCAPE",
       "category": "map",
