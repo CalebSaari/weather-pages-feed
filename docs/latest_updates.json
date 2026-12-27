@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T06:54:48Z",
+  "updated_at": "2026-12-27T06:54:51Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Thermodynamics) - CAPE - 100mb Mixed-Layer",
+      "category": "map",
+      "image": "images/20261227_065451_spc-mesoanalysis-0h-thermodynamics-cape-100mb-mixed-layer_5f5e5d74.jpg",
+      "md5": "5f5e5d74c80d216f883f6a42f780d525",
+      "updated_at": "2026-12-27T06:54:51Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Thermodynamics) - CAPE - Surface-Based",
       "category": "map",
