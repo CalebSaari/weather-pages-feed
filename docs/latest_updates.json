@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T00:35:10Z",
+  "updated_at": "2026-12-27T00:35:13Z",
   "items": [
+    {
+      "title": "WPC 72-Hour Snowfall Forecast - At least 18 inches",
+      "category": "map",
+      "image": "images/20261227_003513_wpc-72-hour-snowfall-forecast-at-least-18-inches_7eb5d57c.jpg",
+      "md5": "7eb5d57cfaea489334ceac0a5e2753b5",
+      "updated_at": "2026-12-27T00:35:13Z"
+    },
     {
       "title": "WPC 72-Hour Snowfall Forecast - At least 12 inches",
       "category": "map",
