@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T07:08:06Z",
+  "updated_at": "2026-12-27T07:08:09Z",
   "items": [
+    {
+      "title": "WPC 72-Hour Ice Forecast - 25th Percentile",
+      "category": "map",
+      "image": "images/20261227_070809_wpc-72-hour-ice-forecast-25th-percentile_82b9d747.jpg",
+      "md5": "82b9d7470b7d53f4b3a213476071733a",
+      "updated_at": "2026-12-27T07:08:09Z"
+    },
     {
       "title": "WPC 72-Hour Ice Forecast - Low End Amount",
       "category": "map",
