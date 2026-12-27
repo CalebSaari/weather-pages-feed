@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T23:41:10Z",
+  "updated_at": "2026-12-27T23:41:13Z",
   "items": [
+    {
+      "title": "Puerto Rico 12-Hour Probability of Precipitation Forecast",
+      "category": "map",
+      "image": "images/20261227_234113_puerto-rico-12-hour-probability-of-precipitation-forecast_7467a9dc.jpg",
+      "md5": "7467a9dc1e00fb814431695f645558a0",
+      "updated_at": "2026-12-27T23:41:13Z"
+    },
     {
       "title": "Guam 12-Hour Probability of Precipitation Forecast",
       "category": "map",
