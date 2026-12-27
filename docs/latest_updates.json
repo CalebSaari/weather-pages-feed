@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T19:31:50Z",
+  "updated_at": "2026-12-27T19:31:53Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Multi-Parameter) - Sfc Vorticity / Sfc-3km MLCAPE",
+      "category": "map",
+      "image": "images/20261227_193153_spc-mesoanalysis-0h-multi-parameter-sfc-vorticity-sfc-3km-ml_f914c32d.jpg",
+      "md5": "f914c32dff2cd39b942001909b658f38",
+      "updated_at": "2026-12-27T19:31:53Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Multi-Parameter) - Bulk Shear - Sfc-3km / Sfc-3km MLCAPE",
       "category": "map",
