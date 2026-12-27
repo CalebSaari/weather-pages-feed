@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T00:22:36Z",
+  "updated_at": "2026-12-27T00:22:39Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Thermodynamics) - CAPE - Normalized",
+      "category": "map",
+      "image": "images/20261227_002239_spc-mesoanalysis-0h-thermodynamics-cape-normalized_7ed20dc2.jpg",
+      "md5": "7ed20dc28977ce007b02b8ba4ec0395c",
+      "updated_at": "2026-12-27T00:22:39Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Thermodynamics) - EL Temp / MUCAPE / MUCIN",
       "category": "map",
