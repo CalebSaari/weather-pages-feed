@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T23:57:56Z",
+  "updated_at": "2026-12-27T23:58:00Z",
   "items": [
+    {
+      "title": "JMA Weather Warnings / Advisories Map",
+      "category": "map",
+      "image": "images/20261227_235800_jma-weather-warnings-advisories-map_35d78d37.jpg",
+      "md5": "35d78d37ad9ecf7ab507f25522603857",
+      "updated_at": "2026-12-27T23:58:00Z"
+    },
     {
       "title": "Australia Observed 24-Hour Snowfall Map",
       "category": "map",
