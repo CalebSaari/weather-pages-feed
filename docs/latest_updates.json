@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T23:33:15Z",
+  "updated_at": "2026-12-27T23:33:18Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Wind Shear) - SR Wind - Sfc-2km",
+      "category": "map",
+      "image": "images/20261227_233318_spc-mesoanalysis-0h-wind-shear-sr-wind-sfc-2km_cf3aeb9a.jpg",
+      "md5": "cf3aeb9a1a5888a72df8aa9b5c813d87",
+      "updated_at": "2026-12-27T23:33:18Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Wind Shear) - SR Helicity - Sfc-3km",
       "category": "map",
