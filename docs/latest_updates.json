@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T19:32:08Z",
+  "updated_at": "2026-12-27T19:32:10Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Heavy Rain) - Precipitable Water",
+      "category": "map",
+      "image": "images/20261227_193210_spc-mesoanalysis-0h-heavy-rain-precipitable-water_cfd11cb3.jpg",
+      "md5": "cfd11cb32df8c0fa7b9a1d3e2357b9ac",
+      "updated_at": "2026-12-27T19:32:10Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Multi-Parameter) - Lowest 3km Max Theta-e Diff, MLCAPE & 0-3km Shear",
       "category": "map",
