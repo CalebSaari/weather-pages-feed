@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T14:22:19Z",
+  "updated_at": "2026-12-27T14:22:22Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Winter Weather) - Lake Effect Snow 2",
+      "category": "map",
+      "image": "images/20261227_142222_spc-mesoanalysis-0h-winter-weather-lake-effect-snow-2_684a8b8a.jpg",
+      "md5": "684a8b8adca9595408e9a7d4e1625de0",
+      "updated_at": "2026-12-27T14:22:22Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Winter Weather) - Lake Effect Snow 1",
       "category": "map",
