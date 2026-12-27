@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T19:25:33Z",
+  "updated_at": "2026-12-27T19:25:36Z",
   "items": [
+    {
+      "title": "SPC MD Overview",
+      "category": "discussion",
+      "image": "images/20261227_192536_spc-md-overview_0ffa4f05.jpg",
+      "md5": "0ffa4f050e547e562f853bcbc7ff3f4f",
+      "updated_at": "2026-12-27T19:25:36Z"
+    },
     {
       "title": "SPC Day 1 Outlook",
       "category": "map",
