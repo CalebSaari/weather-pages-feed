@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T07:10:55Z",
+  "updated_at": "2026-12-27T07:10:58Z",
   "items": [
+    {
+      "title": "National Minimum Relative Humidity Forecast",
+      "category": "map",
+      "image": "images/20261227_071058_national-minimum-relative-humidity-forecast_5a8a84d7.jpg",
+      "md5": "5a8a84d79d80f846edc7e2dbc1a9dd13",
+      "updated_at": "2026-12-27T07:10:58Z"
+    },
     {
       "title": "National Minimum Temperature Forecast",
       "category": "map",
