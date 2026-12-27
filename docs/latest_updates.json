@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T07:24:34Z",
+  "updated_at": "2026-12-27T07:24:37Z",
   "items": [
+    {
+      "title": "JMA AMeDAS Map - Snow Depth",
+      "category": "map",
+      "image": "images/20261227_072437_jma-amedas-map-snow-depth_2a1938af.jpg",
+      "md5": "2a1938afe96ef8e64fa8b788de5da3f5",
+      "updated_at": "2026-12-27T07:24:37Z"
+    },
     {
       "title": "JMA AMeDAS Map - Sunshine Duration (1-Hour)",
       "category": "map",
