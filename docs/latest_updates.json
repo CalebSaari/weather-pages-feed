@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T14:27:44Z",
+  "updated_at": "2026-12-27T14:27:47Z",
   "items": [
+    {
+      "title": "National 12-Hour Probability of Precipitation Forecast",
+      "category": "map",
+      "image": "images/20261227_142747_national-12-hour-probability-of-precipitation-forecast_7f714c31.jpg",
+      "md5": "7f714c31dfec30b2ffbc284a36972e80",
+      "updated_at": "2026-12-27T14:27:47Z"
+    },
     {
       "title": "WPC Hawaii 72-Hour QPF - At least 12 inches",
       "category": "map",
