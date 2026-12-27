@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T07:00:23Z",
+  "updated_at": "2026-12-27T07:00:45Z",
   "items": [
+    {
+      "title": "Cyclocane Interactive Spaghetti Model Map (Global Overview)",
+      "category": "map",
+      "image": "images/20261227_070045_cyclocane-interactive-spaghetti-model-map-global-overview_5cb2143c.jpg",
+      "md5": "5cb2143cc83bc84d081a6f2a307fd3fa",
+      "updated_at": "2026-12-27T07:00:45Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Beta) - PW * 3kmRH",
       "category": "map",
