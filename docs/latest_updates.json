@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T06:59:25Z",
+  "updated_at": "2026-12-27T06:59:28Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Winter Weather) - Dendritic Growth Layer Depth",
+      "category": "map",
+      "image": "images/20261227_065928_spc-mesoanalysis-0h-winter-weather-dendritic-growth-layer-de_ca0de481.jpg",
+      "md5": "ca0de4818f3602f589c1773819c21177",
+      "updated_at": "2026-12-27T06:59:28Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Winter Weather) - Snow Squall Parameter",
       "category": "map",
