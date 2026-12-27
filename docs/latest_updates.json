@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T00:20:47Z",
+  "updated_at": "2026-12-27T00:20:50Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Surface) - Theta-E Advection",
+      "category": "map",
+      "image": "images/20261227_002050_spc-mesoanalysis-0h-surface-theta-e-advection_780fd05b.jpg",
+      "md5": "780fd05b7a368cc253647bbc9095402d",
+      "updated_at": "2026-12-27T00:20:50Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Surface) - Moisture Convergence",
       "category": "map",
