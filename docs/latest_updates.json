@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T23:34:18Z",
+  "updated_at": "2026-12-27T23:34:21Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Composite Indices) - Large Hail Parameter",
+      "category": "map",
+      "image": "images/20261227_233421_spc-mesoanalysis-0h-composite-indices-large-hail-parameter_3f020a35.jpg",
+      "md5": "3f020a35d1bc0637c0d75e194f564672",
+      "updated_at": "2026-12-27T23:34:21Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Composite Indices) - SARS Sig. Hail Percentage",
       "category": "map",
