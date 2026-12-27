@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T19:49:11Z",
+  "updated_at": "2026-12-27T19:49:13Z",
   "items": [
+    {
+      "title": "AWC GFA Forecast - Winds",
+      "category": "map",
+      "image": "images/20261227_194913_awc-gfa-forecast-winds_6fc4c79d.jpg",
+      "md5": "6fc4c79d0f9441909171db3ef76f8f23",
+      "updated_at": "2026-12-27T19:49:13Z"
+    },
     {
       "title": "AWC GFA Forecast - Temperature",
       "category": "map",
