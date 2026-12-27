@@ -1,0 +1,57 @@
+name: Stage Garmin Weather Batch
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "docs/**"
+  workflow_dispatch:
+
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Stage batches from docs
+        run: |
+          python - <<'PY'
+          import json, re
+          from collections import defaultdict
+          from pathlib import Path
+
+          src_root = Path("docs")
+          out_root = Path("staged_garmin_batch")
+          limit = 10
+          img_exts = {".png", ".jpg", ".jpeg", ".webp"}
+          groups = defaultdict(list)
+
+          for p in sorted(src_root.rglob("*")):
+              if p.is_file() and p.suffix.lower() in img_exts:
+                  name = f"{p.parent.name}_{p.stem}".lower()
+                  if "qpf" in name or "hawaii" in name:
+                      topic = "wpc_hawaii_qpf"
+                  elif "surface" in name:
+                      topic = "wpc_surface"
+                  else:
+                      topic = re.sub(r"[^a-z0-9]+", "_", p.stem.split("_")[0].lower()).strip("_") or "other"
+                  groups[topic].append(p)
+
+          for topic, files in sorted(groups.items()):
+              batch_dir = out_root / topic
+              batch_dir.mkdir(parents=True, exist_ok=True)
+              chosen = files[:limit]
+              for f in chosen:
+                  (batch_dir / f.name).write_bytes(f.read_bytes())
+              (batch_dir / "notes_and_discussion.txt").write_text(
+                  f"Feed: https://calebsaari.github.io/weather-pages-feed/\nCategory: {topic}\nImages: {len(chosen)}/{limit}\n",
+                  encoding="utf-8",
+              )
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: staged-garmin-batch
+          path: staged_garmin_batch/
