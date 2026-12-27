@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T19:32:23Z",
+  "updated_at": "2026-12-27T19:32:26Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Heavy Rain) - Upwind Propagation Vector",
+      "category": "map",
+      "image": "images/20261227_193226_spc-mesoanalysis-0h-heavy-rain-upwind-propagation-vector_d62cd27c.jpg",
+      "md5": "d62cd27c225d7c02f880833fa4545e7b",
+      "updated_at": "2026-12-27T19:32:26Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Heavy Rain) - 925-850mb Moisture Transport",
       "category": "map",
