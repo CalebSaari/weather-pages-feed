@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T00:41:55Z",
+  "updated_at": "2026-12-27T00:46:08Z",
   "items": [
+    {
+      "title": "JMA Earthquake Information (Seismic Intensity Map)",
+      "category": "map",
+      "image": "images/20261227_004608_jma-earthquake-information-seismic-intensity-map_c65c8f02.jpg",
+      "md5": "c65c8f02966c0e7a6ff86318e625a33e",
+      "updated_at": "2026-12-27T00:46:08Z"
+    },
     {
       "title": "Puerto Rico Wave Height Forecast",
       "category": "map",
