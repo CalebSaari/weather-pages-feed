@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T00:29:05Z",
+  "updated_at": "2026-12-27T00:29:07Z",
   "items": [
+    {
+      "title": "WPC 72-Hour QPF - High End Amount",
+      "category": "map",
+      "image": "images/20261227_002907_wpc-72-hour-qpf-high-end-amount_8063ff32.jpg",
+      "md5": "8063ff326ad82523f5e9916e4cf8d0a4",
+      "updated_at": "2026-12-27T00:29:07Z"
+    },
     {
       "title": "WPC 72-Hour QPF - Expected Amount",
       "category": "map",
