@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T23:44:29Z",
+  "updated_at": "2026-12-27T23:44:31Z",
   "items": [
+    {
+      "title": "WPC 72-Hour Ice Forecast - Expected Amount",
+      "category": "map",
+      "image": "images/20261227_234431_wpc-72-hour-ice-forecast-expected-amount_701a108a.jpg",
+      "md5": "701a108ab858b5ad473433d8a2247cee",
+      "updated_at": "2026-12-27T23:44:31Z"
+    },
     {
       "title": "Lower 48 (CONUS) Observed 24-Hour Snowfall (NOAA NOHRSC)",
       "category": "map",
