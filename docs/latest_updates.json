@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T23:58:16Z",
+  "updated_at": "2026-12-27T23:58:19Z",
   "items": [
+    {
+      "title": "JMA Weather Forecast Map",
+      "category": "map",
+      "image": "images/20261227_235819_jma-weather-forecast-map_38f966c0.jpg",
+      "md5": "38f966c0f7fc4b823cb60b6f3d0b45ae",
+      "updated_at": "2026-12-27T23:58:19Z"
+    },
     {
       "title": "JMA Future Snow (Snowfall Forecast Map)",
       "category": "map",
