@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T19:56:53Z",
+  "updated_at": "2026-12-27T19:56:56Z",
   "items": [
+    {
+      "title": "JMA AMeDAS Map - Temperature",
+      "category": "map",
+      "image": "images/20261227_195656_jma-amedas-map-temperature_25b8354d.jpg",
+      "md5": "25b8354d189111bc3a6bc08a95789e15",
+      "updated_at": "2026-12-27T19:56:56Z"
+    },
     {
       "title": "JMA Weather Forecast Map",
       "category": "map",
