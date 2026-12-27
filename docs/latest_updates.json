@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T19:36:40Z",
+  "updated_at": "2026-12-27T19:36:43Z",
   "items": [
+    {
+      "title": "WPC 72-Hour QPF - 75th Percentile",
+      "category": "map",
+      "image": "images/20261227_193643_wpc-72-hour-qpf-75th-percentile_7d6116df.jpg",
+      "md5": "7d6116df5ed0239d244e8ae07155f5e2",
+      "updated_at": "2026-12-27T19:36:43Z"
+    },
     {
       "title": "WPC 72-Hour QPF - 50th Percentile",
       "category": "map",
