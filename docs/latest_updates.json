@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T07:11:29Z",
+  "updated_at": "2026-12-27T07:11:32Z",
   "items": [
+    {
+      "title": "National Ceiling Height Forecast",
+      "category": "map",
+      "image": "images/20261227_071132_national-ceiling-height-forecast_220caee8.jpg",
+      "md5": "220caee80a8542a7b9d2c55170919e7d",
+      "updated_at": "2026-12-27T07:11:32Z"
+    },
     {
       "title": "National Sky Cover Forecast",
       "category": "map",
