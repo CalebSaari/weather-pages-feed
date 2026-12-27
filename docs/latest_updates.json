@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T14:19:44Z",
+  "updated_at": "2026-12-27T14:19:47Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Composite Indices) - Sgfnt Tornado (Effective Layer)",
+      "category": "map",
+      "image": "images/20261227_141947_spc-mesoanalysis-0h-composite-indices-sgfnt-tornado-effectiv_95f6a6a5.jpg",
+      "md5": "95f6a6a5d0cb4bd7f8eb5a827aa31ca0",
+      "updated_at": "2026-12-27T14:19:47Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Composite Indices) - Sgfnt Tornado (Fixed Layer)",
       "category": "map",
