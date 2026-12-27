@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T19:56:33Z",
+  "updated_at": "2026-12-27T19:56:37Z",
   "items": [
+    {
+      "title": "JMA Kikikuru Risk Map - Landslide",
+      "category": "map",
+      "image": "images/20261227_195637_jma-kikikuru-risk-map-landslide_0f374ea4.jpg",
+      "md5": "0f374ea4447a209ead8185e0c536654c",
+      "updated_at": "2026-12-27T19:56:37Z"
+    },
     {
       "title": "JMA Weather Warnings / Advisories Map",
       "category": "map",
