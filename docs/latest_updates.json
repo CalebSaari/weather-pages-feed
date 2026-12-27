@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T23:52:15Z",
+  "updated_at": "2026-12-27T23:55:01Z",
   "items": [
+    {
+      "title": "JMA Hypocenter Distribution Map",
+      "category": "map",
+      "image": "images/20261227_235501_jma-hypocenter-distribution-map_d42ccdf3.jpg",
+      "md5": "d42ccdf3e96bcaa72e93078814d82286",
+      "updated_at": "2026-12-27T23:55:01Z"
+    },
     {
       "title": "Alaska Trimmed Wave Height Forecast",
       "category": "map",
