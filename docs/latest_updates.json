@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T19:53:37Z",
+  "updated_at": "2026-12-27T19:53:40Z",
   "items": [
+    {
+      "title": "VolcanoTracker - Mount Nyiragongo (DR Congo)",
+      "category": "map",
+      "image": "images/20261227_195340_volcanotracker-mount-nyiragongo-dr-congo_6c82f5c8.jpg",
+      "md5": "6c82f5c8c0afb6c7fa3b869b428d2919",
+      "updated_at": "2026-12-27T19:53:40Z"
+    },
     {
       "title": "VolcanoTracker - Cotopaxi (Ecuador)",
       "category": "map",
