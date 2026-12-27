@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T07:15:07Z",
+  "updated_at": "2026-12-27T07:15:10Z",
   "items": [
+    {
+      "title": "AWC GFA - Observations Map",
+      "category": "map",
+      "image": "images/20261227_071510_awc-gfa-observations-map_6860da1d.jpg",
+      "md5": "6860da1d91bf0fc0f2c678a17db8a8c9",
+      "updated_at": "2026-12-27T07:15:10Z"
+    },
     {
       "title": "AWC Current Conditions Map",
       "category": "map",
