@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T14:15:20Z",
+  "updated_at": "2026-12-27T14:15:24Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Surface) - Moisture Convergence",
+      "category": "map",
+      "image": "images/20261227_141524_spc-mesoanalysis-0h-surface-moisture-convergence_c247f39a.jpg",
+      "md5": "c247f39a13075005a9931877ee8f5def",
+      "updated_at": "2026-12-27T14:15:24Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Surface) - MSL Pressure/Theta-E/Wind",
       "category": "map",
