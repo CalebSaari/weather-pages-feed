@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T23:48:18Z",
+  "updated_at": "2026-12-27T23:48:21Z",
   "items": [
+    {
+      "title": "Puerto Rico Maximum Temperature Forecast",
+      "category": "map",
+      "image": "images/20261227_234821_puerto-rico-maximum-temperature-forecast_c1c68875.jpg",
+      "md5": "c1c6887564ae8fda626e35ce95ef971a",
+      "updated_at": "2026-12-27T23:48:21Z"
+    },
     {
       "title": "Guam Maximum Relative Humidity Forecast",
       "category": "map",
