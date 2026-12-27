@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T07:15:53Z",
+  "updated_at": "2026-12-27T07:15:56Z",
   "items": [
+    {
+      "title": "AWC TAF Map",
+      "category": "map",
+      "image": "images/20261227_071556_awc-taf-map_eac29d78.jpg",
+      "md5": "eac29d78bd594fea1f733082d5f4c3eb",
+      "updated_at": "2026-12-27T07:15:56Z"
+    },
     {
       "title": "AWC Prog Charts",
       "category": "map",
