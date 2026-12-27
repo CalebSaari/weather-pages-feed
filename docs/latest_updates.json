@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T19:25:56Z",
+  "updated_at": "2026-12-27T19:25:59Z",
   "items": [
+    {
+      "title": "National Hail Probability Forecast",
+      "category": "map",
+      "image": "images/20261227_192559_national-hail-probability-forecast_39e3b771.jpg",
+      "md5": "39e3b77155dc28afb875e5674406fae4",
+      "updated_at": "2026-12-27T19:25:59Z"
+    },
     {
       "title": "JMA High-Resolution Precipitation Nowcasts (Rain, Lightning, Tornado)",
       "category": "map",
