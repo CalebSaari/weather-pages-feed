@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T07:15:40Z",
+  "updated_at": "2026-12-27T07:15:44Z",
   "items": [
+    {
+      "title": "AWC SIGMET Map",
+      "category": "map",
+      "image": "images/20261227_071544_awc-sigmet-map_aa17674a.jpg",
+      "md5": "aa17674a170438704a91301de6130bf2",
+      "updated_at": "2026-12-27T07:15:44Z"
+    },
     {
       "title": "AWC GFA Extended Range - Graphical Wind & Temp",
       "category": "graph",
