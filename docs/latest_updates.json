@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T14:15:37Z",
+  "updated_at": "2026-12-27T14:15:40Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Surface) - Velocity Tensor Magnitude (Sfc)",
+      "category": "map",
+      "image": "images/20261227_141540_spc-mesoanalysis-0h-surface-velocity-tensor-magnitude-sfc_03c69274.jpg",
+      "md5": "03c69274cfd375d8dd36e28eb9b022c5",
+      "updated_at": "2026-12-27T14:15:40Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Surface) - Fluid Trapping (Sfc)",
       "category": "map",
