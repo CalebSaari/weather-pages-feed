@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T23:55:11Z",
+  "updated_at": "2026-12-27T23:55:14Z",
   "items": [
+    {
+      "title": "VolcanoTracker - Stromboli (Italy)",
+      "category": "map",
+      "image": "images/20261227_235514_volcanotracker-stromboli-italy_e0562ca4.jpg",
+      "md5": "e0562ca401fa1f6f7389d3d0ed58aa6a",
+      "updated_at": "2026-12-27T23:55:14Z"
+    },
     {
       "title": "VolcanoTracker - Mount Etna (Italy)",
       "category": "map",
