@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T07:23:25Z",
+  "updated_at": "2026-12-27T07:23:28Z",
   "items": [
+    {
+      "title": "Europe Observed 24-Hour Rainfall Map",
+      "category": "map",
+      "image": "images/20261227_072328_europe-observed-24-hour-rainfall-map_a08590a9.jpg",
+      "md5": "a08590a9729d2073ed9a3a97b87b2a49",
+      "updated_at": "2026-12-27T07:23:28Z"
+    },
     {
       "title": "ECCC Sea Ice Cover Analysis",
       "category": "map",
