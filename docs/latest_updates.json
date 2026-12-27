@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T14:22:09Z",
+  "updated_at": "2026-12-27T14:22:12Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Winter Weather) - 800-750mb EPVg",
+      "category": "map",
+      "image": "images/20261227_142212_spc-mesoanalysis-0h-winter-weather-800-750mb-epvg_85a2fc7f.jpg",
+      "md5": "85a2fc7f50f9f691d28ee12eb0e5c244",
+      "updated_at": "2026-12-27T14:22:12Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Winter Weather) - Critical Thicknesses",
       "category": "map",
