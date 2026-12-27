@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T07:10:52Z",
+  "updated_at": "2026-12-27T07:10:55Z",
   "items": [
+    {
+      "title": "National Minimum Temperature Forecast",
+      "category": "map",
+      "image": "images/20261227_071055_national-minimum-temperature-forecast_9148e9ef.jpg",
+      "md5": "9148e9ef75f30a1b449364fc526cb8f1",
+      "updated_at": "2026-12-27T07:10:55Z"
+    },
     {
       "title": "National Maximum Temperature Forecast",
       "category": "map",
