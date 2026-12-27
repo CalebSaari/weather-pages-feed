@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T14:14:12Z",
+  "updated_at": "2026-12-27T14:14:15Z",
   "items": [
+    {
+      "title": "JMA High-Resolution Precipitation Nowcasts (Rain, Lightning, Tornado)",
+      "category": "map",
+      "image": "images/20261227_141415_jma-high-resolution-precipitation-nowcasts-rain-lightning-to_9bf44cd0.jpg",
+      "md5": "9bf44cd08e425b2ae294816ff6a3a8cd",
+      "updated_at": "2026-12-27T14:14:15Z"
+    },
     {
       "title": "SPC Hail Prob",
       "category": "map",
