@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T23:58:19Z",
+  "updated_at": "2026-12-27T23:58:22Z",
   "items": [
+    {
+      "title": "JMA Weather Distribution Forecast Map",
+      "category": "map",
+      "image": "images/20261227_235822_jma-weather-distribution-forecast-map_68f524ff.jpg",
+      "md5": "68f524ffd4e5609cf0e4909e579af870",
+      "updated_at": "2026-12-27T23:58:22Z"
+    },
     {
       "title": "JMA Weather Forecast Map",
       "category": "map",
