@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T07:10:58Z",
+  "updated_at": "2026-12-27T07:11:01Z",
   "items": [
+    {
+      "title": "National Maximum Relative Humidity Forecast",
+      "category": "map",
+      "image": "images/20261227_071101_national-maximum-relative-humidity-forecast_f315f896.jpg",
+      "md5": "f315f896d0767280269772c75d86cb2a",
+      "updated_at": "2026-12-27T07:11:01Z"
+    },
     {
       "title": "National Minimum Relative Humidity Forecast",
       "category": "map",
