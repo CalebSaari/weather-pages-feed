@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T23:30:10Z",
+  "updated_at": "2026-12-27T23:30:13Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Surface) - Deformation and Axes of Dilatation (Sfc)",
+      "category": "map",
+      "image": "images/20261227_233013_spc-mesoanalysis-0h-surface-deformation-and-axes-of-dilatati_47f6d7a6.jpg",
+      "md5": "47f6d7a6f8e397794cd9e575102a5482",
+      "updated_at": "2026-12-27T23:30:13Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Surface) - Divergence and Vorticity (Sfc)",
       "category": "map",
