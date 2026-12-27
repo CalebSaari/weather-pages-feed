@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T07:12:23Z",
+  "updated_at": "2026-12-27T07:12:25Z",
   "items": [
+    {
+      "title": "Guam Minimum Relative Humidity Forecast",
+      "category": "map",
+      "image": "images/20261227_071225_guam-minimum-relative-humidity-forecast_f50414ea.jpg",
+      "md5": "f50414ea20b91f2ed23185a7f2c1a625",
+      "updated_at": "2026-12-27T07:12:25Z"
+    },
     {
       "title": "Guam Minimum Temperature Forecast",
       "category": "map",
