@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T07:11:27Z",
+  "updated_at": "2026-12-27T07:11:29Z",
   "items": [
+    {
+      "title": "National Sky Cover Forecast",
+      "category": "map",
+      "image": "images/20261227_071129_national-sky-cover-forecast_99a60869.jpg",
+      "md5": "99a608697913f5c88d792e448912a26d",
+      "updated_at": "2026-12-27T07:11:29Z"
+    },
     {
       "title": "National 64-Knot Individual Wind Speed Probability Forecast",
       "category": "map",
