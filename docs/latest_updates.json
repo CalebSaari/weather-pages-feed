@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T00:20:39Z",
+  "updated_at": "2026-12-27T00:20:42Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Surface) - Temp/Wind/Dwpt",
+      "category": "map",
+      "image": "images/20261227_002042_spc-mesoanalysis-0h-surface-temp-wind-dwpt_3f1b2e8b.jpg",
+      "md5": "3f1b2e8b9c8a645e556f4a8606aebd0a",
+      "updated_at": "2026-12-27T00:20:42Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Surface) - MSL Pressure/Wind",
       "category": "map",
