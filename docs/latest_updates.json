@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T23:51:09Z",
+  "updated_at": "2026-12-27T23:51:12Z",
   "items": [
+    {
+      "title": "AWC GFA Forecast - Precipitation",
+      "category": "map",
+      "image": "images/20261227_235112_awc-gfa-forecast-precipitation_80f13ac7.jpg",
+      "md5": "80f13ac74aebdae9e3b5332f7cb0d603",
+      "updated_at": "2026-12-27T23:51:12Z"
+    },
     {
       "title": "AWC GFA Forecast - Clouds",
       "category": "map",
