@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T14:46:33Z",
+  "updated_at": "2026-12-27T14:46:36Z",
   "items": [
+    {
+      "title": "USGS Live Volcano Status - Map & Volcano Threat by Region",
+      "category": "map",
+      "image": "images/20261227_144636_usgs-live-volcano-status-map-volcano-threat-by-region_d2b7b31c.jpg",
+      "md5": "d2b7b31cd2ddf9a363f299c5fb307681",
+      "updated_at": "2026-12-27T14:46:36Z"
+    },
     {
       "title": "JMA Ash Fall Forecast Map",
       "category": "map",
