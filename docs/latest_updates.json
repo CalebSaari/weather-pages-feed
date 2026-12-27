@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T19:27:36Z",
+  "updated_at": "2026-12-27T19:27:40Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Upper Air) - 700mb Temp Advection",
+      "category": "map",
+      "image": "images/20261227_192740_spc-mesoanalysis-0h-upper-air-700mb-temp-advection_ee966e3e.jpg",
+      "md5": "ee966e3e895408a29ebaf110177426c4",
+      "updated_at": "2026-12-27T19:27:40Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Upper Air) - 850mb Temp Advection",
       "category": "map",
