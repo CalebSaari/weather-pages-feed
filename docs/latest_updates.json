@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T19:24:42Z",
+  "updated_at": "2026-12-27T19:24:45Z",
   "items": [
+    {
+      "title": "Cyclocane Tropical Weather Outlook - Atlantic",
+      "category": "map",
+      "image": "images/20261227_192445_cyclocane-tropical-weather-outlook-atlantic_ca6761a9.jpg",
+      "md5": "ca6761a90e74ed099cb4afe3f025a71e",
+      "updated_at": "2026-12-27T19:24:45Z"
+    },
     {
       "title": "WPC ERO Discussion",
       "category": "discussion",
