@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T23:29:13Z",
+  "updated_at": "2026-12-27T23:29:16Z",
   "items": [
+    {
+      "title": "JMA High-Resolution Precipitation Nowcasts (Rain, Lightning, Tornado)",
+      "category": "map",
+      "image": "images/20261227_232916_jma-high-resolution-precipitation-nowcasts-rain-lightning-to_1e5783fa.jpg",
+      "md5": "1e5783fa9da580655dce38f07c2d9dfb",
+      "updated_at": "2026-12-27T23:29:16Z"
+    },
     {
       "title": "SPC Enhanced 0400",
       "category": "map",
