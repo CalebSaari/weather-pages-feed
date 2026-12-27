@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T14:46:36Z",
+  "updated_at": "2026-12-27T14:46:39Z",
   "items": [
+    {
+      "title": "VolcanoTracker - Mount Etna (Italy)",
+      "category": "map",
+      "image": "images/20261227_144639_volcanotracker-mount-etna-italy_3a00315c.jpg",
+      "md5": "3a00315c8e09be8ce9b5f54b0f961a89",
+      "updated_at": "2026-12-27T14:46:39Z"
+    },
     {
       "title": "USGS Live Volcano Status - Map & Volcano Threat by Region",
       "category": "map",
