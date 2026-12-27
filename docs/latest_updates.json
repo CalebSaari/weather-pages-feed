@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T00:22:23Z",
+  "updated_at": "2026-12-27T00:22:25Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Upper Air) - Fluid Trapping (250mb)",
+      "category": "map",
+      "image": "images/20261227_002225_spc-mesoanalysis-0h-upper-air-fluid-trapping-250mb_ec08d21b.jpg",
+      "md5": "ec08d21b81b3c336594cd044185e4f05",
+      "updated_at": "2026-12-27T00:22:25Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Upper Air) - Fluid Trapping (500mb)",
       "category": "map",
