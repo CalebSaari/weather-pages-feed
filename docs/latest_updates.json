@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T00:23:53Z",
+  "updated_at": "2026-12-27T00:23:55Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Wind Shear) - 850-300mb Mean Wind",
+      "category": "map",
+      "image": "images/20261227_002355_spc-mesoanalysis-0h-wind-shear-850-300mb-mean-wind_022013fd.jpg",
+      "md5": "022013fdbda9dfeca7a1b770d72d4a14",
+      "updated_at": "2026-12-27T00:23:55Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Wind Shear) - SR Wind - Anvil Level",
       "category": "map",
