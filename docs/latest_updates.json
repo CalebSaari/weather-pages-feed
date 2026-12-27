@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T14:49:34Z",
+  "updated_at": "2026-12-27T14:49:38Z",
   "items": [
+    {
+      "title": "Compiled Global Weather Maps Hub (All Regions)",
+      "category": "map",
+      "image": "images/20261227_144938_compiled-global-weather-maps-hub-all-regions_4b39f167.jpg",
+      "md5": "4b39f167055b68c1f36abadd687f4138",
+      "updated_at": "2026-12-27T14:49:38Z"
+    },
     {
       "title": "ECCC Snow Depth Analysis",
       "category": "map",
