@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T23:35:45Z",
+  "updated_at": "2026-12-27T23:35:47Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Heavy Rain) - Precipitation Potential Placement",
+      "category": "map",
+      "image": "images/20261227_233547_spc-mesoanalysis-0h-heavy-rain-precipitation-potential-place_3d5a47eb.jpg",
+      "md5": "3d5a47eb881417ea3455272f55254c10",
+      "updated_at": "2026-12-27T23:35:47Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Heavy Rain) - Upwind Propagation Vector",
       "category": "map",
