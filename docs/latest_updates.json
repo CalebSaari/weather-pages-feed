@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:42:39Z",
+  "updated_at": "2026-12-28T13:42:42Z",
   "items": [
+    {
+      "title": "CPC Polar Stratosphere - S.H. PSC-1 Area (<-78C at 450K)",
+      "category": "map",
+      "image": "images/20261228_134242_cpc-polar-stratosphere-s-h-psc-1-area-78c-at-450k_062c190d.jpg",
+      "md5": "062c190d80265df05dd8dec390dfcfb1",
+      "updated_at": "2026-12-28T13:42:42Z"
+    },
     {
       "title": "CPC Polar Stratosphere - S.H. Polar Vortex Area at 650K",
       "category": "map",
