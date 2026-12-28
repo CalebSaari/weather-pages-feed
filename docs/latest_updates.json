@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:42:30Z",
+  "updated_at": "2026-12-28T13:42:33Z",
   "items": [
+    {
+      "title": "CPC Polar Stratosphere - S.H. Polar Vortex Area at 450K",
+      "category": "map",
+      "image": "images/20261228_134233_cpc-polar-stratosphere-s-h-polar-vortex-area-at-450k_8d342ecd.jpg",
+      "md5": "8d342ecd54c2a2aeef2964a0e5759742",
+      "updated_at": "2026-12-28T13:42:33Z"
+    },
     {
       "title": "CPC Polar Stratosphere - OMPS S.H. Total Ozone Analysis",
       "category": "map",
