@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:42:48Z",
+  "updated_at": "2026-12-28T13:42:51Z",
   "items": [
+    {
+      "title": "CPC Polar Stratosphere - South Poleward Eddy Heat Flux (100 hPa)",
+      "category": "map",
+      "image": "images/20261228_134251_cpc-polar-stratosphere-south-poleward-eddy-heat-flux-100-hpa_9065da8c.jpg",
+      "md5": "9065da8c160829304bcd13dfcb1955b6",
+      "updated_at": "2026-12-28T13:42:51Z"
+    },
     {
       "title": "CPC Polar Stratosphere - N.H. PSC-1 Area (<-78C at 450K)",
       "category": "map",
