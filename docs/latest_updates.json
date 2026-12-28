@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:10:45Z",
+  "updated_at": "2026-12-28T13:10:48Z",
   "items": [
+    {
+      "title": "CPC GFS Week 1 Accumulated Precipitation Outlook",
+      "category": "map",
+      "image": "images/20261228_131048_cpc-gfs-week-1-accumulated-precipitation-outlook_e863dfc2.jpg",
+      "md5": "e863dfc2d13065e93c58560c5e9a2f1a",
+      "updated_at": "2026-12-28T13:10:48Z"
+    },
     {
       "title": "Puerto Rico Total Quantitative Precipitation Forecast",
       "category": "map",
