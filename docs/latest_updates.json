@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:41:58Z",
+  "updated_at": "2026-12-28T13:42:02Z",
   "items": [
+    {
+      "title": "CPC Stratospheric Intrusion GFS 0h - Total Ozone (NA)",
+      "category": "map",
+      "image": "images/20261228_134202_cpc-stratospheric-intrusion-gfs-0h-total-ozone-na_f1376859.jpg",
+      "md5": "f1376859654706fea9cfdb8795eb7608",
+      "updated_at": "2026-12-28T13:42:02Z"
+    },
     {
       "title": "CPC Stratospheric Intrusion GFS 0h - Tropopause Height (NA)",
       "category": "map",
