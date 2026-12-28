@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:42:26Z",
+  "updated_at": "2026-12-28T13:42:30Z",
   "items": [
+    {
+      "title": "CPC Polar Stratosphere - OMPS S.H. Total Ozone Analysis",
+      "category": "map",
+      "image": "images/20261228_134230_cpc-polar-stratosphere-omps-s-h-total-ozone-analysis_2d67ef82.jpg",
+      "md5": "2d67ef82e36f97f6c13bdf6668d6391d",
+      "updated_at": "2026-12-28T13:42:30Z"
+    },
     {
       "title": "CPC Polar Stratosphere - Ozone Hole Size Time Series",
       "category": "graph",
