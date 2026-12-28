@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:10:51Z",
+  "updated_at": "2026-12-28T13:21:20Z",
   "items": [
+    {
+      "title": "NWS Snowfall Analysis (24-Hour)",
+      "category": "map",
+      "image": "images/20261228_132120_nws-snowfall-analysis-24-hour_2ce566a3.jpg",
+      "md5": "2ce566a312e7a458313a6506077d1109",
+      "updated_at": "2026-12-28T13:21:20Z"
+    },
     {
       "title": "NOAA National Water Prediction Service (NWPS) - River Gauge Map",
       "category": "map",
