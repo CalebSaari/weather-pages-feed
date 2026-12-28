@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T23:20:24Z",
+  "updated_at": "2026-12-28T23:20:27Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Winter Weather) - Freezing Level",
+      "category": "map",
+      "image": "images/20261228_232027_spc-mesoanalysis-0h-winter-weather-freezing-level_6f4ade17.jpg",
+      "md5": "6f4ade17d4dbdb248a7ba713a8421cf2",
+      "updated_at": "2026-12-28T23:20:27Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Winter Weather) - Surface Wet-Bulb Temp",
       "category": "map",
