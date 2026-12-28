@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:22:51Z",
+  "updated_at": "2026-12-28T13:22:53Z",
   "items": [
+    {
+      "title": "WPC 72-Hour Ice Forecast - At least 0.01 inches",
+      "category": "map",
+      "image": "images/20261228_132253_wpc-72-hour-ice-forecast-at-least-0-01-inches_abaef61a.jpg",
+      "md5": "abaef61a216fa4c76b4feac675d1c0ef",
+      "updated_at": "2026-12-28T13:22:53Z"
+    },
     {
       "title": "WPC 72-Hour Ice Forecast - 75th Percentile",
       "category": "map",
