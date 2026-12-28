@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:24:44Z",
+  "updated_at": "2026-12-28T13:24:47Z",
   "items": [
+    {
+      "title": "NWS ASIP Cook Inlet - Ice Stage",
+      "category": "map",
+      "image": "images/20261228_132447_nws-asip-cook-inlet-ice-stage_6b1e007c.jpg",
+      "md5": "6b1e007c822145a78a075ced70492b3e",
+      "updated_at": "2026-12-28T13:24:47Z"
+    },
     {
       "title": "NWS ASIP Cook Inlet - Ice Concentration",
       "category": "graph",
