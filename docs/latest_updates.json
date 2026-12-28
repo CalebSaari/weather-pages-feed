@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:08:17Z",
+  "updated_at": "2026-12-28T13:08:20Z",
   "items": [
+    {
+      "title": "Alaska Observed Rainfall (NOAA MRMS QPE)",
+      "category": "map",
+      "image": "images/20261228_130820_alaska-observed-rainfall-noaa-mrms-qpe_38c5e9f2.jpg",
+      "md5": "38c5e9f20587fafe145d14f65d9f58a8",
+      "updated_at": "2026-12-28T13:08:20Z"
+    },
     {
       "title": "Hawaii Past 24-Hour Rainfall Map",
       "category": "map",
