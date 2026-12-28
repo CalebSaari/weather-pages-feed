@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T23:46:03Z",
+  "updated_at": "2026-12-28T23:46:06Z",
   "items": [
+    {
+      "title": "Russia Observed 24-Hour Snowfall Map",
+      "category": "map",
+      "image": "images/20261228_234606_russia-observed-24-hour-snowfall-map_45d5a0d7.jpg",
+      "md5": "45d5a0d748b5dcb51b11420306092f74",
+      "updated_at": "2026-12-28T23:46:06Z"
+    },
     {
       "title": "Europe Observed 24-Hour Snowfall Map",
       "category": "map",
