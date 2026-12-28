@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T12:56:30Z",
+  "updated_at": "2026-12-28T12:56:33Z",
   "items": [
+    {
+      "title": "SPC Preliminary Storm Report Trend Graph",
+      "category": "graph",
+      "image": "images/20261228_125633_spc-preliminary-storm-report-trend-graph_6a12f479.jpg",
+      "md5": "6a12f47971c0453d0b80e5679aeea215",
+      "updated_at": "2026-12-28T12:56:33Z"
+    },
     {
       "title": "SPC Severe Weather Storm Reports Map (Yesterday)",
       "category": "map",
