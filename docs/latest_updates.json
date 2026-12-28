@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:35:49Z",
+  "updated_at": "2026-12-28T13:35:52Z",
   "items": [
+    {
+      "title": "OSPO SST Contour - Alaska (Contoured Field)",
+      "category": "map",
+      "image": "images/20261228_133552_ospo-sst-contour-alaska-contoured-field_688cd8ad.jpg",
+      "md5": "688cd8ad1d69b606e439144d8c49f607",
+      "updated_at": "2026-12-28T13:35:52Z"
+    },
     {
       "title": "OSPO SST Contour - Alaska (Colored Field)",
       "category": "map",
