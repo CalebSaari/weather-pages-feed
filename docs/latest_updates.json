@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:29:41Z",
+  "updated_at": "2026-12-28T13:29:44Z",
   "items": [
+    {
+      "title": "CPC Current UV Index Forecast Map",
+      "category": "map",
+      "image": "images/20261228_132944_cpc-current-uv-index-forecast-map_b75d7bac.jpg",
+      "md5": "b75d7bacd6ed268b65992d6bf1f64f1f",
+      "updated_at": "2026-12-28T13:29:44Z"
+    },
     {
       "title": "U.S. Drought Monitor (Page 2)",
       "category": "map",
