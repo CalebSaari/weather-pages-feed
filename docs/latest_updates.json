@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:26:19Z",
+  "updated_at": "2026-12-28T13:26:22Z",
   "items": [
+    {
+      "title": "National Maximum Temperature Forecast",
+      "category": "map",
+      "image": "images/20261228_132622_national-maximum-temperature-forecast_04e7978e.jpg",
+      "md5": "04e7978ea58da6156a54affd53b672c4",
+      "updated_at": "2026-12-28T13:26:22Z"
+    },
     {
       "title": "NWS Honolulu NPAC",
       "category": "map",
