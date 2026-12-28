@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:36:46Z",
+  "updated_at": "2026-12-28T13:36:49Z",
   "items": [
+    {
+      "title": "OSPO SST Contour - Gulf of California (Colored Field)",
+      "category": "map",
+      "image": "images/20261228_133649_ospo-sst-contour-gulf-of-california-colored-field_6259311e.jpg",
+      "md5": "6259311e397b9866e5c3dbd7aa74cd8c",
+      "updated_at": "2026-12-28T13:36:49Z"
+    },
     {
       "title": "OSPO SST Contour - Extended Equatorial Pacific (Filled Contour)",
       "category": "map",
