@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T23:45:22Z",
+  "updated_at": "2026-12-28T23:45:26Z",
   "items": [
+    {
+      "title": "ECCC Surface Analysis MSLP (Complete - Northern Hemisphere 18z)",
+      "category": "map",
+      "image": "images/20261228_234526_eccc-surface-analysis-mslp-complete-northern-hemisphere-18z_c2f62632.jpg",
+      "md5": "c2f62632d832c050dab6d9dd70868f01",
+      "updated_at": "2026-12-28T23:45:26Z"
+    },
     {
       "title": "ECCC Surface Analysis MSLP (Complete - Northern Hemisphere 12z)",
       "category": "map",
