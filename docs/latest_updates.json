@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T23:13:51Z",
+  "updated_at": "2026-12-28T23:13:53Z",
   "items": [
+    {
+      "title": "National Hail Probability Forecast",
+      "category": "map",
+      "image": "images/20261228_231353_national-hail-probability-forecast_49d5b70a.jpg",
+      "md5": "49d5b70a41f9403655757eaf2d1e7143",
+      "updated_at": "2026-12-28T23:13:53Z"
+    },
     {
       "title": "SPC Watch ww0742",
       "category": "discussion",
