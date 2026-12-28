@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T23:25:29Z",
+  "updated_at": "2026-12-28T23:25:32Z",
   "items": [
+    {
+      "title": "Alaska Trimmed 12-Hour Probability of Precipitation Forecast",
+      "category": "map",
+      "image": "images/20261228_232532_alaska-trimmed-12-hour-probability-of-precipitation-forecast_46ed6029.jpg",
+      "md5": "46ed602929d594776f15ddef6afcbfdd",
+      "updated_at": "2026-12-28T23:25:32Z"
+    },
     {
       "title": "National Total Quantitative Precipitation Forecast",
       "category": "map",
