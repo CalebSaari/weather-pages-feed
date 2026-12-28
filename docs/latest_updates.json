@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:37:02Z",
+  "updated_at": "2026-12-28T13:37:05Z",
   "items": [
+    {
+      "title": "OSPO SST Contour - Gulf with Gulf of America (Filled Contour)",
+      "category": "map",
+      "image": "images/20261228_133705_ospo-sst-contour-gulf-with-gulf-of-america-filled-contour_03756c10.jpg",
+      "md5": "03756c10b80b02d65fa7a42db5341a92",
+      "updated_at": "2026-12-28T13:37:05Z"
+    },
     {
       "title": "OSPO SST Contour - Gulf with Gulf of America (Contoured Field)",
       "category": "map",
