@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:08:14Z",
+  "updated_at": "2026-12-28T13:08:17Z",
   "items": [
+    {
+      "title": "Hawaii Past 24-Hour Rainfall Map",
+      "category": "map",
+      "image": "images/20261228_130817_hawaii-past-24-hour-rainfall-map_96a85e20.jpg",
+      "md5": "96a85e207f6066ccd20594e9338bdef6",
+      "updated_at": "2026-12-28T13:08:17Z"
+    },
     {
       "title": "Alaska APRFC FOP Map",
       "category": "map",
