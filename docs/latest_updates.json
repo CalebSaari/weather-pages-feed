@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:41:47Z",
+  "updated_at": "2026-12-28T13:41:51Z",
   "items": [
+    {
+      "title": "CPC Stratospheric Intrusion GFS 0h - Height 2 PVU (NA)",
+      "category": "map",
+      "image": "images/20261228_134151_cpc-stratospheric-intrusion-gfs-0h-height-2-pvu-na_2bc02513.jpg",
+      "md5": "2bc02513c7cf0e86f29216cce7fabe3b",
+      "updated_at": "2026-12-28T13:41:51Z"
+    },
     {
       "title": "CPC Stratosphere GFS 0h Ozone - 400 hPa O3mr (ppbv) (SH)",
       "category": "map",
