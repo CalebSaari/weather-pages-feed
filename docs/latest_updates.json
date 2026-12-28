@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T23:29:52Z",
+  "updated_at": "2026-12-28T23:29:55Z",
   "items": [
+    {
+      "title": "WPC 72-Hour Snowfall Forecast - Expected Amount",
+      "category": "map",
+      "image": "images/20261228_232955_wpc-72-hour-snowfall-forecast-expected-amount_9ad22efe.jpg",
+      "md5": "9ad22efeccb470427bb1b1562200d842",
+      "updated_at": "2026-12-28T23:29:55Z"
+    },
     {
       "title": "WPC 72-Hour Ice Forecast - At least 1.5 inches",
       "category": "map",
