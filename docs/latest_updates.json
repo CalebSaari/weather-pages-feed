@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:10:14Z",
+  "updated_at": "2026-12-28T13:10:17Z",
   "items": [
+    {
+      "title": "Alaska Trimmed 12-Hour Probability of Precipitation Forecast",
+      "category": "map",
+      "image": "images/20261228_131017_alaska-trimmed-12-hour-probability-of-precipitation-forecast_cd95934c.jpg",
+      "md5": "cd95934ce13ab4f38d3af2b3dd5cd94d",
+      "updated_at": "2026-12-28T13:10:17Z"
+    },
     {
       "title": "Ohio RFC Significant River Flood Outlook",
       "category": "map",
