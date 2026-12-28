@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:43:04Z",
+  "updated_at": "2026-12-28T13:43:07Z",
   "items": [
+    {
+      "title": "CPC CFSR Isentropic Analysis - 550K PV (SH)",
+      "category": "map",
+      "image": "images/20261228_134307_cpc-cfsr-isentropic-analysis-550k-pv-sh_aa9d6c8e.jpg",
+      "md5": "aa9d6c8e254871137002743a30f6dc13",
+      "updated_at": "2026-12-28T13:43:07Z"
+    },
     {
       "title": "CPC CFSR Isentropic Analysis - 450K PV (NH)",
       "category": "map",
