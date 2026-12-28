@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T23:29:24Z",
+  "updated_at": "2026-12-28T23:29:27Z",
   "items": [
+    {
+      "title": "WPC 72-Hour Ice Forecast - Low End Amount",
+      "category": "map",
+      "image": "images/20261228_232927_wpc-72-hour-ice-forecast-low-end-amount_824f9124.jpg",
+      "md5": "824f9124dad1b2dc79189e15515dbe34",
+      "updated_at": "2026-12-28T23:29:27Z"
+    },
     {
       "title": "WPC 72-Hour Ice Forecast - High End Amount",
       "category": "map",
