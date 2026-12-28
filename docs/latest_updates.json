@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T23:33:21Z",
+  "updated_at": "2026-12-28T23:33:24Z",
   "items": [
+    {
+      "title": "Alaska Trimmed Minimum Relative Humidity Forecast",
+      "category": "map",
+      "image": "images/20261228_233324_alaska-trimmed-minimum-relative-humidity-forecast_75090870.jpg",
+      "md5": "75090870e7a12c63a807b65766835850",
+      "updated_at": "2026-12-28T23:33:24Z"
+    },
     {
       "title": "Alaska Trimmed Minimum Temperature Forecast",
       "category": "map",
