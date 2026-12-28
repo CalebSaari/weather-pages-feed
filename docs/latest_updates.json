@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:06:26Z",
+  "updated_at": "2026-12-28T13:08:04Z",
   "items": [
+    {
+      "title": "WPC Excessive Rainfall 94E/WBG",
+      "category": "map",
+      "image": "images/20261228_130804_wpc-excessive-rainfall-94e-wbg_04cfcf00.jpg",
+      "md5": "04cfcf00b3eda7d453ccfdcb9800c98a",
+      "updated_at": "2026-12-28T13:08:04Z"
+    },
     {
       "title": "ECMWF Charts - Tropical Cyclone Strike Probability & Tracks",
       "category": "map",
