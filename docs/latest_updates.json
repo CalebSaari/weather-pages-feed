@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T04:06:01Z",
+  "updated_at": "2026-12-28T04:06:05Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Surface) - 3-Hour Temp Change",
+      "category": "map",
+      "image": "images/20261228_040605_spc-mesoanalysis-0h-surface-3-hour-temp-change_6c89f11c.jpg",
+      "md5": "6c89f11c50d83204a56f7e54fb834383",
+      "updated_at": "2026-12-28T04:06:05Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Surface) - 2-Hour Pressure Change",
       "category": "map",
