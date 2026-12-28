@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:04:18Z",
+  "updated_at": "2026-12-28T13:04:22Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Beta) - Tornadic Tilting & Stretching",
+      "category": "map",
+      "image": "images/20261228_130422_spc-mesoanalysis-0h-beta-tornadic-tilting-stretching_a9ee9f00.jpg",
+      "md5": "a9ee9f002c438e7d4938f37857f30f9c",
+      "updated_at": "2026-12-28T13:04:22Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Beta) - Tornadic 0-1km EHI",
       "category": "map",
