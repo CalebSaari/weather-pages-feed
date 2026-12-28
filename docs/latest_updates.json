@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:06:23Z",
+  "updated_at": "2026-12-28T13:06:26Z",
   "items": [
+    {
+      "title": "ECMWF Charts - Tropical Cyclone Strike Probability & Tracks",
+      "category": "map",
+      "image": "images/20261228_130626_ecmwf-charts-tropical-cyclone-strike-probability-tracks_6e69f998.jpg",
+      "md5": "6e69f99866f88218cf49c7edf7bbbf53",
+      "updated_at": "2026-12-28T13:06:26Z"
+    },
     {
       "title": "Cyclocane Spaghetti Model Intensity Graph - 96SH",
       "category": "graph",
