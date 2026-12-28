@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T12:56:27Z",
+  "updated_at": "2026-12-28T12:56:30Z",
   "items": [
+    {
+      "title": "SPC Severe Weather Storm Reports Map (Yesterday)",
+      "category": "map",
+      "image": "images/20261228_125630_spc-severe-weather-storm-reports-map-yesterday_6f0eeec7.jpg",
+      "md5": "6f0eeec7b3c252963fc1cfd9f9d05b98",
+      "updated_at": "2026-12-28T12:56:30Z"
+    },
     {
       "title": "National Total Extreme Probability Forecast",
       "category": "map",
