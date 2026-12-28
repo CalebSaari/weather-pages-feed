@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:28:10Z",
+  "updated_at": "2026-12-28T13:28:12Z",
   "items": [
+    {
+      "title": "NWS Watch, Warning, Advisory Display Map (US)",
+      "category": "map",
+      "image": "images/20261228_132812_nws-watch-warning-advisory-display-map-us_ece74063.jpg",
+      "md5": "ece740638c5d87eb274c91ff756f4432",
+      "updated_at": "2026-12-28T13:28:12Z"
+    },
     {
       "title": "CPC Week 1 Calculated Averaged Evaporation Outlook",
       "category": "map",
