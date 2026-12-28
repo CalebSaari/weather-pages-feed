@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T23:12:01Z",
+  "updated_at": "2026-12-28T23:12:03Z",
   "items": [
+    {
+      "title": "Cyclocane Tropical Weather Outlook - Atlantic",
+      "category": "map",
+      "image": "images/20261228_231203_cyclocane-tropical-weather-outlook-atlantic_6f93203c.jpg",
+      "md5": "6f93203c2c0af11f025ff05f2a3fe5cf",
+      "updated_at": "2026-12-28T23:12:03Z"
+    },
     {
       "title": "Cyclocane Tropical Weather Outlook - Fiji",
       "category": "map",
