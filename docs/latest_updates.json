@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T04:24:52Z",
+  "updated_at": "2026-12-28T04:24:55Z",
   "items": [
+    {
+      "title": "National Maximum Temperature Forecast",
+      "category": "map",
+      "image": "images/20261228_042455_national-maximum-temperature-forecast_8e0dd29e.jpg",
+      "md5": "8e0dd29e5a09494cbb4d40d4eddbcec7",
+      "updated_at": "2026-12-28T04:24:55Z"
+    },
     {
       "title": "WPC NAM Alaska Surface 5",
       "category": "map",
