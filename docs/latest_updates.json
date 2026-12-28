@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:36:07Z",
+  "updated_at": "2026-12-28T13:36:10Z",
   "items": [
+    {
+      "title": "OSPO SST Contour - Bering Strait (Contoured Field)",
+      "category": "map",
+      "image": "images/20261228_133610_ospo-sst-contour-bering-strait-contoured-field_4163099f.jpg",
+      "md5": "4163099f5bfbeb3bb39d20f3fcb25eff",
+      "updated_at": "2026-12-28T13:36:10Z"
+    },
     {
       "title": "OSPO SST Contour - Bering Strait (Colored Field)",
       "category": "map",
