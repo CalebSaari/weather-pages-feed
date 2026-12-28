@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:39:59Z",
+  "updated_at": "2026-12-28T13:40:02Z",
   "items": [
+    {
+      "title": "CPC Stratosphere GFS 0h Total Ozone (DU) (SH)",
+      "category": "map",
+      "image": "images/20261228_134002_cpc-stratosphere-gfs-0h-total-ozone-du-sh_626d17ee.jpg",
+      "md5": "626d17eea4a63daab51328f80b597d86",
+      "updated_at": "2026-12-28T13:40:02Z"
+    },
     {
       "title": "CPC Stratosphere GFS 0h Total Ozone (DU) (NH)",
       "category": "map",
