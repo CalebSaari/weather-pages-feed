@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:10:48Z",
+  "updated_at": "2026-12-28T13:10:51Z",
   "items": [
+    {
+      "title": "NOAA National Water Prediction Service (NWPS) - River Gauge Map",
+      "category": "map",
+      "image": "images/20261228_131051_noaa-national-water-prediction-service-nwps-river-gauge-map_3e35e031.jpg",
+      "md5": "3e35e03168e320720b2f38e1417f1a99",
+      "updated_at": "2026-12-28T13:10:51Z"
+    },
     {
       "title": "CPC GFS Week 1 Accumulated Precipitation Outlook",
       "category": "map",
