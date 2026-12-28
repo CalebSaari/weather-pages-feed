@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T04:38:30Z",
+  "updated_at": "2026-12-28T04:38:33Z",
   "items": [
+    {
+      "title": "JMA AMeDAS Map - Wind Speed & Direction",
+      "category": "map",
+      "image": "images/20261228_043833_jma-amedas-map-wind-speed-direction_b3d9c92e.jpg",
+      "md5": "b3d9c92e7a7cb7bb6434806e474ddd19",
+      "updated_at": "2026-12-28T04:38:33Z"
+    },
     {
       "title": "JMA AMeDAS Map - Precipitation (24-Hour)",
       "category": "map",
