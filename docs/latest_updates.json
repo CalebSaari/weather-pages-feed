@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T12:54:43Z",
+  "updated_at": "2026-12-28T12:54:46Z",
   "items": [
+    {
+      "title": "OPC East and Central North Pacific High Seas Forecast (HSFEPI)",
+      "category": "discussion",
+      "image": "images/20261228_125446_opc-east-and-central-north-pacific-high-seas-forecast-hsfepi_5738d6b0.jpg",
+      "md5": "5738d6b05eacf6cd16dfd0530ff81341",
+      "updated_at": "2026-12-28T12:54:46Z"
+    },
     {
       "title": "OPC North Pacific High Seas Forecast (HSFEP1)",
       "category": "discussion",
