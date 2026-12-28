@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T04:38:40Z",
+  "updated_at": "2026-12-28T04:38:43Z",
   "items": [
+    {
+      "title": "JMA AMeDAS Map - Humidity",
+      "category": "map",
+      "image": "images/20261228_043843_jma-amedas-map-humidity_6254e861.jpg",
+      "md5": "6254e861856c8a2e58dd79abae7a9bca",
+      "updated_at": "2026-12-28T04:38:43Z"
+    },
     {
       "title": "JMA AMeDAS Map - Snow Depth",
       "category": "map",
