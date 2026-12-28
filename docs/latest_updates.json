@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T23:19:12Z",
+  "updated_at": "2026-12-28T23:19:15Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Composite Indices) - VGP - Sfc-3km",
+      "category": "map",
+      "image": "images/20261228_231915_spc-mesoanalysis-0h-composite-indices-vgp-sfc-3km_dca53a97.jpg",
+      "md5": "dca53a978ef55553ad798bd71629a5df",
+      "updated_at": "2026-12-28T23:19:15Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Composite Indices) - EHI - Sfc-3km",
       "category": "map",
