@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:42:51Z",
+  "updated_at": "2026-12-28T13:42:54Z",
   "items": [
+    {
+      "title": "CPC Polar Stratosphere - North Poleward Eddy Heat Flux (100 hPa)",
+      "category": "map",
+      "image": "images/20261228_134254_cpc-polar-stratosphere-north-poleward-eddy-heat-flux-100-hpa_62274793.jpg",
+      "md5": "622747931bda11c48eed7eebd4323507",
+      "updated_at": "2026-12-28T13:42:54Z"
+    },
     {
       "title": "CPC Polar Stratosphere - South Poleward Eddy Heat Flux (100 hPa)",
       "category": "map",
