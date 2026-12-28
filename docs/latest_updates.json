@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T04:17:07Z",
+  "updated_at": "2026-12-28T04:17:10Z",
   "items": [
+    {
+      "title": "WPC Hawaii 72-Hour QPF - 50th Percentile",
+      "category": "map",
+      "image": "images/20261228_041710_wpc-hawaii-72-hour-qpf-50th-percentile_a9a72fa1.jpg",
+      "md5": "a9a72fa1a06c6e0b73fffa6c035a9b53",
+      "updated_at": "2026-12-28T04:17:10Z"
+    },
     {
       "title": "WPC Hawaii 72-Hour QPF - 25th Percentile",
       "category": "map",
