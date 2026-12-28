@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:00:49Z",
+  "updated_at": "2026-12-28T13:00:52Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Wind Shear) - 850 and 500mb Winds",
+      "category": "map",
+      "image": "images/20261228_130052_spc-mesoanalysis-0h-wind-shear-850-and-500mb-winds_71108aec.jpg",
+      "md5": "71108aec63989587a77dc7b74a81ccf3",
+      "updated_at": "2026-12-28T13:00:52Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Wind Shear) - 850-300mb Mean Wind",
       "category": "map",
