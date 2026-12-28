@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:43:10Z",
+  "updated_at": "2026-12-28T13:43:13Z",
   "items": [
+    {
+      "title": "CPC CFSR Isentropic Analysis - 450K Temperature (SH)",
+      "category": "map",
+      "image": "images/20261228_134313_cpc-cfsr-isentropic-analysis-450k-temperature-sh_f9bcce2c.jpg",
+      "md5": "f9bcce2cf331d5cfafc91dd4d7b75f20",
+      "updated_at": "2026-12-28T13:43:13Z"
+    },
     {
       "title": "CPC CFSR Isentropic Analysis - 450K Temperature (NH)",
       "category": "map",
