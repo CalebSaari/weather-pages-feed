@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:36:37Z",
+  "updated_at": "2026-12-28T13:36:42Z",
   "items": [
+    {
+      "title": "OSPO SST Contour - Extended Equatorial Pacific (Contoured Field)",
+      "category": "map",
+      "image": "images/20261228_133642_ospo-sst-contour-extended-equatorial-pacific-contoured-field_81367c7d.jpg",
+      "md5": "81367c7df4ca87953fc3c17ddd280385",
+      "updated_at": "2026-12-28T13:36:42Z"
+    },
     {
       "title": "OSPO SST Contour - Extended Equatorial Pacific (Colored Field)",
       "category": "map",
