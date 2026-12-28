@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:37:05Z",
+  "updated_at": "2026-12-28T13:37:09Z",
   "items": [
+    {
+      "title": "OSPO SST Contour - Hawaii (Colored Field)",
+      "category": "map",
+      "image": "images/20261228_133709_ospo-sst-contour-hawaii-colored-field_5e55f4f7.jpg",
+      "md5": "5e55f4f78153ceea11382a40f89fc21a",
+      "updated_at": "2026-12-28T13:37:09Z"
+    },
     {
       "title": "OSPO SST Contour - Gulf with Gulf of America (Filled Contour)",
       "category": "map",
