@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:02:25Z",
+  "updated_at": "2026-12-28T13:02:28Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Multi-Parameter) - Sfc-3km Lapse Rate / Sfc-3km MLCAPE",
+      "category": "map",
+      "image": "images/20261228_130228_spc-mesoanalysis-0h-multi-parameter-sfc-3km-lapse-rate-sfc-3_b992d69b.jpg",
+      "md5": "b992d69b4ad62fc505ac4eab81dfdb2a",
+      "updated_at": "2026-12-28T13:02:28Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Multi-Parameter) - LCL Height / Sfc-1km SR Helicity",
       "category": "map",
