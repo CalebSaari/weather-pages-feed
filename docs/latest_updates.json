@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:37:50Z",
+  "updated_at": "2026-12-28T13:37:54Z",
   "items": [
+    {
+      "title": "OSPO SST Contour - US Atlantic (Filled Contour)",
+      "category": "map",
+      "image": "images/20261228_133754_ospo-sst-contour-us-atlantic-filled-contour_1c596421.jpg",
+      "md5": "1c596421670156c127447144e27c1fea",
+      "updated_at": "2026-12-28T13:37:54Z"
+    },
     {
       "title": "OSPO SST Contour - US Atlantic (Contoured Field)",
       "category": "map",
