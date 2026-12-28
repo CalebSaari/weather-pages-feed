@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:42:33Z",
+  "updated_at": "2026-12-28T13:42:36Z",
   "items": [
+    {
+      "title": "CPC Polar Stratosphere - S.H. Polar Vortex Area at 550K",
+      "category": "map",
+      "image": "images/20261228_134236_cpc-polar-stratosphere-s-h-polar-vortex-area-at-550k_4789f11c.jpg",
+      "md5": "4789f11cb92bc5e163510f0279cf526f",
+      "updated_at": "2026-12-28T13:42:36Z"
+    },
     {
       "title": "CPC Polar Stratosphere - S.H. Polar Vortex Area at 450K",
       "category": "map",
