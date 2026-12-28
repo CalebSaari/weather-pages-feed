@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T23:45:51Z",
+  "updated_at": "2026-12-28T23:45:54Z",
   "items": [
+    {
+      "title": "ECCC Sea Ice Cover Analysis",
+      "category": "map",
+      "image": "images/20261228_234554_eccc-sea-ice-cover-analysis_a91071ff.jpg",
+      "md5": "a91071ff50e7e95ac79c285faadb0b2d",
+      "updated_at": "2026-12-28T23:45:54Z"
+    },
     {
       "title": "ECCC Sea Surface Temperature Analysis",
       "category": "map",
