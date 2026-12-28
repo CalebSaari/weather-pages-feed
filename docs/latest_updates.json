@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T23:42:28Z",
+  "updated_at": "2026-12-28T23:42:31Z",
   "items": [
+    {
+      "title": "WMO Severe Weather Information Centre 3.0 - Global Warnings & TC Map",
+      "category": "map",
+      "image": "images/20261228_234231_wmo-severe-weather-information-centre-3-0-global-warnings-tc_c6b987f1.jpg",
+      "md5": "c6b987f1e1989deb61f3cd237f2fbf6c",
+      "updated_at": "2026-12-28T23:42:31Z"
+    },
     {
       "title": "VolcanoTracker - Taal Volcano (Philippines)",
       "category": "map",
