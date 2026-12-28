@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T23:15:03Z",
+  "updated_at": "2026-12-28T23:15:05Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Surface) - 3-Hour Temp Change",
+      "category": "map",
+      "image": "images/20261228_231505_spc-mesoanalysis-0h-surface-3-hour-temp-change_c226de14.jpg",
+      "md5": "c226de145a46368a5c02d7c956ba3952",
+      "updated_at": "2026-12-28T23:15:05Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Surface) - Deformation and Axes of Dilatation (Sfc)",
       "category": "map",
