@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:29:56Z",
+  "updated_at": "2026-12-28T13:29:59Z",
   "items": [
+    {
+      "title": "OSPO SST Contour - Washington/Oregon Coast (Filled Contour)",
+      "category": "map",
+      "image": "images/20261228_132959_ospo-sst-contour-washington-oregon-coast-filled-contour_43d5ace4.jpg",
+      "md5": "43d5ace492ddd3cb29925e49b0cc4eb3",
+      "updated_at": "2026-12-28T13:29:59Z"
+    },
     {
       "title": "CPC Seasonal Soil Moisture Precip-Temp Outlook (Lead 1)",
       "category": "map",
