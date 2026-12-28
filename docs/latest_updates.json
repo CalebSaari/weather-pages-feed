@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T12:59:48Z",
+  "updated_at": "2026-12-28T12:59:51Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Thermodynamics) - 3-Hour 100mb Mixed-Layer CAPE Change",
+      "category": "map",
+      "image": "images/20261228_125951_spc-mesoanalysis-0h-thermodynamics-3-hour-100mb-mixed-layer-_1d8fe31c.jpg",
+      "md5": "1d8fe31c8c4e90a5b852ce1ebd73f8a7",
+      "updated_at": "2026-12-28T12:59:51Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Thermodynamics) - 3-Hour Surface-Based CIN Change",
       "category": "map",
