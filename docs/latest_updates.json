@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:21:20Z",
+  "updated_at": "2026-12-28T13:21:32Z",
   "items": [
+    {
+      "title": "NWS Ice Accumulation Analysis (CRH)",
+      "category": "map",
+      "image": "images/20261228_132132_nws-ice-accumulation-analysis-crh_525e0027.jpg",
+      "md5": "525e00278527b4344eb22125b83bf7a4",
+      "updated_at": "2026-12-28T13:21:32Z"
+    },
     {
       "title": "NWS Snowfall Analysis (24-Hour)",
       "category": "map",
