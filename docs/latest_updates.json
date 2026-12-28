@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T04:37:50Z",
+  "updated_at": "2026-12-28T04:37:52Z",
   "items": [
+    {
+      "title": "Canada Observed 24-Hour Snowfall Map",
+      "category": "map",
+      "image": "images/20261228_043752_canada-observed-24-hour-snowfall-map_1a0c42ab.jpg",
+      "md5": "1a0c42ab792a83c30899d44364c6654c",
+      "updated_at": "2026-12-28T04:37:52Z"
+    },
     {
       "title": "Australia Observed 24-Hour Snowfall Map",
       "category": "map",
