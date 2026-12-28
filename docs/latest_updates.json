@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:01:02Z",
+  "updated_at": "2026-12-28T13:01:04Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Composite Indices) - Supercell Composite",
+      "category": "map",
+      "image": "images/20261228_130104_spc-mesoanalysis-0h-composite-indices-supercell-composite_a1b395af.jpg",
+      "md5": "a1b395af250501c268b9b7a718c47c56",
+      "updated_at": "2026-12-28T13:01:04Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Wind Shear) - 3hr Sfc-6km Bulk Shear Change",
       "category": "map",
