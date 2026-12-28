@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T12:56:33Z",
+  "updated_at": "2026-12-28T12:56:36Z",
   "items": [
+    {
+      "title": "SPC Upper Air 1-Day Loop - Surface",
+      "category": "map",
+      "image": "images/20261228_125636_spc-upper-air-1-day-loop-surface_f3827023.jpg",
+      "md5": "f3827023a9f698e877e71401912fc1b1",
+      "updated_at": "2026-12-28T12:56:36Z"
+    },
     {
       "title": "SPC Preliminary Storm Report Trend Graph",
       "category": "graph",
