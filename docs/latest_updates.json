@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:42:45Z",
+  "updated_at": "2026-12-28T13:42:48Z",
   "items": [
+    {
+      "title": "CPC Polar Stratosphere - N.H. PSC-1 Area (<-78C at 450K)",
+      "category": "map",
+      "image": "images/20261228_134248_cpc-polar-stratosphere-n-h-psc-1-area-78c-at-450k_fdc6aa9a.jpg",
+      "md5": "fdc6aa9a62635724bb5856d7a6ecf94d",
+      "updated_at": "2026-12-28T13:42:48Z"
+    },
     {
       "title": "CPC Polar Stratosphere - N.H. Polar Vortex Area at 450K",
       "category": "map",
