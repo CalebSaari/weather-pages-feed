@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T04:11:17Z",
+  "updated_at": "2026-12-28T04:11:21Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Multi-Parameter) - Hail Parameters",
+      "category": "map",
+      "image": "images/20261228_041121_spc-mesoanalysis-0h-multi-parameter-hail-parameters_cab2b64e.jpg",
+      "md5": "cab2b64e93e88d188592a3d8adc22d71",
+      "updated_at": "2026-12-28T04:11:21Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Multi-Parameter) - Sfc Dwpt / 700-500mb Lapse Rates",
       "category": "map",
