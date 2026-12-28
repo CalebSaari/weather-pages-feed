@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:35:06Z",
+  "updated_at": "2026-12-28T13:35:09Z",
   "items": [
+    {
+      "title": "OSPO 5 km Geo-Polar Blended SST (bdn)",
+      "category": "map",
+      "image": "images/20261228_133509_ospo-5-km-geo-polar-blended-sst-bdn_585b29fa.jpg",
+      "md5": "585b29fae4a2f61727f5a4729ff96d52",
+      "updated_at": "2026-12-28T13:35:09Z"
+    },
     {
       "title": "OSPO Coral Bleaching 5km Portal",
       "category": "map",
