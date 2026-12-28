@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:21:45Z",
+  "updated_at": "2026-12-28T13:21:48Z",
   "items": [
+    {
+      "title": "NOHRSC 24-Hr Average Temp - Today (Dec 28)",
+      "category": "map",
+      "image": "images/20261228_132148_nohrsc-24-hr-average-temp-today-dec-28_02ee786a.jpg",
+      "md5": "02ee786a80310e09ce37c9a7c345704f",
+      "updated_at": "2026-12-28T13:21:48Z"
+    },
     {
       "title": "NOHRSC Snow Depth - Today (Dec 28)",
       "category": "map",
