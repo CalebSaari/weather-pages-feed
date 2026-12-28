@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:21:51Z",
+  "updated_at": "2026-12-28T13:21:53Z",
   "items": [
+    {
+      "title": "NOHRSC 24-Hr Snow Precip - Today (Dec 28)",
+      "category": "map",
+      "image": "images/20261228_132153_nohrsc-24-hr-snow-precip-today-dec-28_e6c51589.jpg",
+      "md5": "e6c51589a3ad17a576906abfaa8a3e1d",
+      "updated_at": "2026-12-28T13:21:53Z"
+    },
     {
       "title": "NOHRSC 24-Hr SWE Change - Today (Dec 28)",
       "category": "map",
