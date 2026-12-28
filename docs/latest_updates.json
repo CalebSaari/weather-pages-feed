@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:34:36Z",
+  "updated_at": "2026-12-28T13:34:43Z",
   "items": [
+    {
+      "title": "Ocean Weather Pacific Full 00hr Surface",
+      "category": "map",
+      "image": "images/20261228_133443_ocean-weather-pacific-full-00hr-surface_ef1f993c.jpg",
+      "md5": "ef1f993c10e2725a66cc1e8e39dff643",
+      "updated_at": "2026-12-28T13:34:43Z"
+    },
     {
       "title": "Ocean Weather Arctic 24hr Surface",
       "category": "map",
