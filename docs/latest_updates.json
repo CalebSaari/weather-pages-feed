@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:29:28Z",
+  "updated_at": "2026-12-28T13:29:31Z",
   "items": [
+    {
+      "title": "CPC Daily Soil Moisture Forecast",
+      "category": "map",
+      "image": "images/20261228_132931_cpc-daily-soil-moisture-forecast_797b5c11.jpg",
+      "md5": "797b5c119f85ec4c2c28831ae84aceba",
+      "updated_at": "2026-12-28T13:29:31Z"
+    },
     {
       "title": "National 24-Hour Evapotranspiration Departure Forecast",
       "category": "map",
