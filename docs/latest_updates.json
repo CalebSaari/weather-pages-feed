@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T23:14:25Z",
+  "updated_at": "2026-12-28T23:14:28Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Observations) - Visible Satellite",
+      "category": "map",
+      "image": "images/20261228_231428_spc-mesoanalysis-0h-observations-visible-satellite_b29b886e.jpg",
+      "md5": "b29b886e2585940d20ec399ee86601d1",
+      "updated_at": "2026-12-28T23:14:28Z"
+    },
     {
       "title": "SPC Upper Air 1-Day Loop - 250 mb",
       "category": "map",
