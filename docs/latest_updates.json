@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:35:34Z",
+  "updated_at": "2026-12-28T13:35:38Z",
   "items": [
+    {
+      "title": "OSPO SST Contour - Global (Filled Contour)",
+      "category": "map",
+      "image": "images/20261228_133538_ospo-sst-contour-global-filled-contour_1ca493ee.jpg",
+      "md5": "1ca493ee4b7798586a6ce0d80f058cd0",
+      "updated_at": "2026-12-28T13:35:38Z"
+    },
     {
       "title": "OSPO SST Contour - Global (Contoured Field, Hi-Res)",
       "category": "map",
