@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T12:58:16Z",
+  "updated_at": "2026-12-28T12:58:19Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Upper Air) - 925mb Frontogenesis",
+      "category": "map",
+      "image": "images/20261228_125819_spc-mesoanalysis-0h-upper-air-925mb-frontogenesis_2e79258a.jpg",
+      "md5": "2e79258ab905a2d2483622e149154fd2",
+      "updated_at": "2026-12-28T12:58:19Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Upper Air) - Sfc Frontogenesis",
       "category": "map",
