@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T23:11:31Z",
+  "updated_at": "2026-12-28T23:11:48Z",
   "items": [
+    {
+      "title": "WPC Extended Forecast Discussion",
+      "category": "discussion",
+      "image": "images/20261228_231148_wpc-extended-forecast-discussion_d20e7dbc.jpg",
+      "md5": "d20e7dbcefc8f3172c89d16b79fb543f",
+      "updated_at": "2026-12-28T23:11:48Z"
+    },
     {
       "title": "SPC Day 1 Text Outlook",
       "category": "discussion",
