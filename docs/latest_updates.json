@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:21:42Z",
+  "updated_at": "2026-12-28T13:21:45Z",
   "items": [
+    {
+      "title": "NOHRSC Snow Depth - Today (Dec 28)",
+      "category": "map",
+      "image": "images/20261228_132145_nohrsc-snow-depth-today-dec-28_a20b5623.jpg",
+      "md5": "a20b5623aa5f70d936ef5dc4ac0877c0",
+      "updated_at": "2026-12-28T13:21:45Z"
+    },
     {
       "title": "NOHRSC Snow Water Equivalent (SWE) - Today (Dec 28)",
       "category": "map",
