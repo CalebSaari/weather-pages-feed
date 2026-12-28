@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T23:19:27Z",
+  "updated_at": "2026-12-28T23:19:30Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Multi-Parameter) - LCL Height / Sfc-1km SR Helicity",
+      "category": "map",
+      "image": "images/20261228_231930_spc-mesoanalysis-0h-multi-parameter-lcl-height-sfc-1km-sr-he_feb7ca4e.jpg",
+      "md5": "feb7ca4e24f7fa7e73670239ddf30795",
+      "updated_at": "2026-12-28T23:19:30Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Multi-Parameter) - Most-Unstable LI / 850 & 500mb Winds",
       "category": "map",
