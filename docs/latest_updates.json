@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T13:29:34Z",
+  "updated_at": "2026-12-28T13:29:38Z",
   "items": [
+    {
+      "title": "U.S. Drought Monitor (Page 1)",
+      "category": "map",
+      "image": "images/20261228_132938_u-s-drought-monitor-page-1_4610f524.jpg",
+      "md5": "4610f524fd817127dda016e5761fa415",
+      "updated_at": "2026-12-28T13:29:38Z"
+    },
     {
       "title": "CPC Monthly Soil Moisture Outlook (Lead 1)",
       "category": "map",
