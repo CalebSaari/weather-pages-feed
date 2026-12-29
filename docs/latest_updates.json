@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T14:33:43Z",
+  "updated_at": "2026-12-29T14:33:46Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Beta) - Tornadic 0-1km EHI",
+      "category": "map",
+      "image": "images/20261229_143346_spc-mesoanalysis-0h-beta-tornadic-0-1km-ehi_ca2ba421.jpg",
+      "md5": "ca2ba42111a3e2b94a6f1e4318ab3039",
+      "updated_at": "2026-12-29T14:33:46Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Beta) - CWASP",
       "category": "map",
