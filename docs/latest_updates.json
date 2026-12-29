@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T14:33:02Z",
+  "updated_at": "2026-12-29T14:33:06Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Winter Weather) - Dendritic Growth Layer RH",
+      "category": "map",
+      "image": "images/20261229_143306_spc-mesoanalysis-0h-winter-weather-dendritic-growth-layer-rh_d4f0d01d.jpg",
+      "md5": "d4f0d01d2bfb905621e75d6a102bafcc",
+      "updated_at": "2026-12-29T14:33:06Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Winter Weather) - Dendritic Growth Layer Depth",
       "category": "map",
