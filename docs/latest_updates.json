@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T14:34:25Z",
+  "updated_at": "2026-12-29T14:35:48Z",
   "items": [
+    {
+      "title": "WPC Excessive Rainfall 94E/WBG",
+      "category": "map",
+      "image": "images/20261229_143548_wpc-excessive-rainfall-94e-wbg_9697799d.jpg",
+      "md5": "9697799d8f025b95440c9f41afa40c98",
+      "updated_at": "2026-12-29T14:35:48Z"
+    },
     {
       "title": "Cyclocane Interactive Spaghetti Model Map (Global View)",
       "category": "map",
