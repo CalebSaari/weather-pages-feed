@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T05:57:35Z",
+  "updated_at": "2026-12-29T14:22:29Z",
   "items": [
+    {
+      "title": "SPC Day 1 Text Outlook",
+      "category": "discussion",
+      "image": "images/20261229_142229_spc-day-1-text-outlook_e2b7dad5.jpg",
+      "md5": "e2b7dad54e5a3cfcfdc4eedfa8de6a81",
+      "updated_at": "2026-12-29T14:22:29Z"
+    },
     {
       "title": "WMO Severe Weather Information Centre 3.0 - Global Warnings & TC Map",
       "category": "map",
