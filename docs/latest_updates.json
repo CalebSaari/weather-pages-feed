@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T05:27:55Z",
+  "updated_at": "2026-12-29T05:27:59Z",
   "items": [
+    {
+      "title": "SPC Upper Air 1-Day Loop - 925 mb",
+      "category": "map",
+      "image": "images/20261229_052759_spc-upper-air-1-day-loop-925-mb_60f009be.gif",
+      "md5": "60f009be05e874889855779707bfc7ae",
+      "updated_at": "2026-12-29T05:27:59Z"
+    },
     {
       "title": "SPC Upper Air 1-Day Loop - Surface",
       "category": "map",
