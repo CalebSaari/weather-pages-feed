@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T21:51:40Z",
+  "updated_at": "2026-12-29T21:51:43Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Thermodynamics) - EL Temp / MUCAPE / MUCIN",
+      "category": "map",
+      "image": "images/20261229_215143_spc-mesoanalysis-0h-thermodynamics-el-temp-mucape-mucin_7c134ec4.jpg",
+      "md5": "7c134ec4d18716497eddc6aa2eb192e6",
+      "updated_at": "2026-12-29T21:51:43Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Thermodynamics) - CAPE - Most-Unstable / LPL Height",
       "category": "map",
