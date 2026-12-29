@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T05:28:14Z",
+  "updated_at": "2026-12-29T05:28:17Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Observations) - Surface Observations",
+      "category": "map",
+      "image": "images/20261229_052817_spc-mesoanalysis-0h-observations-surface-observations_6811260c.jpg",
+      "md5": "6811260c8f44fde18b7bde0730b2cbc7",
+      "updated_at": "2026-12-29T05:28:17Z"
+    },
     {
       "title": "SPC Upper Air 1-Day Loop - 250 mb",
       "category": "map",
