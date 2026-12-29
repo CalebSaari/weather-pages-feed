@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T05:33:48Z",
+  "updated_at": "2026-12-29T05:33:52Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Composite Indices) - MCS Maintenance",
+      "category": "map",
+      "image": "images/20261229_053352_spc-mesoanalysis-0h-composite-indices-mcs-maintenance_f37f37d7.jpg",
+      "md5": "f37f37d7df012a9b3d1f10c32f8b3151",
+      "updated_at": "2026-12-29T05:33:52Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Composite Indices) - Bulk Richardson Number",
       "category": "map",
