@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T05:33:23Z",
+  "updated_at": "2026-12-29T05:33:26Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Composite Indices) - Violent Tornado Parameter (VTP)",
+      "category": "map",
+      "image": "images/20261229_053326_spc-mesoanalysis-0h-composite-indices-violent-tornado-parame_4cb121b5.jpg",
+      "md5": "4cb121b5a758659b80d11046cb70576e",
+      "updated_at": "2026-12-29T05:33:26Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Composite Indices) - Non-Supercell Tornado",
       "category": "map",
