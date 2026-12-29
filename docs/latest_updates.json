@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T21:53:33Z",
+  "updated_at": "2026-12-29T21:53:36Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Composite Indices) - Supercell Composite (Left-Moving)",
+      "category": "map",
+      "image": "images/20261229_215336_spc-mesoanalysis-0h-composite-indices-supercell-composite-le_1bee9042.jpg",
+      "md5": "1bee9042f1299602d3dba24ca43ed548",
+      "updated_at": "2026-12-29T21:53:36Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Composite Indices) - Supercell Composite",
       "category": "map",
