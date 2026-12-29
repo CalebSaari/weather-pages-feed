@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T05:52:14Z",
+  "updated_at": "2026-12-29T05:52:17Z",
   "items": [
+    {
+      "title": "AWC GFA Forecast - Ceiling & Visibility",
+      "category": "map",
+      "image": "images/20261229_055217_awc-gfa-forecast-ceiling-visibility_c127aa6b.jpg",
+      "md5": "c127aa6b7fb1e0ffa9e891eb7a34280d",
+      "updated_at": "2026-12-29T05:52:17Z"
+    },
     {
       "title": "AWC GFA - Observations Map",
       "category": "map",
