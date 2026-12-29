@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T05:31:09Z",
+  "updated_at": "2026-12-29T05:31:13Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Thermodynamics) - Mid-Level Lapse Rates",
+      "category": "map",
+      "image": "images/20261229_053113_spc-mesoanalysis-0h-thermodynamics-mid-level-lapse-rates_e11a2c12.jpg",
+      "md5": "e11a2c129802efa89998c1a86fadb893",
+      "updated_at": "2026-12-29T05:31:13Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Thermodynamics) - Surface-Based Lifted Index",
       "category": "map",
