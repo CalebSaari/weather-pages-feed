@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T14:44:03Z",
+  "updated_at": "2026-12-29T14:44:06Z",
   "items": [
+    {
+      "title": "Alaska Trimmed Snow Amount Forecast",
+      "category": "map",
+      "image": "images/20261229_144406_alaska-trimmed-snow-amount-forecast_8a3ebc30.jpg",
+      "md5": "8a3ebc30b30149e1c9c85a56026e3471",
+      "updated_at": "2026-12-29T14:44:06Z"
+    },
     {
       "title": "National 24-Hour Snow Amount Exceedance (Extreme/Other) Forecast",
       "category": "map",
