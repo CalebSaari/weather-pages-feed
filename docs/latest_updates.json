@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T05:49:19Z",
+  "updated_at": "2026-12-29T05:49:23Z",
   "items": [
+    {
+      "title": "Guam Maximum Temperature Forecast",
+      "category": "map",
+      "image": "images/20261229_054923_guam-maximum-temperature-forecast_1b77ec07.jpg",
+      "md5": "1b77ec07a8a42463d4a1cd1e974ff23a",
+      "updated_at": "2026-12-29T05:49:23Z"
+    },
     {
       "title": "Hawaii Maximum Relative Humidity Forecast",
       "category": "map",
