@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T05:41:09Z",
+  "updated_at": "2026-12-29T05:41:12Z",
   "items": [
+    {
+      "title": "Alaska Trimmed Total Quantitative Precipitation Forecast",
+      "category": "map",
+      "image": "images/20261229_054112_alaska-trimmed-total-quantitative-precipitation-forecast_3d274ac5.jpg",
+      "md5": "3d274ac534fabdbdb54502dcf6a8f74e",
+      "updated_at": "2026-12-29T05:41:12Z"
+    },
     {
       "title": "Alaska Trimmed Quantitative Precipitation Forecast",
       "category": "map",
