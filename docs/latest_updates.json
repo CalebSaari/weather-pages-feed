@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T21:50:15Z",
+  "updated_at": "2026-12-29T21:50:18Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Upper Air) - 925mb Temp Advection",
+      "category": "map",
+      "image": "images/20261229_215018_spc-mesoanalysis-0h-upper-air-925mb-temp-advection_5a9e4dec.jpg",
+      "md5": "5a9e4dec957bccef7332f06662012fd0",
+      "updated_at": "2026-12-29T21:50:18Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Upper Air) - Deep Moist Convergence",
       "category": "map",
