@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T14:28:53Z",
+  "updated_at": "2026-12-29T14:28:56Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Wind Shear) - Bulk Shear - Effective",
+      "category": "map",
+      "image": "images/20261229_142856_spc-mesoanalysis-0h-wind-shear-bulk-shear-effective_c96deb23.jpg",
+      "md5": "c96deb2300dd139ca6664a08d3b829d2",
+      "updated_at": "2026-12-29T14:28:56Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Thermodynamics) - 6-Hour Mid-Level LR Change",
       "category": "map",
