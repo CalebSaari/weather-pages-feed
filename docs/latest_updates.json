@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T21:54:14Z",
+  "updated_at": "2026-12-29T21:54:17Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Composite Indices) - Bulk Richardson Number",
+      "category": "map",
+      "image": "images/20261229_215417_spc-mesoanalysis-0h-composite-indices-bulk-richardson-number_1fdedcd0.jpg",
+      "md5": "1fdedcd0b906b3cf2db8dbb98cf078b9",
+      "updated_at": "2026-12-29T21:54:17Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Composite Indices) - Craven/Brooks Sgfnt Severe",
       "category": "map",
