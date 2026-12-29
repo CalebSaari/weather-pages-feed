@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T14:37:55Z",
+  "updated_at": "2026-12-29T14:37:59Z",
   "items": [
+    {
+      "title": "National Quantitative Precipitation Forecast",
+      "category": "map",
+      "image": "images/20261229_143759_national-quantitative-precipitation-forecast_b74b8a96.jpg",
+      "md5": "b74b8a96b949fb86b3fcd9bf8bee800d",
+      "updated_at": "2026-12-29T14:37:59Z"
+    },
     {
       "title": "National 12-Hour Probability of Precipitation Forecast",
       "category": "map",
