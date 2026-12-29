@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T21:52:49Z",
+  "updated_at": "2026-12-29T21:52:52Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Wind Shear) - SR Helicity - Effective",
+      "category": "map",
+      "image": "images/20261229_215252_spc-mesoanalysis-0h-wind-shear-sr-helicity-effective_fb7c8348.jpg",
+      "md5": "fb7c834805ad7d8f901105c310f6f3c8",
+      "updated_at": "2026-12-29T21:52:52Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Wind Shear) - BRN Shear",
       "category": "map",
