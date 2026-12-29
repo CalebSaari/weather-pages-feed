@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T14:45:31Z",
+  "updated_at": "2026-12-29T21:46:22Z",
   "items": [
+    {
+      "title": "SPC Day 1 Text Outlook",
+      "category": "discussion",
+      "image": "images/20261229_214622_spc-day-1-text-outlook_31d2b75c.jpg",
+      "md5": "31d2b75c332dc3691ad478ee898a1255",
+      "updated_at": "2026-12-29T21:46:22Z"
+    },
     {
       "title": "National Minimum Relative Humidity Forecast",
       "category": "map",
