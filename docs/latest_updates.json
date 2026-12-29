@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T05:31:02Z",
+  "updated_at": "2026-12-29T05:31:05Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Thermodynamics) - CAPE - Downdraft",
+      "category": "map",
+      "image": "images/20261229_053105_spc-mesoanalysis-0h-thermodynamics-cape-downdraft_70b1b1ca.jpg",
+      "md5": "70b1b1caa965d0c5f75043216ecf0a3c",
+      "updated_at": "2026-12-29T05:31:05Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Thermodynamics) - CAPE - Normalized",
       "category": "map",
