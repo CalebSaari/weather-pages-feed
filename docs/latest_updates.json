@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T05:48:53Z",
+  "updated_at": "2026-12-29T05:48:56Z",
   "items": [
+    {
+      "title": "Alaska Trimmed Maximum Temperature Forecast",
+      "category": "map",
+      "image": "images/20261229_054856_alaska-trimmed-maximum-temperature-forecast_08e18ba3.jpg",
+      "md5": "08e18ba399402638d55a3ed89ed4c47b",
+      "updated_at": "2026-12-29T05:48:56Z"
+    },
     {
       "title": "National Extreme Wind Probability Forecast",
       "category": "map",
