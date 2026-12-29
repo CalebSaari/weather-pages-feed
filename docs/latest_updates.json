@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T14:29:49Z",
+  "updated_at": "2026-12-29T14:29:52Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Wind Shear) - 3hr Sfc-1km Bulk Shear Change",
+      "category": "map",
+      "image": "images/20261229_142952_spc-mesoanalysis-0h-wind-shear-3hr-sfc-1km-bulk-shear-change_f93e55b1.jpg",
+      "md5": "f93e55b1ab50ab0d994102d5d24dda3d",
+      "updated_at": "2026-12-29T14:29:52Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Wind Shear) - 850 and 500mb Winds",
       "category": "map",
