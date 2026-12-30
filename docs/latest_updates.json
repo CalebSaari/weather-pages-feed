@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-30T10:14:47Z",
+  "updated_at": "2026-12-30T10:14:51Z",
   "items": [
+    {
+      "title": "CPC US Hazards Outlook Discussion",
+      "category": "discussion",
+      "image": "images/20261230_101451_cpc-us-hazards-outlook-discussion_f8d14600.jpg",
+      "md5": "f8d1460095c0cb8176c772684b60ada0",
+      "updated_at": "2026-12-30T10:14:51Z"
+    },
     {
       "title": "WPC ERO Discussion",
       "category": "discussion",
