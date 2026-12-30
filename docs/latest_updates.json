@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-30T10:17:07Z",
+  "updated_at": "2026-12-30T10:17:11Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Observations) - Radar Base Reflectivity",
+      "category": "map",
+      "image": "images/20261230_101711_spc-mesoanalysis-0h-observations-radar-base-reflectivity_ef3f6821.jpg",
+      "md5": "ef3f68213221eb2100e06882965fd66d",
+      "updated_at": "2026-12-30T10:17:11Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Observations) - Visible Satellite",
       "category": "map",
