@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-30T02:28:20Z",
+  "updated_at": "2026-12-30T02:28:23Z",
   "items": [
+    {
+      "title": "SPC MD 2608 Detail",
+      "category": "discussion",
+      "image": "images/20261230_022823_spc-md-2608-detail_ba4e6357.jpg",
+      "md5": "ba4e6357062a950b0d561e59417f57f5",
+      "updated_at": "2026-12-30T02:28:23Z"
+    },
     {
       "title": "SPC MD Overview",
       "category": "discussion",
