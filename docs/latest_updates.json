@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-30T10:18:37Z",
+  "updated_at": "2026-12-30T18:17:55Z",
   "items": [
+    {
+      "title": "SPC Day 1 Text Outlook",
+      "category": "discussion",
+      "image": "images/20261230_181755_spc-day-1-text-outlook_bd863a20.jpg",
+      "md5": "bd863a2020d84fa4be11b47a2675cd26",
+      "updated_at": "2026-12-30T18:17:55Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Upper Air) - 850mb Temp Advection",
       "category": "map",
