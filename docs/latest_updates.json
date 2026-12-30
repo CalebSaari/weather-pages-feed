@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-30T02:32:15Z",
+  "updated_at": "2026-12-30T02:32:19Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Thermodynamics) - LFC Height",
+      "category": "map",
+      "image": "images/20261230_023219_spc-mesoanalysis-0h-thermodynamics-lfc-height_6d6be5bc.jpg",
+      "md5": "6d6be5bc5323a95c2efd9df8319efaa5",
+      "updated_at": "2026-12-30T02:32:19Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Thermodynamics) - LCL Height",
       "category": "map",
