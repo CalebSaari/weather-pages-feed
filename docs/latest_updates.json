@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-30T18:19:49Z",
+  "updated_at": "2026-12-30T18:19:52Z",
   "items": [
+    {
+      "title": "SPC MD 2611 Detail",
+      "category": "discussion",
+      "image": "images/20261230_181952_spc-md-2611-detail_30b3a60e.jpg",
+      "md5": "30b3a60e6f9de0afdf6c92b029423df7",
+      "updated_at": "2026-12-30T18:19:52Z"
+    },
     {
       "title": "JMA High-Resolution Precipitation Nowcasts (Rain, Lightning, Tornado)",
       "category": "map",
