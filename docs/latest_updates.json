@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-30T10:17:42Z",
+  "updated_at": "2026-12-30T10:17:45Z",
   "items": [
+    {
+      "title": "SPC Mesoanalysis 0h (Surface) - Divergence and Vorticity (Sfc)",
+      "category": "map",
+      "image": "images/20261230_101745_spc-mesoanalysis-0h-surface-divergence-and-vorticity-sfc_fc880425.jpg",
+      "md5": "fc88042598fecb18407fd599a0736486",
+      "updated_at": "2026-12-30T10:17:45Z"
+    },
     {
       "title": "SPC Mesoanalysis 0h (Surface) - Velocity Tensor Magnitude (Sfc)",
       "category": "map",
