@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-31T00:21:06Z",
+  "updated_at": "2026-12-31T00:21:09Z",
   "items": [
+    {
+      "title": "SPC Enhanced 0400",
+      "category": "map",
+      "image": "images/20261231_002109_spc-enhanced-0400_43aa3112.jpg",
+      "md5": "43aa31129e31e369a4cd6dce54aef2c9",
+      "updated_at": "2026-12-31T00:21:09Z"
+    },
     {
       "title": "SPC Hail Prob",
       "category": "map",
