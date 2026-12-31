@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-31T00:21:15Z",
+  "updated_at": "2026-12-31T00:21:19Z",
   "items": [
+    {
+      "title": "National Hail Probability Forecast",
+      "category": "map",
+      "image": "images/20261231_002119_national-hail-probability-forecast_a19c67e9.jpg",
+      "md5": "a19c67e9c1e242021c690be8b0fe51f2",
+      "updated_at": "2026-12-31T00:21:19Z"
+    },
     {
       "title": "SPC MD 2612 Detail",
       "category": "discussion",
