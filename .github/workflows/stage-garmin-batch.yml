@@ -1,4 +1,4 @@
-name: Stage Garmin Weather Batch
+name: Stage Garmin & Strava Weather Batches
 
 on:
   push:
@@ -12,46 +12,108 @@ jobs:
   stage:
     runs-on: ubuntu-latest
     steps:
+      - name: Free runner disk space
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Stage batches from docs
+
+      - name: Stage updated maps, graphs, and discussions
         run: |
           python - <<'PY'
-          import json, re
+          import os, re, subprocess
           from collections import defaultdict
           from pathlib import Path
 
           src_root = Path("docs")
-          out_root = Path("staged_garmin_batch")
+          garmin_root = Path("staged_garmin_batch")
+          strava_root = Path("staged_strava_posts")
           limit = 10
-          img_exts = {".png", ".jpg", ".jpeg", ".webp"}
-          groups = defaultdict(list)
+          img_exts = {".png", ".jpg", ".jpeg", ".webp", ".gif"}
+          disc_exts = {".txt", ".md", ".html", ".json"}
 
-          for p in sorted(src_root.rglob("*")):
-              if p.is_file() and p.suffix.lower() in img_exts:
-                  name = f"{p.parent.name}_{p.stem}".lower()
-                  if "qpf" in name or "hawaii" in name:
-                      topic = "wpc_hawaii_qpf"
-                  elif "surface" in name:
-                      topic = "wpc_surface"
-                  else:
-                      topic = re.sub(r"[^a-z0-9]+", "_", p.stem.split("_")[0].lower()).strip("_") or "other"
-                  groups[topic].append(p)
+          changed_paths = []
+          if os.environ.get("GITHUB_EVENT_NAME") == "push":
+              res = subprocess.run(
+                  ["git", "diff", "--name-only", "--diff-filter=AM", "HEAD~1", "HEAD", "--", "docs/"],
+                  capture_output=True,
+                  text=True,
+              )
+              if res.returncode == 0:
+                  changed_paths = [Path(line.strip()) for line in res.stdout.splitlines() if line.strip()]
 
-          for topic, files in sorted(groups.items()):
-              batch_dir = out_root / topic
-              batch_dir.mkdir(parents=True, exist_ok=True)
-              chosen = files[:limit]
-              for f in chosen:
-                  (batch_dir / f.name).write_bytes(f.read_bytes())
-              (batch_dir / "notes_and_discussion.txt").write_text(
-                  f"Feed: https://calebsaari.github.io/weather-pages-feed/\nCategory: {topic}\nImages: {len(chosen)}/{limit}\n",
+          # Fallback for manual workflow_dispatch runs: grab latest files in docs/
+          if not changed_paths:
+              changed_paths = [p for p in sorted(src_root.rglob("*")) if p.is_file()]
+
+          groups = defaultdict(lambda: {"images": [], "discussions": []})
+
+          for p in changed_paths:
+              if not p.is_file():
+                  continue
+              ext = p.suffix.lower()
+              if ext not in img_exts and ext not in disc_exts:
+                  continue
+
+              name = f"{p.parent.name}_{p.stem}".lower()
+              if "qpf" in name or "hawaii" in name:
+                  topic = "wpc_hawaii_qpf"
+              elif "surface" in name:
+                  topic = "wpc_surface"
+              elif "spc" in name:
+                  topic = "spc_severe"
+              else:
+                  topic = re.sub(r"[^a-z0-9]+", "_", p.stem.split("_")[0].lower()).strip("_") or "other"
+
+              if ext in img_exts:
+                  groups[topic]["images"].append(p)
+              else:
+                  groups[topic]["discussions"].append(p)
+
+          for topic, items in sorted(groups.items()):
+              chosen_imgs = items["images"][:limit]
+              disc_files = items["discussions"]
+              label = topic.replace("_", " ").title()
+
+              disc_names = "\n".join(f"- {d.name}" for d in disc_files) if disc_files else "None in this update"
+
+              # Garmin Connect staging ("Other" manual activity)
+              g_dir = garmin_root / topic
+              g_dir.mkdir(parents=True, exist_ok=True)
+              for f in chosen_imgs + disc_files:
+                  (g_dir / f.name).write_bytes(f.read_bytes())
+              (g_dir / "notes_and_discussion.txt").write_text(
+                  f"Feed: https://calebsaari.github.io/weather-pages-feed/\n"
+                  f"Category: {topic}\n"
+                  f"Updated Images: {len(chosen_imgs)}/{limit}\n"
+                  f"Updated Discussions:\n{disc_names}\n",
+                  encoding="utf-8",
+              )
+
+              # Strava staging (standalone Athlete Post — not a workout)
+              s_dir = strava_root / topic
+              s_dir.mkdir(parents=True, exist_ok=True)
+              for f in chosen_imgs + disc_files:
+                  (s_dir / f.name).write_bytes(f.read_bytes())
+              (s_dir / "strava_post_caption.txt").write_text(
+                  f"Weather Update — {label}\n\n"
+                  f"Latest maps, graphs, and discussion from the feed:\n"
+                  f"https://calebsaari.github.io/weather-pages-feed/\n\n"
+                  f"Attached: {len(chosen_imgs)} image(s)\n"
+                  f"Discussions updated:\n{disc_names}\n",
                   encoding="utf-8",
               )
           PY
+
       - uses: actions/upload-artifact@v4
         with:
-          name: staged-garmin-batch
-          path: staged_garmin_batch/
+          name: staged-weather-batches
+          path: |
+            staged_garmin_batch/
+            staged_strava_posts/
+          if-no-files-found: warn
