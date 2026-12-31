@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-31T00:21:22Z",
+  "updated_at": "2026-12-31T00:21:24Z",
   "items": [
+    {
+      "title": "National Tornado Probability Forecast",
+      "category": "map",
+      "image": "images/20261231_002124_national-tornado-probability-forecast_c916294d.jpg",
+      "md5": "c916294db07dab94a8dcf18f04fe4032",
+      "updated_at": "2026-12-31T00:21:24Z"
+    },
     {
       "title": "National Extreme Hail Probability Forecast",
       "category": "map",
