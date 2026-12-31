@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-31T07:39:55Z",
+  "updated_at": "2026-12-31T07:39:58Z",
   "items": [
+    {
+      "title": "WPC ERO Discussion",
+      "category": "discussion",
+      "image": "images/20261231_073958_wpc-ero-discussion_f49ae4a8.jpg",
+      "md5": "f49ae4a8245eabd628a6a6a9858fdf7f",
+      "updated_at": "2026-12-31T07:39:58Z"
+    },
     {
       "title": "WPC Alaska Extended Forecast Discussion",
       "category": "discussion",
