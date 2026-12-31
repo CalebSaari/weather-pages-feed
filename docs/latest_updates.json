@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-31T00:21:24Z",
+  "updated_at": "2026-12-31T07:39:28Z",
   "items": [
+    {
+      "title": "SPC Day 1 Text Outlook",
+      "category": "discussion",
+      "image": "images/20261231_073928_spc-day-1-text-outlook_26133f05.jpg",
+      "md5": "26133f0565c1ded7eef94c87c1eb9a11",
+      "updated_at": "2026-12-31T07:39:28Z"
+    },
     {
       "title": "National Tornado Probability Forecast",
       "category": "map",
