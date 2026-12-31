@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-31T00:19:55Z",
+  "updated_at": "2026-12-31T00:19:58Z",
   "items": [
+    {
+      "title": "Cyclocane Tropical Weather Outlook - Fiji",
+      "category": "map",
+      "image": "images/20261231_001958_cyclocane-tropical-weather-outlook-fiji_ed6da565.jpg",
+      "md5": "ed6da565fce760993530947cfcee025f",
+      "updated_at": "2026-12-31T00:19:58Z"
+    },
     {
       "title": "CPC US Hazards Outlook Discussion",
       "category": "discussion",
